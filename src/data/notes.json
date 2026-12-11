@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "vanille",
+    "name": "Vanille",
+    "family": "Gourmand",
+    "description": "Une senteur douce et enveloppante, aux nuances balsamiques.",
+    "nameEn": "Vanilla",
+    "descriptionEn": "A soft, enveloping scent with balsamic nuances."
+  },
+  {
+    "id": "bergamote",
+    "name": "Bergamote",
+    "family": "Agrumes",
+    "description": "Un agrume vif, légèrement floral et délicatement amer.",
+    "nameEn": "Bergamot",
+    "descriptionEn": "A lively citrus scent that is lightly floral and delicately bitter."
+  },
+  {
+    "id": "santal",
+    "name": "Santal",
+    "family": "Boisé",
+    "description": "Un bois doux et crémeux qui arrondit une composition.",
+    "nameEn": "Sandalwood",
+    "descriptionEn": "A soft, creamy wood that rounds out a composition."
+  },
+  {
+    "id": "rose",
+    "name": "Rose",
+    "family": "Floral",
+    "description": "Une fleur aux facettes multiples : fraîche, fruitée ou miellée.",
+    "nameEn": "Rose",
+    "descriptionEn": "A multifaceted flower that can be fresh, fruity or honeyed."
+  },
+  {
+    "id": "oud",
+    "name": "Oud",
+    "family": "Boisé",
+    "description": "Une famille de senteurs boisées, résineuses et parfois animales.",
+    "nameEn": "Oud",
+    "descriptionEn": "A family of woody, resinous and sometimes animalic scents."
+  },
+  {
+    "id": "musc",
+    "name": "Musc",
+    "family": "Musqué",
+    "description": "Une famille de senteurs douces, souvent évocatrices de peau propre.",
+    "nameEn": "Musk",
+    "descriptionEn": "A family of soft scents, often reminiscent of clean skin."
+  },
+  {
+    "id": "jasmin",
+    "name": "Jasmin",
+    "family": "Floral",
+    "description": "Une fleur blanche aux facettes riches, parfois fruitées ou animales.",
+    "nameEn": "Jasmine",
+    "descriptionEn": "A rich white flower with sometimes fruity or animalic facets."
+  },
+  {
+    "id": "vetiver",
+    "name": "Vétiver",
+    "family": "Boisé",
+    "description": "Une racine aux accents boisés, secs, terreux et parfois fumés.",
+    "nameEn": "Vetiver",
+    "descriptionEn": "A root with dry, woody, earthy and sometimes smoky facets."
+  },
+  {
+    "id": "cardamome",
+    "name": "Cardamome",
+    "family": "Épicé",
+    "description": "Une épice fraîche, aromatique et légèrement citronnée.",
+    "nameEn": "Cardamom",
+    "descriptionEn": "A fresh, aromatic spice with a light citrus edge."
+  },
+  {
+    "id": "figue",
+    "name": "Figue",
+    "family": "Fruité",
+    "description": "Une senteur verte, fruitée et parfois laiteuse.",
+    "nameEn": "Fig",
+    "descriptionEn": "A green, fruity and sometimes milky scent."
+  },
+  {
+    "id": "mangue",
+    "name": "Mangue",
+    "family": "Fruité",
+    "description": "Un accord tropical juteux, doux et parfois vert.",
+    "nameEn": "Mango",
+    "descriptionEn": "A juicy tropical accord that can be sweet or green."
+  },
+  {
+    "id": "fleur-oranger",
+    "name": "Fleur d'oranger",
+    "family": "Floral",
+    "description": "Une fleur blanche lumineuse, miellée et parfois verte.",
+    "nameEn": "Orange blossom",
+    "descriptionEn": "A radiant white flower with honeyed and sometimes green facets."
+  },
+  {
+    "id": "ambre-gris",
+    "name": "Accord ambre gris",
+    "family": "Ambré",
+    "description": "Une impression ambrée, minérale et douce, souvent recréée en parfumerie.",
+    "nameEn": "Ambergris accord",
+    "descriptionEn": "A soft, mineral amber impression, often recreated in perfumery."
+  },
+  {
+    "id": "ambre-noir",
+    "name": "Accord ambre noir",
+    "family": "Ambré",
+    "description": "Un accord ambré sombre et chaleureux dont l'interprétation varie.",
+    "nameEn": "Black amber accord",
+    "descriptionEn": "A dark, warm amber accord whose interpretation varies."
+  },
+  {
+    "id": "fruits",
+    "name": "Accord fruité",
+    "family": "Fruité",
+    "description": "Un assemblage évoquant plusieurs fruits sans en isoler un seul.",
+    "nameEn": "Fruity accord",
+    "descriptionEn": "A blend that evokes several fruits without singling out one."
+  },
+  {
+    "id": "lacte",
+    "name": "Accord lacté",
+    "family": "Gourmand",
+    "description": "Un accord doux et crémeux qui évoque le lait.",
+    "nameEn": "Milky accord",
+    "descriptionEn": "A soft, creamy accord reminiscent of milk."
+  },
+  {
+    "id": "agrumes",
+    "name": "Agrumes",
+    "family": "Agrumes",
+    "description": "Une famille de senteurs fraîches et pétillantes tirées des zestes.",
+    "nameEn": "Citrus",
+    "descriptionEn": "A family of fresh, sparkling scents inspired by citrus peels."
+  },
+  {
+    "id": "akigalawood",
+    "name": "Akigalawood",
+    "family": "Boisé",
+    "description": "Une matière boisée et épicée aux nuances de patchouli.",
+    "nameEn": "Akigalawood",
+    "descriptionEn": "A woody, spicy material with patchouli nuances."
+  },
+  {
+    "id": "ambermax",
+    "name": "Ambermax",
+    "family": "Boisé",
+    "description": "Une matière de synthèse au caractère boisé et ambré.",
+    "nameEn": "Ambermax",
+    "descriptionEn": "A synthetic material with a woody, amber character."
+  },
+  {
+    "id": "ambre",
+    "name": "Ambre",
+    "family": "Ambré",
+    "description": "Un accord chaleureux et résineux, plutôt qu'un ingrédient unique.",
+    "nameEn": "Amber",
+    "descriptionEn": "A warm, resinous accord rather than a single ingredient."
+  },
+  {
+    "id": "ambrofix",
+    "name": "Ambrofix",
+    "family": "Ambré",
+    "description": "Une matière de synthèse au profil ambré, sec et boisé.",
+    "nameEn": "Ambrofix",
+    "descriptionEn": "A synthetic material with a dry, woody amber profile."
+  },
+  {
+    "id": "ambrox",
+    "name": "Ambrox",
+    "family": "Ambré",
+    "description": "Une matière ambrée et boisée évoquant certaines facettes de l'ambre gris.",
+    "nameEn": "Ambrox",
+    "descriptionEn": "An ambery, woody material recalling some facets of ambergris."
+  },
+  {
+    "id": "ananas",
+    "name": "Ananas",
+    "family": "Fruité",
+    "description": "Un accord de fruit tropical, juteux et acidulé.",
+    "nameEn": "Pineapple",
+    "descriptionEn": "A juicy, tangy tropical fruit accord."
+  },
+  {
+    "id": "baies",
+    "name": "Baies",
+    "family": "Fruité",
+    "description": "Un accord de petits fruits, pouvant apporter de l'acidité.",
+    "nameEn": "Berries",
+    "descriptionEn": "A small fruit accord that can add tartness."
+  },
+  {
+    "id": "poivre-rose",
+    "name": "Baies roses",
+    "family": "Épicé",
+    "description": "Une épice lumineuse, fraîche et légèrement rosée.",
+    "nameEn": "Pink pepper",
+    "descriptionEn": "A bright, fresh spice with lightly rosy facets."
+  },
+  {
+    "id": "bambou",
+    "name": "Bambou",
+    "family": "Vert",
+    "description": "Un accord vert et léger qui évoque une tige fraîche.",
+    "nameEn": "Bamboo",
+    "descriptionEn": "A light green accord that evokes a fresh stem."
+  },
+  {
+    "id": "benjoin",
+    "name": "Benjoin",
+    "family": "Résineux",
+    "description": "Une résine douce aux nuances vanillées et balsamiques.",
+    "nameEn": "Benzoin",
+    "descriptionEn": "A soft resin with vanilla and balsamic nuances."
+  },
+  {
+    "id": "bois-ambres",
+    "name": "Bois ambrés",
+    "family": "Boisé",
+    "description": "Une famille d'accords associant chaleur ambrée et caractère boisé.",
+    "nameEn": "Amber woods",
+    "descriptionEn": "A family of accords combining amber warmth and woody character."
+  },
+  {
+    "id": "cachemire",
+    "name": "Bois de cachemire",
+    "family": "Boisé",
+    "description": "Un accord boisé doux, aux nuances musquées.",
+    "nameEn": "Cashmere wood",
+    "descriptionEn": "A soft woody accord with musky nuances."
+  },
+  {
+    "id": "gaiac",
+    "name": "Bois de gaïac",
+    "family": "Boisé",
+    "description": "Un bois doux aux nuances fumées et parfois lactées.",
+    "nameEn": "Guaiac wood",
+    "descriptionEn": "A soft wood with smoky and sometimes milky nuances."
+  },
+  {
+    "id": "bouleau",
+    "name": "Bouleau",
+    "family": "Boisé",
+    "description": "Une facette boisée qui peut évoquer un cuir fumé.",
+    "nameEn": "Birch",
+    "descriptionEn": "A woody facet that can evoke smoky leather."
+  },
+  {
+    "id": "buchu",
+    "name": "Buchu",
+    "family": "Aromatique",
+    "description": "Une plante aromatique aux accents verts et fruités.",
+    "nameEn": "Buchu",
+    "descriptionEn": "An aromatic plant with green and fruity facets."
+  },
+  {
+    "id": "cannelle",
+    "name": "Cannelle",
+    "family": "Épicé",
+    "description": "Une épice chaude, boisée et douce.",
+    "nameEn": "Cinnamon",
+    "descriptionEn": "A warm, woody and sweet spice."
+  },
+  {
+    "id": "caramel",
+    "name": "Caramel",
+    "family": "Gourmand",
+    "description": "Un accord de sucre cuit, gourmand et chaleureux.",
+    "nameEn": "Caramel",
+    "descriptionEn": "A warm, sweet accord reminiscent of cooked sugar."
+  },
+  {
+    "id": "cashmeran",
+    "name": "Cashmeran",
+    "family": "Boisé",
+    "description": "Une molécule aux facettes boisées, musquées et enveloppantes.",
+    "nameEn": "Cashmeran",
+    "descriptionEn": "A molecule with enveloping woody and musky facets."
+  },
+  {
+    "id": "cassis",
+    "name": "Cassis",
+    "family": "Fruité",
+    "description": "Une senteur fruitée acidulée, souvent verte et légèrement soufrée.",
+    "nameEn": "Blackcurrant",
+    "descriptionEn": "A tart fruit scent, often green and lightly sulphurous."
+  },
+  {
+    "id": "ciste",
+    "name": "Ciste",
+    "family": "Résineux",
+    "description": "Une note résineuse et aromatique issue d'un arbuste méditerranéen.",
+    "nameEn": "Cistus",
+    "descriptionEn": "A resinous aromatic note from a Mediterranean shrub."
+  },
+  {
+    "id": "citron",
+    "name": "Citron",
+    "family": "Agrumes",
+    "description": "Une fraîcheur acidulée et vive, évoquant le zeste.",
+    "nameEn": "Lemon",
+    "descriptionEn": "Bright, tangy freshness reminiscent of citrus zest."
+  },
+  {
+    "id": "cognac",
+    "name": "Cognac",
+    "family": "Liquoreux",
+    "description": "Un accord qui rappelle un spiritueux boisé et ambré.",
+    "nameEn": "Cognac",
+    "descriptionEn": "An accord reminiscent of a woody, ambery spirit."
+  },
+  {
+    "id": "coumarine",
+    "name": "Coumarine",
+    "family": "Gourmand",
+    "description": "Une matière aux nuances de foin, d'amande et de fève tonka.",
+    "nameEn": "Coumarin",
+    "descriptionEn": "A material with nuances of hay, almond and tonka bean."
+  },
+  {
+    "id": "cuir",
+    "name": "Cuir",
+    "family": "Cuiré",
+    "description": "Un accord qui évoque la souplesse d'un cuir, fumé ou velouté.",
+    "nameEn": "Leather",
+    "descriptionEn": "An accord evoking supple leather, whether smoky or velvety."
+  },
+  {
+    "id": "cyclamen",
+    "name": "Cyclamen",
+    "family": "Floral",
+    "description": "Un accord floral frais, léger et parfois aqueux.",
+    "nameEn": "Cyclamen",
+    "descriptionEn": "A fresh, light and sometimes watery floral accord."
+  },
+  {
+    "id": "cedre",
+    "name": "Cèdre",
+    "family": "Boisé",
+    "description": "Un bois sec qui peut rappeler les copeaux de crayon.",
+    "nameEn": "Cedar",
+    "descriptionEn": "A dry wood that can recall pencil shavings."
+  },
+  {
+    "id": "encens",
+    "name": "Encens",
+    "family": "Résineux",
+    "description": "Une résine aux facettes fraîches, balsamiques et fumées.",
+    "nameEn": "Incense",
+    "descriptionEn": "A resin with fresh, balsamic and smoky facets."
+  },
+  {
+    "id": "framboise",
+    "name": "Framboise",
+    "family": "Fruité",
+    "description": "Un accord de fruit rouge, doux et acidulé.",
+    "nameEn": "Raspberry",
+    "descriptionEn": "A sweet, tart red fruit accord."
+  },
+  {
+    "id": "tonka",
+    "name": "Fève tonka",
+    "family": "Gourmand",
+    "description": "Une note douce, amandée, rappelant aussi le foin et la vanille.",
+    "nameEn": "Tonka bean",
+    "descriptionEn": "A soft almond-like note that also recalls hay and vanilla."
+  },
+  {
+    "id": "georgywood",
+    "name": "Georgywood",
+    "family": "Boisé",
+    "description": "Une matière boisée aux nuances de cèdre, nette et moderne.",
+    "nameEn": "Georgywood",
+    "descriptionEn": "A clean, modern woody material with cedar nuances."
+  },
+  {
+    "id": "gingembre",
+    "name": "Gingembre",
+    "family": "Épicé",
+    "description": "Une épice fusante, citronnée et légèrement piquante.",
+    "nameEn": "Ginger",
+    "descriptionEn": "A bright, citrusy and lightly pungent spice."
+  },
+  {
+    "id": "geranium",
+    "name": "Géranium",
+    "family": "Aromatique",
+    "description": "Une facette verte et rosée, avec une fraîcheur aromatique.",
+    "nameEn": "Geranium",
+    "descriptionEn": "A green, rosy facet with aromatic freshness."
+  },
+  {
+    "id": "hedione",
+    "name": "Hédione",
+    "family": "Floral",
+    "description": "Une matière aérienne rappelant certaines facettes fraîches du jasmin.",
+    "nameEn": "Hedione",
+    "descriptionEn": "An airy material recalling fresh facets of jasmine."
+  },
+  {
+    "id": "heliotropine",
+    "name": "Héliotropine",
+    "family": "Poudré",
+    "description": "Une matière poudrée aux accents d'amande et de vanille.",
+    "nameEn": "Heliotropin",
+    "descriptionEn": "A powdery material with almond and vanilla nuances."
+  },
+  {
+    "id": "iris",
+    "name": "Iris",
+    "family": "Floral",
+    "description": "Une senteur poudrée et douce, parfois boisée ou terreuse.",
+    "nameEn": "Iris",
+    "descriptionEn": "A soft, powdery scent that can be woody or earthy."
+  },
+  {
+    "id": "labdanum",
+    "name": "Labdanum",
+    "family": "Résineux",
+    "description": "Une résine de ciste chaude, balsamique et parfois cuirée.",
+    "nameEn": "Labdanum",
+    "descriptionEn": "A warm, balsamic cistus resin with sometimes leathery facets."
+  },
+  {
+    "id": "lavande",
+    "name": "Lavande",
+    "family": "Aromatique",
+    "description": "Une facette aromatique et fleurie, fraîche et légèrement camphrée.",
+    "nameEn": "Lavender",
+    "descriptionEn": "A fresh aromatic floral facet with a lightly camphoraceous edge."
+  },
+  {
+    "id": "litchi",
+    "name": "Litchi",
+    "family": "Fruité",
+    "description": "Un fruit juteux et délicat, qui accompagne souvent la rose.",
+    "nameEn": "Lychee",
+    "descriptionEn": "A juicy, delicate fruit scent that often accompanies rose."
+  },
+  {
+    "id": "mandarine",
+    "name": "Mandarine",
+    "family": "Agrumes",
+    "description": "Un agrume juteux et tendre, plus doux que le citron.",
+    "nameEn": "Mandarin",
+    "descriptionEn": "A juicy, gentle citrus scent, sweeter than lemon."
+  },
+  {
+    "id": "menthe",
+    "name": "Menthe",
+    "family": "Aromatique",
+    "description": "Une fraîcheur verte aux accents mentholés.",
+    "nameEn": "Mint",
+    "descriptionEn": "Green freshness with mentholated facets."
+  },
+  {
+    "id": "miel",
+    "name": "Miel",
+    "family": "Gourmand",
+    "description": "Un accord doux et miellé, parfois floral ou animal.",
+    "nameEn": "Honey",
+    "descriptionEn": "A soft, honeyed accord with sometimes floral or animalic facets."
+  },
+  {
+    "id": "mousse-chene",
+    "name": "Mousse de chêne",
+    "family": "Chypré",
+    "description": "Une senteur de sous-bois, verte, terreuse et légèrement humide.",
+    "nameEn": "Oakmoss",
+    "descriptionEn": "A green, earthy, lightly damp woodland scent."
+  },
+  {
+    "id": "musc-blanc",
+    "name": "Musc blanc",
+    "family": "Musqué",
+    "description": "Un accord doux et propre, qui peut rappeler le linge frais.",
+    "nameEn": "White musk",
+    "descriptionEn": "A soft, clean accord that can recall fresh laundry."
+  },
+  {
+    "id": "muscade",
+    "name": "Muscade",
+    "family": "Épicé",
+    "description": "Une épice chaude, sèche et légèrement boisée.",
+    "nameEn": "Nutmeg",
+    "descriptionEn": "A warm, dry and lightly woody spice."
+  },
+  {
+    "id": "nagarmotha",
+    "name": "Nagarmotha",
+    "family": "Boisé",
+    "description": "Une racine aux facettes boisées, terreuses et légèrement fumées.",
+    "nameEn": "Nagarmotha",
+    "descriptionEn": "A root with woody, earthy and lightly smoky facets."
+  },
+  {
+    "id": "noisette",
+    "name": "Noisette",
+    "family": "Gourmand",
+    "description": "Un accord de fruit à coque, doux et parfois grillé.",
+    "nameEn": "Hazelnut",
+    "descriptionEn": "A soft, sometimes toasted nutty accord."
+  },
+  {
+    "id": "coco",
+    "name": "Noix de coco",
+    "family": "Gourmand",
+    "description": "Une facette douce et lactée, parfois solaire.",
+    "nameEn": "Coconut",
+    "descriptionEn": "A soft, milky and sometimes sunny facet."
+  },
+  {
+    "id": "bois",
+    "name": "Notes boisées",
+    "family": "Boisé",
+    "description": "Un accord évoquant différents bois, secs, doux ou résineux.",
+    "nameEn": "Woody notes",
+    "descriptionEn": "An accord evoking different woods, from dry to soft or resinous."
+  },
+  {
+    "id": "notes-marines",
+    "name": "Notes marines",
+    "family": "Aquatique",
+    "description": "Un accord qui évoque l'air du large et la fraîcheur de l'eau.",
+    "nameEn": "Marine notes",
+    "descriptionEn": "An accord evoking sea air and the freshness of water."
+  },
+  {
+    "id": "notes-vertes",
+    "name": "Notes vertes",
+    "family": "Vert",
+    "description": "Des accords évoquant les feuilles, les tiges ou l'herbe fraîche.",
+    "nameEn": "Green notes",
+    "descriptionEn": "Accords reminiscent of leaves, stems or fresh grass."
+  },
+  {
+    "id": "neroli",
+    "name": "Néroli",
+    "family": "Floral",
+    "description": "L'huile essentielle de fleur de bigaradier, fraîche, verte et fleurie.",
+    "nameEn": "Neroli",
+    "descriptionEn": "Bitter orange blossom essential oil, fresh, green and floral."
+  },
+  {
+    "id": "orange",
+    "name": "Orange",
+    "family": "Agrumes",
+    "description": "Un agrume ensoleillé, rond et juteux.",
+    "nameEn": "Orange",
+    "descriptionEn": "A sunny, rounded and juicy citrus scent."
+  },
+  {
+    "id": "osmanthus",
+    "name": "Osmanthus",
+    "family": "Floral",
+    "description": "Une petite fleur aux facettes d'abricot et de cuir.",
+    "nameEn": "Osmanthus",
+    "descriptionEn": "A small flower with apricot and leather facets."
+  },
+  {
+    "id": "palo-santo",
+    "name": "Palo santo",
+    "family": "Boisé",
+    "description": "Un bois aromatique aux nuances résineuses et légèrement fumées.",
+    "nameEn": "Palo santo",
+    "descriptionEn": "An aromatic wood with resinous and lightly smoky nuances."
+  },
+  {
+    "id": "pamplemousse",
+    "name": "Pamplemousse",
+    "family": "Agrumes",
+    "description": "Un agrume vif, amer et pétillant.",
+    "nameEn": "Grapefruit",
+    "descriptionEn": "A bright, bitter and sparkling citrus scent."
+  },
+  {
+    "id": "patchouli",
+    "name": "Patchouli",
+    "family": "Boisé",
+    "description": "Une senteur boisée, terreuse et parfois camphrée.",
+    "nameEn": "Patchouli",
+    "descriptionEn": "A woody, earthy and sometimes camphoraceous scent."
+  },
+  {
+    "id": "poire",
+    "name": "Poire",
+    "family": "Fruité",
+    "description": "Un accord juteux et croquant, à la douceur lumineuse.",
+    "nameEn": "Pear",
+    "descriptionEn": "A juicy, crisp accord with bright sweetness."
+  },
+  {
+    "id": "pomme",
+    "name": "Pomme",
+    "family": "Fruité",
+    "description": "Un accord fruité croquant, vert ou plus doux selon la composition.",
+    "nameEn": "Apple",
+    "descriptionEn": "A crisp fruit accord, green or sweeter depending on the composition."
+  },
+  {
+    "id": "praline",
+    "name": "Praline",
+    "family": "Gourmand",
+    "description": "Un accord gourmand évoquant les fruits à coque et le sucre.",
+    "nameEn": "Praline",
+    "descriptionEn": "A sweet accord reminiscent of nuts and sugar."
+  },
+  {
+    "id": "quisqualis",
+    "name": "Quisqualis indica",
+    "family": "Floral",
+    "description": "Une fleur aussi appelée liane de Rangoon, aux facettes florales poudrées.",
+    "nameEn": "Rangoon creeper",
+    "descriptionEn": "A flower also called Quisqualis indica, with powdery floral facets."
+  },
+  {
+    "id": "rhubarbe",
+    "name": "Rhubarbe",
+    "family": "Fruité",
+    "description": "Un accord fruité acidulé, vert et croquant.",
+    "nameEn": "Rhubarb",
+    "descriptionEn": "A tangy, green and crisp fruit accord."
+  },
+  {
+    "id": "rhum",
+    "name": "Rhum",
+    "family": "Liquoreux",
+    "description": "Un accord de spiritueux, chaud et parfois sucré.",
+    "nameEn": "Rum",
+    "descriptionEn": "A warm, sometimes sweet spirit accord."
+  },
+  {
+    "id": "romarin",
+    "name": "Romarin",
+    "family": "Aromatique",
+    "description": "Une senteur herbacée, vive et légèrement camphrée.",
+    "nameEn": "Rosemary",
+    "descriptionEn": "A bright herbal scent with a lightly camphoraceous edge."
+  },
+  {
+    "id": "safran",
+    "name": "Safran",
+    "family": "Épicé",
+    "description": "Une épice aux nuances sèches, chaudes et parfois cuirées.",
+    "nameEn": "Saffron",
+    "descriptionEn": "A spice with dry, warm and sometimes leathery nuances."
+  },
+  {
+    "id": "sauge",
+    "name": "Sauge",
+    "family": "Aromatique",
+    "description": "Une senteur herbacée aux nuances aromatiques et ambrées.",
+    "nameEn": "Sage",
+    "descriptionEn": "A herbal scent with aromatic and amber nuances."
+  },
+  {
+    "id": "silex",
+    "name": "Silex",
+    "family": "Minéral",
+    "description": "Un accord minéral et sec, qui peut évoquer une pierre frottée.",
+    "nameEn": "Flint",
+    "descriptionEn": "A dry mineral accord that can evoke struck stone."
+  },
+  {
+    "id": "sucre-brun",
+    "name": "Sucre brun",
+    "family": "Gourmand",
+    "description": "Un accord sucré aux nuances chaudes de mélasse.",
+    "nameEn": "Brown sugar",
+    "descriptionEn": "A sweet accord with warm molasses nuances."
+  },
+  {
+    "id": "tabac",
+    "name": "Tabac",
+    "family": "Épicé",
+    "description": "Un accord de feuille séchée, pouvant évoquer le miel ou le foin.",
+    "nameEn": "Tobacco",
+    "descriptionEn": "A dried leaf accord that can recall honey or hay."
+  },
+  {
+    "id": "the",
+    "name": "Thé",
+    "family": "Aromatique",
+    "description": "Un accord évoquant les feuilles infusées, plus ou moins sèches et fraîches.",
+    "nameEn": "Tea",
+    "descriptionEn": "An accord reminiscent of infused leaves, ranging from dry to fresh."
+  },
+  {
+    "id": "tubereuse",
+    "name": "Tubéreuse",
+    "family": "Floral",
+    "description": "Une fleur blanche riche, crémeuse et parfois verte.",
+    "nameEn": "Tuberose",
+    "descriptionEn": "A rich, creamy and sometimes green white flower."
+  },
+  {
+    "id": "violette",
+    "name": "Violette",
+    "family": "Floral",
+    "description": "Une facette florale poudrée, douce et délicate.",
+    "nameEn": "Violet",
+    "descriptionEn": "A soft, delicate and powdery floral facet."
+  },
+  {
+    "id": "elemi",
+    "name": "Élémi",
+    "family": "Résineux",
+    "description": "Une résine fraîche et épicée, aux accents citronnés.",
+    "nameEn": "Elemi",
+    "descriptionEn": "A fresh, spicy resin with citrus nuances."
+  },
+  {
+    "id": "epices",
+    "name": "Épices",
+    "family": "Épicé",
+    "description": "Un accord épicé qui associe plusieurs facettes aromatiques.",
+    "nameEn": "Spices",
+    "descriptionEn": "A spicy accord combining several aromatic facets."
+  },
+  {
+    "id": "oeillet",
+    "name": "Œillet",
+    "family": "Floral",
+    "description": "Une senteur florale aux facettes poivrées et épicées.",
+    "nameEn": "Carnation",
+    "descriptionEn": "A floral scent with peppery and spicy facets."
+  },
+  {
+    "id": "ambrette",
+    "name": "Ambrette",
+    "family": "Musqué",
+    "description": "Une senteur musquée végétale, douce, légèrement fruitée et poudrée.",
+    "nameEn": "Ambrette",
+    "descriptionEn": "A soft botanical musk scent with light fruity and powdery nuances."
+  },
+  {
+    "id": "ylang-ylang",
+    "name": "Ylang-ylang",
+    "family": "Floral",
+    "description": "Une fleur solaire, riche et crémeuse, parfois légèrement épicée.",
+    "nameEn": "Ylang-ylang",
+    "descriptionEn": "A rich, creamy, sunny flower with a lightly spicy facet."
+  },
+  {
+    "id": "cafe",
+    "name": "Café",
+    "family": "Gourmand",
+    "description": "Un accord sombre et torréfié qui évoque le grain de café.",
+    "nameEn": "Coffee",
+    "descriptionEn": "A dark, roasted accord that evokes coffee beans."
+  },
+  {
+    "id": "chataigne",
+    "name": "Châtaigne",
+    "family": "Gourmand",
+    "description": "Un accord doux de fruit à coque, parfois grillé et farineux.",
+    "nameEn": "Chestnut",
+    "descriptionEn": "A soft nutty accord, sometimes toasted and floury."
+  },
+  {
+    "id": "feuille-violette",
+    "name": "Feuille de violette",
+    "family": "Vert",
+    "description": "Une note verte et fraîche, parfois aqueuse, distincte de la fleur.",
+    "nameEn": "Violet leaf",
+    "descriptionEn": "A fresh green note, sometimes watery, distinct from the flower."
+  },
+  {
+    "id": "lavandin",
+    "name": "Lavandin",
+    "family": "Aromatique",
+    "description": "Une senteur aromatique florale, herbacée et légèrement camphrée.",
+    "nameEn": "Lavandin",
+    "descriptionEn": "An aromatic floral scent with herbal and lightly camphoraceous facets."
+  },
+  {
+    "id": "gardenia",
+    "name": "Gardénia",
+    "family": "Floral",
+    "description": "Un accord de fleur blanche, riche, crémeux et parfois vert.",
+    "nameEn": "Gardenia",
+    "descriptionEn": "A rich, creamy white flower accord with occasional green facets."
+  },
+  {
+    "id": "pivoine",
+    "name": "Pivoine",
+    "family": "Floral",
+    "description": "Un accord floral frais et délicat, aux nuances rosées.",
+    "nameEn": "Peony",
+    "descriptionEn": "A fresh, delicate floral accord with rosy nuances."
+  },
+  {
+    "id": "narcisse",
+    "name": "Narcisse",
+    "family": "Floral",
+    "description": "Une facette florale verte, riche et parfois évoquant le foin.",
+    "nameEn": "Narcissus",
+    "descriptionEn": "A rich green floral facet that can recall hay."
+  },
+  {
+    "id": "bois-rose",
+    "name": "Bois de rose",
+    "family": "Boisé",
+    "description": "Une note boisée douce, florale et légèrement épicée.",
+    "nameEn": "Rosewood",
+    "descriptionEn": "A soft woody note with floral and lightly spicy facets."
+  },
+  {
+    "id": "sclarene",
+    "name": "Sclarène",
+    "family": "Boisé",
+    "description": "Une matière aux facettes chaudes, boisées et légèrement métalliques.",
+    "nameEn": "Sclarene",
+    "descriptionEn": "A material with warm, woody and lightly metallic facets."
+  },
+  {
+    "id": "amande",
+    "name": "Amande",
+    "family": "Gourmand",
+    "description": "Un accord doux ou amer, souvent associé aux facettes poudrées.",
+    "nameEn": "Almond",
+    "descriptionEn": "A sweet or bitter accord often associated with powdery facets."
+  },
+  {
+    "id": "guimauve",
+    "name": "Guimauve",
+    "family": "Gourmand",
+    "description": "Un accord sucré, moelleux et souvent vanillé.",
+    "nameEn": "Marshmallow",
+    "descriptionEn": "A fluffy, sweet accord, often with vanilla nuances."
+  },
+  {
+    "id": "magnolia",
+    "name": "Magnolia",
+    "family": "Floral",
+    "description": "Une facette florale douce, fraîche et parfois citronnée.",
+    "nameEn": "Magnolia",
+    "descriptionEn": "A soft, fresh floral facet that can have a citrus edge."
+  },
+  {
+    "id": "citron-vert",
+    "name": "Citron vert",
+    "family": "Agrumes",
+    "description": "Une fraîcheur de zeste, vive, verte et acidulée.",
+    "nameEn": "Lime",
+    "descriptionEn": "Bright, green, tangy citrus zest freshness."
+  },
+  {
+    "id": "peche",
+    "name": "Pêche",
+    "family": "Fruité",
+    "description": "Un accord fruité doux et juteux, parfois velouté.",
+    "nameEn": "Peach",
+    "descriptionEn": "A soft, juicy fruit accord with a sometimes velvety texture."
+  },
+  {
+    "id": "cacao",
+    "name": "Cacao",
+    "family": "Gourmand",
+    "description": "Un accord sec ou gourmand qui évoque la poudre de cacao.",
+    "nameEn": "Cocoa",
+    "descriptionEn": "A dry or rich accord that evokes cocoa powder."
+  },
+  {
+    "id": "cerise",
+    "name": "Cerise",
+    "family": "Fruité",
+    "description": "Un accord de fruit rouge, doux, acidulé ou légèrement amandé.",
+    "nameEn": "Cherry",
+    "descriptionEn": "A red fruit accord that can be sweet, tart or lightly almond-like."
+  },
+  {
+    "id": "camomille",
+    "name": "Camomille",
+    "family": "Aromatique",
+    "description": "Une facette herbacée douce, florale et parfois légèrement miellée.",
+    "nameEn": "Chamomile",
+    "descriptionEn": "A soft herbal facet with floral and sometimes lightly honeyed nuances."
+  },
+  {
+    "id": "aldehydes",
+    "name": "Aldéhydes",
+    "family": "Frais",
+    "description": "Une famille de matières pouvant apporter éclat, fraîcheur et effet savonné.",
+    "nameEn": "Aldehydes",
+    "descriptionEn": "A family of materials that can add sparkle, freshness and a soapy effect."
+  },
+  {
+    "id": "datura",
+    "name": "Datura",
+    "family": "Floral",
+    "description": "Un accord floral blanc, riche et enveloppant, inspiré de la fleur.",
+    "nameEn": "Datura",
+    "descriptionEn": "A rich, enveloping white floral accord inspired by the flower."
+  },
+  {
+    "id": "kiwi",
+    "name": "Kiwi",
+    "family": "Fruité",
+    "description": "Un accord fruité vert, acidulé et juteux.",
+    "nameEn": "Kiwi",
+    "descriptionEn": "A juicy green fruit accord with a tart edge."
+  },
+  {
+    "id": "pain-epices",
+    "name": "Pain d'épices",
+    "family": "Gourmand",
+    "description": "Un accord gourmand associant douceur et épices chaudes.",
+    "nameEn": "Gingerbread",
+    "descriptionEn": "A gourmand accord combining sweetness and warm spices."
+  },
+  {
+    "id": "mimosa",
+    "name": "Mimosa",
+    "family": "Floral",
+    "description": "Une fleur aux facettes douces, poudrées et parfois miellées.",
+    "nameEn": "Mimosa",
+    "descriptionEn": "A flower with soft, powdery and sometimes honeyed facets."
+  },
+  {
+    "id": "poivre-noir",
+    "name": "Poivre noir",
+    "family": "Épicé",
+    "description": "Une épice sèche et vive, aux nuances boisées.",
+    "nameEn": "Black pepper",
+    "descriptionEn": "A bright, dry spice with woody nuances."
+  },
+  {
+    "id": "freesia",
+    "name": "Freesia",
+    "family": "Floral",
+    "description": "Un accord floral frais, délicat et légèrement fruité.",
+    "nameEn": "Freesia",
+    "descriptionEn": "A fresh, delicate and lightly fruity floral accord."
+  },
+  {
+    "id": "grenade",
+    "name": "Grenade",
+    "family": "Fruité",
+    "description": "Un accord de fruit rouge, juteux et acidulé.",
+    "nameEn": "Pomegranate",
+    "descriptionEn": "A juicy, tart red fruit accord."
+  },
+  {
+    "id": "lotus",
+    "name": "Lotus",
+    "family": "Floral",
+    "description": "Un accord floral aqueux, léger et frais.",
+    "nameEn": "Lotus",
+    "descriptionEn": "A light, fresh and watery floral accord."
+  },
+  {
+    "id": "sycomore",
+    "name": "Sycomore",
+    "family": "Boisé",
+    "description": "Une évocation de bois doux et secs, parfois légèrement verte.",
+    "nameEn": "Sycamore",
+    "descriptionEn": "An evocation of soft, dry wood with occasional green facets."
+  },
+  {
+    "id": "lentisque",
+    "name": "Lentisque",
+    "family": "Vert",
+    "description": "Une senteur verte et résineuse, aux accents méditerranéens.",
+    "nameEn": "Lentisk",
+    "descriptionEn": "A green, resinous scent with a Mediterranean character."
+  },
+  {
+    "id": "laurier-rose",
+    "name": "Laurier-rose",
+    "family": "Floral",
+    "description": "Un accord floral doux inspiré de l'arbuste méditerranéen.",
+    "nameEn": "Oleander",
+    "descriptionEn": "A soft floral accord inspired by the Mediterranean shrub."
+  },
+  {
+    "id": "anis",
+    "name": "Anis",
+    "family": "Aromatique",
+    "description": "Une senteur douce et aromatique, rappelant parfois la réglisse.",
+    "nameEn": "Anise",
+    "descriptionEn": "A sweet aromatic scent that can recall liquorice."
+  },
+  {
+    "id": "genevrier",
+    "name": "Baies de genièvre",
+    "family": "Aromatique",
+    "description": "Une senteur aromatique fraîche, résineuse et légèrement poivrée.",
+    "nameEn": "Juniper berries",
+    "descriptionEn": "A fresh, resinous aromatic scent with a lightly peppery edge."
+  },
+  {
+    "id": "myrrhe",
+    "name": "Myrrhe",
+    "family": "Résineux",
+    "description": "Une résine chaude, balsamique et parfois légèrement amère.",
+    "nameEn": "Myrrh",
+    "descriptionEn": "A warm balsamic resin with a sometimes lightly bitter facet."
+  },
+  {
+    "id": "orchidee-noire",
+    "name": "Orchidée noire",
+    "family": "Floral",
+    "description": "Un accord floral sombre et opulent dont l'interprétation varie.",
+    "nameEn": "Black orchid",
+    "descriptionEn": "A dark, opulent floral accord whose interpretation varies."
+  },
+  {
+    "id": "truffe",
+    "name": "Truffe",
+    "family": "Terreux",
+    "description": "Un accord sombre et terreux inspiré de la truffe.",
+    "nameEn": "Truffle",
+    "descriptionEn": "A dark, earthy accord inspired by truffle."
+  },
+  {
+    "id": "prune",
+    "name": "Prune",
+    "family": "Fruité",
+    "description": "Un accord de fruit à noyau, charnu, doux et parfois liquoreux.",
+    "nameEn": "Plum",
+    "descriptionEn": "A fleshy, sweet stone fruit accord with sometimes boozy facets."
+  },
+  {
+    "id": "girofle",
+    "name": "Clou de girofle",
+    "family": "Épicé",
+    "description": "Une épice chaude et sèche, aux accents aromatiques intenses.",
+    "nameEn": "Clove",
+    "descriptionEn": "A warm, dry spice with intense aromatic facets."
+  },
+  {
+    "id": "coing",
+    "name": "Coing",
+    "family": "Fruité",
+    "description": "Un accord fruité jaune, doux et acidulé, parfois évoquant la poire.",
+    "nameEn": "Quince",
+    "descriptionEn": "A sweet, tart yellow fruit accord that can recall pear."
+  },
+  {
+    "id": "sesame",
+    "name": "Sésame",
+    "family": "Gourmand",
+    "description": "Un accord doux de graine, parfois grillé et légèrement noisetté.",
+    "nameEn": "Sesame",
+    "descriptionEn": "A soft seed accord with sometimes toasted, nutty facets."
+  },
+  {
+    "id": "whisky",
+    "name": "Whisky",
+    "family": "Liquoreux",
+    "description": "Un accord de spiritueux aux nuances boisées et parfois fumées.",
+    "nameEn": "Whisky",
+    "descriptionEn": "A spirit accord with woody and sometimes smoky nuances."
+  },
+  {
+    "id": "sel",
+    "name": "Accord salé",
+    "family": "Minéral",
+    "description": "Une impression saline qui peut rappeler la peau ou l'air marin.",
+    "nameEn": "Salty accord",
+    "descriptionEn": "A salty impression that can recall skin or sea air."
+  },
+  {
+    "id": "concombre",
+    "name": "Concombre",
+    "family": "Vert",
+    "description": "Un accord vert, aqueux et croquant.",
+    "nameEn": "Cucumber",
+    "descriptionEn": "A green, watery and crisp accord."
+  },
+  {
+    "id": "raisin",
+    "name": "Raisin",
+    "family": "Fruité",
+    "description": "Un accord de fruit juteux, pouvant rappeler le raisin noir.",
+    "nameEn": "Grape",
+    "descriptionEn": "A juicy fruit accord that can recall black grapes."
+  },
+  {
+    "id": "angelique",
+    "name": "Angélique",
+    "family": "Aromatique",
+    "description": "Une facette végétale musquée, verte et légèrement épicée.",
+    "nameEn": "Angelica",
+    "descriptionEn": "A musky botanical facet that is green and lightly spicy."
+  },
+  {
+    "id": "cola",
+    "name": "Cola",
+    "family": "Gourmand",
+    "description": "Un accord pétillant associant agrumes, épices et douceur sucrée.",
+    "nameEn": "Cola",
+    "descriptionEn": "A sparkling accord combining citrus, spices and sweetness."
+  },
+  {
+    "id": "fleurs-blanches",
+    "name": "Fleurs blanches",
+    "family": "Floral",
+    "description": "Un bouquet floral regroupant plusieurs évocations de fleurs blanches.",
+    "nameEn": "White flowers",
+    "descriptionEn": "A floral bouquet combining several white flower impressions."
+  },
+  {
+    "id": "mousse",
+    "name": "Accord mousse",
+    "family": "Chypré",
+    "description": "Une évocation de sous-bois vert et humide, dont l'interprétation varie.",
+    "nameEn": "Moss accord",
+    "descriptionEn": "An evocation of green, damp woodland whose interpretation varies."
+  },
+  {
+    "id": "lilas",
+    "name": "Lilas",
+    "family": "Floral",
+    "description": "Un accord floral tendre et printanier, parfois légèrement poudré.",
+    "nameEn": "Lilac",
+    "descriptionEn": "A gentle spring floral accord with sometimes lightly powdery facets."
+  },
+  {
+    "id": "pin",
+    "name": "Pin",
+    "family": "Boisé",
+    "description": "Une senteur de conifère, verte, résineuse et fraîche.",
+    "nameEn": "Pine",
+    "descriptionEn": "A green, resinous and fresh conifer scent."
+  },
+  {
+    "id": "sapin",
+    "name": "Baume de sapin",
+    "family": "Résineux",
+    "description": "Une senteur balsamique de conifère, douce et résineuse.",
+    "nameEn": "Fir balsam",
+    "descriptionEn": "A soft, resinous balsamic conifer scent."
+  },
+  {
+    "id": "lys",
+    "name": "Lys",
+    "family": "Floral",
+    "description": "Une fleur au caractère riche, solaire et parfois épicé.",
+    "nameEn": "Lily",
+    "descriptionEn": "A rich, sunny flower with sometimes spicy facets."
+  },
+  {
+    "id": "meringue",
+    "name": "Meringue",
+    "family": "Gourmand",
+    "description": "Un accord sucré et aérien qui évoque une meringue.",
+    "nameEn": "Meringue",
+    "descriptionEn": "An airy, sweet accord reminiscent of meringue."
+  },
+  {
+    "id": "glycine",
+    "name": "Glycine",
+    "family": "Floral",
+    "description": "Un accord floral doux, aérien et légèrement poudré.",
+    "nameEn": "Wisteria",
+    "descriptionEn": "A soft, airy floral accord with a lightly powdery facet."
+  },
+  {
+    "id": "ozonique",
+    "name": "Accord ozonique",
+    "family": "Frais",
+    "description": "Une évocation d'air frais et lumineux, parfois aqueuse.",
+    "nameEn": "Ozonic accord",
+    "descriptionEn": "An evocation of bright fresh air, sometimes with a watery facet."
+  },
+  {
+    "id": "herbes",
+    "name": "Herbes fraîches",
+    "family": "Aromatique",
+    "description": "Un bouquet aromatique qui évoque des herbes vertes et fraîches.",
+    "nameEn": "Fresh herbs",
+    "descriptionEn": "An aromatic bouquet reminiscent of fresh green herbs."
+  },
+  {
+    "id": "physcool",
+    "name": "Physcool",
+    "family": "Frais",
+    "description": "Une matière qui apporte une impression de fraîcheur vive.",
+    "nameEn": "Physcool",
+    "descriptionEn": "A material that brings an impression of lively freshness."
+  },
+  {
+    "id": "lys-papillon",
+    "name": "Lys papillon",
+    "family": "Floral",
+    "description": "Une évocation florale lumineuse, douce et légèrement épicée.",
+    "nameEn": "Butterfly lily",
+    "descriptionEn": "A soft, radiant floral impression with a lightly spicy facet."
+  },
+  {
+    "id": "baie-miracle",
+    "name": "Baie miracle",
+    "family": "Fruité",
+    "description": "Un accord fruité doux et acidulé inspiré de la baie miracle.",
+    "nameEn": "Miracle berry",
+    "descriptionEn": "A sweet, tart fruit accord inspired by miracle berry."
+  },
+  {
+    "id": "chene",
+    "name": "Bois de chêne",
+    "family": "Boisé",
+    "description": "Un bois chaleureux aux nuances sèches et parfois légèrement fumées.",
+    "nameEn": "Oakwood",
+    "descriptionEn": "A warm wood with dry and sometimes lightly smoky nuances."
+  },
+  {
+    "id": "cypres",
+    "name": "Cyprès",
+    "family": "Boisé",
+    "description": "Une senteur de conifère, verte, sèche et aromatique.",
+    "nameEn": "Cypress",
+    "descriptionEn": "A green, dry and aromatic conifer scent."
+  },
+  {
+    "id": "acajou",
+    "name": "Acajou",
+    "family": "Boisé",
+    "description": "Un accord de bois sombre, chaud et légèrement épicé.",
+    "nameEn": "Mahogany",
+    "descriptionEn": "A dark, warm and lightly spicy woody accord."
+  },
+  {
+    "id": "chantilly",
+    "name": "Chantilly",
+    "family": "Gourmand",
+    "description": "Un accord gourmand qui évoque une crème fouettée douce et aérienne.",
+    "nameEn": "Whipped cream",
+    "descriptionEn": "A gourmand accord evoking soft, airy whipped cream."
+  },
+  {
+    "id": "yuzu",
+    "name": "Yuzu",
+    "family": "Agrumes",
+    "description": "Un agrume aux facettes zestées, vives et légèrement amères.",
+    "nameEn": "Yuzu",
+    "descriptionEn": "A citrus fruit with bright, zesty and slightly bitter facets."
+  },
+  {
+    "id": "basilic",
+    "name": "Basilic",
+    "family": "Aromatique",
+    "description": "Une note végétale fraîche, herbacée et parfois poivrée.",
+    "nameEn": "Basil",
+    "descriptionEn": "A fresh herbal note with sometimes peppery facets."
+  },
+  {
+    "id": "reglisse",
+    "name": "Réglisse",
+    "family": "Gourmand",
+    "description": "Un accord doux et sombre, aux nuances anisées et boisées.",
+    "nameEn": "Liquorice",
+    "descriptionEn": "A sweet, dark accord with anise-like and woody nuances."
+  },
+  {
+    "id": "melon",
+    "name": "Melon",
+    "family": "Fruité",
+    "description": "Un accord fruité aqueux, frais et doux.",
+    "nameEn": "Melon",
+    "descriptionEn": "A fresh, sweet and watery fruit accord."
+  },
+  {
+    "id": "abricot",
+    "name": "Abricot",
+    "family": "Fruité",
+    "description": "Un accord de fruit à noyau, doux et velouté.",
+    "nameEn": "Apricot",
+    "descriptionEn": "A soft, velvety stone fruit accord."
+  },
+  {
+    "id": "tiare",
+    "name": "Tiaré",
+    "family": "Floral",
+    "description": "Un accord floral solaire et crémeux inspiré de la fleur de tiaré.",
+    "nameEn": "Tiare flower",
+    "descriptionEn": "A sunny, creamy floral accord inspired by the tiare flower."
+  },
+  {
+    "id": "fraise",
+    "name": "Fraise",
+    "family": "Fruité",
+    "description": "Un accord de fruit rouge doux, juteux et parfois acidulé.",
+    "nameEn": "Strawberry",
+    "descriptionEn": "A sweet, juicy red fruit accord with a sometimes tart edge."
+  },
+  {
+    "id": "immortelle",
+    "name": "Immortelle",
+    "family": "Floral",
+    "description": "Une note florale sèche aux nuances épicées, miellées ou de foin.",
+    "nameEn": "Immortelle",
+    "descriptionEn": "A dry floral note with spicy, honeyed or hay-like nuances."
+  },
+  {
+    "id": "galbanum",
+    "name": "Galbanum",
+    "family": "Vert",
+    "description": "Une résine aux facettes vertes, végétales et parfois amères.",
+    "nameEn": "Galbanum",
+    "descriptionEn": "A resin with green, botanical and sometimes bitter facets."
+  },
+  {
+    "id": "ambroxan",
+    "name": "Ambroxan",
+    "family": "Boisé",
+    "description": "Une matière ambrée et boisée, aux nuances sèches et musquées.",
+    "nameEn": "Ambroxan",
+    "descriptionEn": "An amber woody material with dry, musky nuances."
+  },
+  {
+    "id": "cedrat",
+    "name": "Cédrat",
+    "family": "Agrumes",
+    "description": "Un agrume au zeste épais, vif, légèrement amer et épicé.",
+    "nameEn": "Citron fruit",
+    "descriptionEn": "A citrus fruit with a thick, bright, slightly bitter and spicy peel."
+  },
+  {
+    "id": "mate",
+    "name": "Maté",
+    "family": "Aromatique",
+    "description": "Une note de feuilles sèches, herbacée et parfois légèrement fumée.",
+    "nameEn": "Mate",
+    "descriptionEn": "A dry leafy note with herbal and sometimes lightly smoky nuances."
+  },
+  {
+    "id": "vodka",
+    "name": "Vodka",
+    "family": "Liquoreux",
+    "description": "Un accord de spiritueux souvent interprété de façon fraîche et transparente.",
+    "nameEn": "Vodka accord",
+    "descriptionEn": "A spirit accord often interpreted with a fresh, transparent character."
+  },
+  {
+    "id": "baume-perou",
+    "name": "Baume du Pérou",
+    "family": "Résineux",
+    "description": "Une note balsamique chaude et douce, aux facettes vanillées.",
+    "nameEn": "Peru balsam",
+    "descriptionEn": "A warm, sweet balsamic note with vanilla-like facets."
+  },
+  {
+    "id": "baume-tolu",
+    "name": "Baume de Tolu",
+    "family": "Résineux",
+    "description": "Une résine douce, chaude et balsamique, aux nuances ambrées.",
+    "nameEn": "Tolu balsam",
+    "descriptionEn": "A soft, warm balsamic resin with amber nuances."
+  },
+  {
+    "id": "cade",
+    "name": "Cade",
+    "family": "Boisé",
+    "description": "Une senteur boisée sèche, fumée et parfois goudronnée.",
+    "nameEn": "Cade",
+    "descriptionEn": "A dry woody scent with smoky and sometimes tar-like facets."
+  },
+  {
+    "id": "muguet",
+    "name": "Muguet",
+    "family": "Floral",
+    "description": "Un accord floral frais, vert et délicat inspiré des clochettes de muguet.",
+    "nameEn": "Lily of the valley",
+    "descriptionEn": "A fresh, green and delicate floral accord inspired by lily of the valley."
+  },
+  {
+    "id": "pistache",
+    "name": "Pistache",
+    "family": "Gourmand",
+    "description": "Un accord de fruit à coque, doux, crémeux et légèrement grillé.",
+    "nameEn": "Pistachio",
+    "descriptionEn": "A soft, creamy nutty accord with lightly toasted facets."
+  },
+  {
+    "id": "tulipe",
+    "name": "Tulipe",
+    "family": "Floral",
+    "description": "Un accord floral frais et vert inspiré de la tulipe.",
+    "nameEn": "Tulip",
+    "descriptionEn": "A fresh, green floral accord inspired by tulips."
+  },
+  {
+    "id": "mirabelle",
+    "name": "Mirabelle",
+    "family": "Fruité",
+    "description": "Un accord de petite prune jaune, doux, fruité et juteux.",
+    "nameEn": "Mirabelle plum",
+    "descriptionEn": "A sweet, juicy fruit accord inspired by small yellow plums."
+  },
+  {
+    "id": "papyrus",
+    "name": "Papyrus",
+    "family": "Boisé",
+    "description": "Une facette boisée sèche, végétale et parfois terreuse.",
+    "nameEn": "Papyrus",
+    "descriptionEn": "A dry woody facet with botanical and sometimes earthy nuances."
+  },
+  {
+    "id": "fleur-gingembre",
+    "name": "Fleur de gingembre",
+    "family": "Floral",
+    "description": "Un accord floral lumineux, frais et légèrement épicé, inspiré de la fleur de gingembre.",
+    "nameEn": "Ginger flower",
+    "descriptionEn": "A bright, fresh and lightly spicy floral accord inspired by ginger flower."
+  },
+  {
+    "id": "mousse-cotiere",
+    "name": "Mousse côtière",
+    "family": "Aquatique",
+    "description": "Une évocation de mousse humide et d'air marin, distincte de la mousse de chêne.",
+    "nameEn": "Coastal moss",
+    "descriptionEn": "An evocation of damp moss and sea air, distinct from oakmoss."
+  },
+  {
+    "id": "citron-caviar",
+    "name": "Citron caviar",
+    "family": "Agrumes",
+    "description": "Un agrume australien aux facettes vives, vertes et acidulées.",
+    "nameEn": "Finger lime",
+    "descriptionEn": "An Australian citrus fruit with bright, green and tart facets."
+  },
+  {
+    "id": "coriandre",
+    "name": "Coriandre",
+    "family": "Aromatique",
+    "description": "Une senteur aromatique et épicée, fraîche et légèrement citronnée.",
+    "nameEn": "Coriander",
+    "descriptionEn": "A fresh aromatic spice scent with a light citrus edge."
+  },
+  {
+    "id": "peche-desert",
+    "name": "Pêche du désert",
+    "family": "Fruité",
+    "description": "Un accord fruité acidulé inspiré de la pêche du désert australienne.",
+    "nameEn": "Desert peach",
+    "descriptionEn": "A tart fruit accord inspired by Australian desert peach."
+  },
+  {
+    "id": "kunzea",
+    "name": "Kunzea",
+    "family": "Aromatique",
+    "description": "Une senteur végétale aromatique, fraîche et herbacée.",
+    "nameEn": "Kunzea",
+    "descriptionEn": "A fresh, herbal aromatic botanical scent."
+  },
+  {
+    "id": "tea-tree-cotier",
+    "name": "Tea tree côtier",
+    "family": "Aromatique",
+    "description": "Une évocation végétale et fleurie inspirée du tea tree côtier australien.",
+    "nameEn": "Coastal tea tree",
+    "descriptionEn": "A botanical floral impression inspired by Australian coastal tea tree."
+  },
+  {
+    "id": "cire-coco",
+    "name": "Cire de coco",
+    "family": "Gourmand",
+    "description": "Un accord doux et crémeux évoquant la cire de coco.",
+    "nameEn": "Coconut wax",
+    "descriptionEn": "A soft, creamy accord reminiscent of coconut wax."
+  },
+  {
+    "id": "bois-rose-desert",
+    "name": "Bois de rose du désert",
+    "family": "Boisé",
+    "description": "Une senteur de bois australien sec et chaleureux aux nuances résineuses.",
+    "nameEn": "Desert rosewood",
+    "descriptionEn": "A dry, warm Australian woody scent with resinous nuances."
+  },
+  {
+    "id": "thym",
+    "name": "Thym",
+    "family": "Aromatique",
+    "description": "Une senteur herbacée, sèche et aromatique, parfois légèrement épicée.",
+    "nameEn": "Thyme",
+    "descriptionEn": "A dry, herbal aromatic scent with sometimes lightly spicy facets."
+  },
+  {
+    "id": "cypres-bleu",
+    "name": "Cyprès bleu",
+    "family": "Boisé",
+    "description": "Un bois de conifère australien frais, résineux et légèrement fumé.",
+    "nameEn": "Blue cypress",
+    "descriptionEn": "A fresh, resinous and lightly smoky Australian conifer wood scent."
+  },
+  {
+    "id": "boronia",
+    "name": "Boronia",
+    "family": "Floral",
+    "description": "Une fleur australienne aux nuances riches, douces et fruitées.",
+    "nameEn": "Boronia",
+    "descriptionEn": "An Australian flower with rich, soft and fruity nuances."
+  },
+  {
+    "id": "algues",
+    "name": "Algues",
+    "family": "Aquatique",
+    "description": "Un accord marin végétal, salin et parfois légèrement humide.",
+    "nameEn": "Seaweed",
+    "descriptionEn": "A botanical marine accord with salty and sometimes damp nuances."
+  },
+  {
+    "id": "cumin",
+    "name": "Cumin",
+    "family": "Épicé",
+    "description": "Une épice chaude et sèche, aux nuances parfois animales.",
+    "nameEn": "Cumin",
+    "descriptionEn": "A warm, dry spice with sometimes animalic nuances."
+  },
+  {
+    "id": "lie-vin",
+    "name": "Lie de vin",
+    "family": "Liquoreux",
+    "description": "Un accord évoquant le vin, la fermentation et les fruits mûrs.",
+    "nameEn": "Wine lees accord",
+    "descriptionEn": "An accord evoking wine, fermentation and ripe fruit."
+  },
+  {
+    "id": "orange-amere",
+    "name": "Orange amère",
+    "family": "Agrumes",
+    "description": "Un agrume vif à l'amertume zestée et légèrement verte.",
+    "nameEn": "Bitter orange",
+    "descriptionEn": "A lively citrus note with zesty, slightly green bitterness."
+  },
+  {
+    "id": "heliotrope",
+    "name": "Héliotrope",
+    "family": "Poudré",
+    "description": "Une fleur reconstituée aux facettes poudrées, amandées et vanillées.",
+    "nameEn": "Heliotrope",
+    "descriptionEn": "A recreated flower with powdery, almond and vanilla facets."
+  },
+  {
+    "id": "piment",
+    "name": "Piment",
+    "family": "Épicé",
+    "description": "Une facette épicée, sèche et chaude pouvant évoquer le poivron.",
+    "nameEn": "Capsicum",
+    "descriptionEn": "A dry, warm spicy facet that can recall peppers."
+  },
+  {
+    "id": "aubepine",
+    "name": "Aubépine",
+    "family": "Floral",
+    "description": "Une senteur florale douce, poudrée et légèrement amandée.",
+    "nameEn": "Hawthorn",
+    "descriptionEn": "A soft floral scent with powdery and lightly almond-like nuances."
+  },
+  {
+    "id": "foin",
+    "name": "Foin",
+    "family": "Vert",
+    "description": "Une senteur d'herbes séchées, douce et légèrement coumarinée.",
+    "nameEn": "Hay",
+    "descriptionEn": "A soft dried-grass scent with gentle coumarinic nuances."
+  },
+  {
+    "id": "poivre-timut",
+    "name": "Poivre Timut",
+    "family": "Épicé",
+    "description": "Une épice zestée dont les facettes évoquent le pamplemousse.",
+    "nameEn": "Timut pepper",
+    "descriptionEn": "A zesty spice with facets reminiscent of grapefruit."
+  },
+  {
+    "id": "petitgrain",
+    "name": "Petitgrain",
+    "family": "Vert",
+    "description": "Une note verte et hespéridée issue des feuilles et rameaux d'agrumes.",
+    "nameEn": "Petitgrain",
+    "descriptionEn": "A green citrus note obtained from citrus leaves and twigs."
+  },
+  {
+    "id": "bubble-gum",
+    "name": "Accord bubble-gum",
+    "family": "Gourmand",
+    "description": "Un accord sucré et fruité qui évoque le chewing-gum.",
+    "nameEn": "Bubble gum accord",
+    "descriptionEn": "A sweet, fruity accord reminiscent of chewing gum."
+  },
+  {
+    "id": "jacinthe",
+    "name": "Jacinthe",
+    "family": "Floral",
+    "description": "Une fleur verte et fraîche aux nuances de tige et de terre humide.",
+    "nameEn": "Hyacinth",
+    "descriptionEn": "A fresh green flower with stem-like and damp-earth nuances."
+  },
+  {
+    "id": "cassie",
+    "name": "Cassie",
+    "family": "Floral",
+    "description": "Une fleur jaune d'acacia aux facettes miellées, poudrées et légèrement animales.",
+    "nameEn": "Cassie flower",
+    "descriptionEn": "A yellow acacia flower with honeyed, powdery and lightly animalic facets."
+  }
+]

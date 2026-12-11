@@ -1,0 +1,842 @@
+[
+  {
+    "id": "aldehydic",
+    "label": "Aldéhydé",
+    "labelEn": "Aldehydic",
+    "group": "fresh",
+    "color": "#dceaa8",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "amber",
+    "label": "Ambré",
+    "labelEn": "Amber",
+    "group": "amber",
+    "color": "#e7b974",
+    "sourceUrl": "https://beta.fragrantica.com/perfume/Montale/Arabians-Tonka-57384.html",
+    "sourceKind": "fragrantica-observed",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "animalic",
+    "label": "Animal",
+    "labelEn": "Animalic",
+    "group": "animalic",
+    "color": "#d5c5b2",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "aquatic",
+    "label": "Aquatique",
+    "labelEn": "Aquatic",
+    "group": "fresh",
+    "color": "#dceaa8",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "aromatic",
+    "label": "Aromatique",
+    "labelEn": "Aromatic",
+    "group": "green",
+    "color": "#bfd0a4",
+    "sourceUrl": "https://beta.fragrantica.com/perfume/Parfums-de-Marly/Layton-39314.html",
+    "sourceKind": "fragrantica-observed",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "citrus",
+    "label": "Hespéridé",
+    "labelEn": "Citrus",
+    "group": "fresh",
+    "color": "#dceaa8",
+    "sourceUrl": "https://beta.fragrantica.com/perfume/Parfums-de-Marly/Layton-39314.html",
+    "sourceKind": "fragrantica-observed",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "earthy",
+    "label": "Terreux",
+    "labelEn": "Earthy",
+    "group": "woods",
+    "color": "#c6b995",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "floral",
+    "label": "Floral",
+    "labelEn": "Floral",
+    "group": "flowers",
+    "color": "#e5c7ce",
+    "sourceUrl": "https://www.fragrantica.com/perfume/-30529.html",
+    "sourceKind": "fragrantica-observed",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "fresh",
+    "label": "Frais",
+    "labelEn": "Fresh",
+    "group": "fresh",
+    "color": "#dceaa8",
+    "sourceUrl": "https://beta.fragrantica.com/perfume/Parfums-de-Marly/Layton-39314.html",
+    "sourceKind": "fragrantica-observed",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "fresh-spicy",
+    "label": "Épicé frais",
+    "labelEn": "Fresh Spicy",
+    "group": "spices",
+    "color": "#d6b093",
+    "sourceUrl": "https://beta.fragrantica.com/perfume/Parfums-de-Marly/Layton-39314.html",
+    "sourceKind": "fragrantica-observed",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "fruity",
+    "label": "Fruité",
+    "labelEn": "Fruity",
+    "group": "fruits",
+    "color": "#ebc7a3",
+    "sourceUrl": "https://beta.fragrantica.com/perfume/Parfums-de-Marly/Layton-39314.html",
+    "sourceKind": "fragrantica-observed",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "green",
+    "label": "Vert",
+    "labelEn": "Green",
+    "group": "green",
+    "color": "#bfd0a4",
+    "sourceUrl": "https://www.fragrantica.com/perfume/Parfums%20de%20Marly/Parfums-de-Marly-Delina-43871.html",
+    "sourceKind": "fragrantica-observed",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "herbal",
+    "label": "Herbacé",
+    "labelEn": "Herbal",
+    "group": "green",
+    "color": "#bfd0a4",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "lactonic",
+    "label": "Lacté",
+    "labelEn": "Lactonic",
+    "group": "gourmand",
+    "color": "#e7d2b1",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "leather",
+    "label": "Cuiré",
+    "labelEn": "Leather",
+    "group": "animalic",
+    "color": "#d5c5b2",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "marine",
+    "label": "Marin",
+    "labelEn": "Marine",
+    "group": "fresh",
+    "color": "#dceaa8",
+    "sourceUrl": "https://www.fragrantica.com/perfumes/Giorgio-Armani/Acqua-di-Gio-410.html",
+    "sourceKind": "fragrantica-observed",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "mossy",
+    "label": "Moussu",
+    "labelEn": "Mossy",
+    "group": "woods",
+    "color": "#c6b995",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "musky",
+    "label": "Musqué",
+    "labelEn": "Musky",
+    "group": "animalic",
+    "color": "#d5c5b2",
+    "sourceUrl": "https://www.fragrantica.com/perfume/Parfums%20de%20Marly/Parfums-de-Marly-Delina-43871.html",
+    "sourceKind": "fragrantica-observed",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "oud",
+    "label": "Oud",
+    "labelEn": "Oud",
+    "group": "woods",
+    "color": "#c6b995",
+    "sourceUrl": "https://beta.fragrantica.com/perfume/Montale/Arabians-Tonka-57384.html",
+    "sourceKind": "fragrantica-observed",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "ozonic",
+    "label": "Ozonique",
+    "labelEn": "Ozonic",
+    "group": "fresh",
+    "color": "#dceaa8",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "patchouli",
+    "label": "Patchouli",
+    "labelEn": "Patchouli",
+    "group": "woods",
+    "color": "#c6b995",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "powdery",
+    "label": "Poudré",
+    "labelEn": "Powdery",
+    "group": "flowers",
+    "color": "#e5c7ce",
+    "sourceUrl": "https://beta.fragrantica.com/perfume/Parfums-de-Marly/Layton-39314.html",
+    "sourceKind": "fragrantica-observed",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "rose",
+    "label": "Rosé",
+    "labelEn": "Rose",
+    "group": "flowers",
+    "color": "#e5c7ce",
+    "sourceUrl": "https://www.fragrantica.com/perfume/Parfums%20de%20Marly/Parfums-de-Marly-Delina-43871.html",
+    "sourceKind": "fragrantica-observed",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "salty",
+    "label": "Salé",
+    "labelEn": "Salty",
+    "group": "fresh",
+    "color": "#dceaa8",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "smoky",
+    "label": "Fumé",
+    "labelEn": "Smoky",
+    "group": "woods",
+    "color": "#c6b995",
+    "sourceUrl": "https://www.fragrantica.com/perfume/Chanel/Bleu-de-Chanel-Eau-de-Parfum-25967.html",
+    "sourceKind": "fragrantica-observed",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "soft-spicy",
+    "label": "Épicé doux",
+    "labelEn": "Soft Spicy",
+    "group": "spices",
+    "color": "#d6b093",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "sweet",
+    "label": "Sucré",
+    "labelEn": "Sweet",
+    "group": "gourmand",
+    "color": "#e7d2b1",
+    "sourceUrl": "https://www.fragrantica.com/perfume/-30529.html",
+    "sourceKind": "fragrantica-observed",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "tobacco",
+    "label": "Tabac",
+    "labelEn": "Tobacco",
+    "group": "woods",
+    "color": "#c6b995",
+    "sourceUrl": "https://www.fragrantica.com/perfume/-30529.html",
+    "sourceKind": "fragrantica-observed",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "tropical",
+    "label": "Tropical",
+    "labelEn": "Tropical",
+    "group": "fruits",
+    "color": "#ebc7a3",
+    "sourceUrl": "https://www.fragrantica.com/perfume/Parfums%20de%20Marly/Parfums-de-Marly-Delina-43871.html",
+    "sourceKind": "fragrantica-observed",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "vanilla",
+    "label": "Vanillé",
+    "labelEn": "Vanilla",
+    "group": "gourmand",
+    "color": "#e7d2b1",
+    "sourceUrl": "https://beta.fragrantica.com/perfume/Parfums-de-Marly/Layton-39314.html",
+    "sourceKind": "fragrantica-observed",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "warm-spicy",
+    "label": "Épicé chaud",
+    "labelEn": "Warm Spicy",
+    "group": "spices",
+    "color": "#d6b093",
+    "sourceUrl": "https://beta.fragrantica.com/perfume/Parfums-de-Marly/Layton-39314.html",
+    "sourceKind": "fragrantica-observed",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "white-floral",
+    "label": "Fleurs blanches",
+    "labelEn": "White Floral",
+    "group": "flowers",
+    "color": "#e5c7ce",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "woody",
+    "label": "Boisé",
+    "labelEn": "Woody",
+    "group": "woods",
+    "color": "#c6b995",
+    "sourceUrl": "https://beta.fragrantica.com/perfume/Parfums-de-Marly/Layton-39314.html",
+    "sourceKind": "fragrantica-observed",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "yellow-floral",
+    "label": "Fleurs jaunes",
+    "labelEn": "Yellow Floral",
+    "group": "flowers",
+    "color": "#e5c7ce",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "almond",
+    "label": "Amande",
+    "labelEn": "Almond",
+    "group": "gourmand",
+    "color": "#e7d2b1",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "balsamic",
+    "label": "Balsamique",
+    "labelEn": "Balsamic",
+    "group": "amber",
+    "color": "#e7b974",
+    "sourceUrl": "https://www.fragrantica.com/perfume/Chanel/Bleu-de-Chanel-Eau-de-Parfum-25967.html",
+    "sourceKind": "fragrantica-observed",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "beeswax",
+    "label": "Cire d’abeille",
+    "labelEn": "Beeswax",
+    "group": "animalic",
+    "color": "#d5c5b2",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "bitter",
+    "label": "Amer",
+    "labelEn": "Bitter",
+    "group": "gourmand",
+    "color": "#e7d2b1",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "cacao",
+    "label": "Cacao",
+    "labelEn": "Cacao",
+    "group": "gourmand",
+    "color": "#e7d2b1",
+    "sourceUrl": "https://www.fragrantica.com/perfume/Tom-Ford/Private-Blend-Tobacco-Vanille-1825.html",
+    "sourceKind": "fragrantica-observed",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "camphor",
+    "label": "Camphré",
+    "labelEn": "Camphor",
+    "group": "green",
+    "color": "#bfd0a4",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "cannabis",
+    "label": "Cannabis",
+    "labelEn": "Cannabis",
+    "group": "green",
+    "color": "#bfd0a4",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "caramel",
+    "label": "Caramel",
+    "labelEn": "Caramel",
+    "group": "gourmand",
+    "color": "#e7d2b1",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "cherry",
+    "label": "Cerise",
+    "labelEn": "Cherry",
+    "group": "fruits",
+    "color": "#ebc7a3",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "chocolate",
+    "label": "Chocolat",
+    "labelEn": "Chocolate",
+    "group": "gourmand",
+    "color": "#e7d2b1",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "cinnamon",
+    "label": "Cannelle",
+    "labelEn": "Cinnamon",
+    "group": "spices",
+    "color": "#d6b093",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "coca-cola",
+    "label": "Cola",
+    "labelEn": "Coca-cola",
+    "group": "gourmand",
+    "color": "#e7d2b1",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "coconut",
+    "label": "Noix de coco",
+    "labelEn": "Coconut",
+    "group": "gourmand",
+    "color": "#e7d2b1",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "coffee",
+    "label": "Café",
+    "labelEn": "Coffee",
+    "group": "gourmand",
+    "color": "#e7d2b1",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "conifer",
+    "label": "Conifère",
+    "labelEn": "Conifer",
+    "group": "woods",
+    "color": "#c6b995",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "honey",
+    "label": "Miellé",
+    "labelEn": "Honey",
+    "group": "gourmand",
+    "color": "#e7d2b1",
+    "sourceUrl": "https://www.fragrantica.com/perfume/-30529.html",
+    "sourceKind": "fragrantica-observed",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "iris",
+    "label": "Irisé",
+    "labelEn": "Iris",
+    "group": "flowers",
+    "color": "#e5c7ce",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "lavender",
+    "label": "Lavandé",
+    "labelEn": "Lavender",
+    "group": "flowers",
+    "color": "#e5c7ce",
+    "sourceUrl": "https://beta.fragrantica.com/perfume/Parfums-de-Marly/Layton-39314.html",
+    "sourceKind": "fragrantica-observed",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "metallic",
+    "label": "Métallique",
+    "labelEn": "Metallic",
+    "group": "unusual",
+    "color": "#d2d4cd",
+    "sourceUrl": "https://beta.fragrantica.com/perfume/Montale/Arabians-Tonka-57384.html",
+    "sourceKind": "fragrantica-observed",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "mineral",
+    "label": "Minéral",
+    "labelEn": "Mineral",
+    "group": "unusual",
+    "color": "#d2d4cd",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "nutty",
+    "label": "Fruits à coque",
+    "labelEn": "Nutty",
+    "group": "gourmand",
+    "color": "#e7d2b1",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "rum",
+    "label": "Rhum",
+    "labelEn": "Rum",
+    "group": "drinks",
+    "color": "#d5b99c",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "sand",
+    "label": "Sable",
+    "labelEn": "Sand",
+    "group": "unusual",
+    "color": "#d2d4cd",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "soapy",
+    "label": "Savonneux",
+    "labelEn": "Soapy",
+    "group": "fresh",
+    "color": "#dceaa8",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "sour",
+    "label": "Acidulé",
+    "labelEn": "Sour",
+    "group": "fruits",
+    "color": "#ebc7a3",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "tuberose",
+    "label": "Tubéreuse",
+    "labelEn": "Tuberose",
+    "group": "flowers",
+    "color": "#e5c7ce",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "violet",
+    "label": "Violette",
+    "labelEn": "Violet",
+    "group": "flowers",
+    "color": "#e5c7ce",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "whiskey",
+    "label": "Whisky",
+    "labelEn": "Whiskey",
+    "group": "drinks",
+    "color": "#d5b99c",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "alcohol",
+    "label": "Alcoolisé",
+    "labelEn": "Alcohol",
+    "group": "drinks",
+    "color": "#d5b99c",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "anis",
+    "label": "Anisé",
+    "labelEn": "Anis",
+    "group": "spices",
+    "color": "#d6b093",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "champagne",
+    "label": "Champagne",
+    "labelEn": "Champagne",
+    "group": "drinks",
+    "color": "#d5b99c",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "clay",
+    "label": "Argile",
+    "labelEn": "Clay",
+    "group": "unusual",
+    "color": "#d2d4cd",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "oily",
+    "label": "Huileux",
+    "labelEn": "Oily",
+    "group": "unusual",
+    "color": "#d2d4cd",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "paper",
+    "label": "Papier",
+    "labelEn": "Paper",
+    "group": "unusual",
+    "color": "#d2d4cd",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "sake",
+    "label": "Saké",
+    "labelEn": "Sake",
+    "group": "drinks",
+    "color": "#d5b99c",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "savory",
+    "label": "Savoureux",
+    "labelEn": "Savory",
+    "group": "unusual",
+    "color": "#d2d4cd",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "vodka",
+    "label": "Vodka",
+    "labelEn": "Vodka",
+    "group": "drinks",
+    "color": "#d5b99c",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "wine",
+    "label": "Vin",
+    "labelEn": "Wine",
+    "group": "drinks",
+    "color": "#d5b99c",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "asphalt",
+    "label": "Asphalte",
+    "labelEn": "Asphalt",
+    "group": "unusual",
+    "color": "#d2d4cd",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "bacon",
+    "label": "Bacon",
+    "labelEn": "Bacon",
+    "group": "unusual",
+    "color": "#d2d4cd",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "brown-scotch-tape",
+    "label": "Ruban adhésif brun",
+    "labelEn": "Brown Scotch Tape",
+    "group": "unusual",
+    "color": "#d2d4cd",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "gasoline",
+    "label": "Essence",
+    "labelEn": "Gasoline",
+    "group": "unusual",
+    "color": "#d2d4cd",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "hot-iron",
+    "label": "Fer chaud",
+    "labelEn": "Hot Iron",
+    "group": "unusual",
+    "color": "#d2d4cd",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "industrial-glue",
+    "label": "Colle industrielle",
+    "labelEn": "Industrial Glue",
+    "group": "unusual",
+    "color": "#d2d4cd",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "meat",
+    "label": "Viande",
+    "labelEn": "Meat",
+    "group": "unusual",
+    "color": "#d2d4cd",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "plastic",
+    "label": "Plastique",
+    "labelEn": "Plastic",
+    "group": "unusual",
+    "color": "#d2d4cd",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "rubber",
+    "label": "Caoutchouc",
+    "labelEn": "Rubber",
+    "group": "unusual",
+    "color": "#d2d4cd",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "tennis-ball",
+    "label": "Balle de tennis",
+    "labelEn": "Tennis Ball",
+    "group": "unusual",
+    "color": "#d2d4cd",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "vinyl",
+    "label": "Vinyle",
+    "labelEn": "Vinyl",
+    "group": "unusual",
+    "color": "#d2d4cd",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "wet-plaster",
+    "label": "Plâtre humide",
+    "labelEn": "Wet Plaster",
+    "group": "unusual",
+    "color": "#d2d4cd",
+    "sourceUrl": "https://www.reddit.com/r/fragrance/comments/1el70dw/a_list_of_all_main_accords_from_fragrantica/",
+    "sourceKind": "community-inventory",
+    "checkedAt": "2026-12-09"
+  }
+]

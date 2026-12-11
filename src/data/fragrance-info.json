@@ -1,0 +1,2335 @@
+{
+  "pdm-layton": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Parfums_de_Marly/Layton",
+    "checkedAt": "2026-12-10",
+    "year": 2016,
+    "perfumer": "Hamid Merati-Kashani, DSM-Firmenich"
+  },
+  "pdm-althair": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Parfums_de_Marly/althair",
+    "checkedAt": "2026-12-10",
+    "year": 2023,
+    "perfumer": "Hamid Merati-Kashani, Ilias Ermenidis"
+  },
+  "pdm-delina": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Parfums_de_Marly/Delina",
+    "checkedAt": "2026-12-10",
+    "year": 2017,
+    "perfumer": "Quentin Bisch, Givaudan"
+  },
+  "initio-side-effect": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Initio/side-effect-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2016
+  },
+  "initio-oud-for-greatness": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Initio/oud-for-greatness-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2018
+  },
+  "xerjoff-naxos": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Xerjoff/naxos",
+    "checkedAt": "2026-12-10",
+    "year": 2015
+  },
+  "xerjoff-erba-pura": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Xerjoff/Erba_Pura",
+    "checkedAt": "2026-12-10",
+    "year": 2013,
+    "perfumer": "Christian Carbonnel a.k.a. Chris Maurice"
+  },
+  "creed-aventus": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Creed/aventus",
+    "checkedAt": "2026-12-10",
+    "year": 2010,
+    "perfumer": "Jean-Christophe Hérault"
+  },
+  "mfk-grand-soir": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Maison_Francis_Kurkdjian/grand-soir-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2016,
+    "perfumer": "Francis Kurkdjian"
+  },
+  "kilian-angels-share": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Kilian/angels-share-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2020,
+    "perfumer": "Benoist Lapouza"
+  },
+  "amouage-guidance": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Amouage/guidance-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2023,
+    "perfumer": "Quentin Bisch"
+  },
+  "nishane-hacivat": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Nishane/Hacivat",
+    "checkedAt": "2026-12-10",
+    "year": 2017,
+    "perfumer": "Jorge Lee"
+  },
+  "mancera-cedrat-boise": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Mancera/Cedrat_Boise",
+    "checkedAt": "2026-12-10",
+    "year": 2011
+  },
+  "montale-arabians-tonka": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Montale/arabians-tonka",
+    "checkedAt": "2026-12-10",
+    "year": 2019
+  },
+  "ex-nihilo-blue-talisman": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Ex_Nihilo/blue-talisman-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2023,
+    "perfumer": "Jordi Fernández, Givaudan"
+  },
+  "byredo-bal-dafrique": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Byredo/Bal_d_Afrique_Eau_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2009,
+    "perfumer": "Jérôme Epinette"
+  },
+  "matiere-vanilla-powder": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/matiere-premiere/vanilla-powder-eau-de-parfum-1",
+    "checkedAt": "2026-12-10",
+    "year": 2023,
+    "perfumer": "Aurélien Guichard, Takasago / 高砂"
+  },
+  "shl-god-of-fire": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Stephane_Humbert_Lucas/god-of-fire",
+    "checkedAt": "2026-12-10",
+    "year": 2022,
+    "perfumer": "Stéphane Humbert Lucas"
+  },
+  "pdm-herod": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Parfums_de_Marly/Royal_Essence_Herod",
+    "checkedAt": "2026-12-10",
+    "year": 2012,
+    "perfumer": "Olivier Pescheux"
+  },
+  "pdm-greenley": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Parfums_de_Marly/greenley",
+    "checkedAt": "2026-12-10",
+    "year": 2020,
+    "perfumer": "Nathalie Templer"
+  },
+  "pdm-oriana": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Parfums_de_Marly/oriana",
+    "checkedAt": "2026-12-10",
+    "year": 2021,
+    "perfumer": "Nathalie Lorson, Hamid Merati-Kashani"
+  },
+  "bdk-gris-charnel": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/bdk_Parfums/gris-charnel-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2019,
+    "perfumer": "Mathilde Bijaoui"
+  },
+  "initio-rehab": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Initio/Rehab",
+    "checkedAt": "2026-12-10",
+    "year": 2018
+  },
+  "xerjoff-alexandria-ii": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Xerjoff/Alexandria_II_Pure_Attar",
+    "checkedAt": "2026-12-10",
+    "year": 2017,
+    "perfumer": "Christian Carbonnel a.k.a. Chris Maurice"
+  },
+  "pdm-pegasus": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Parfums_de_Marly/Pegasus",
+    "checkedAt": "2026-12-10",
+    "year": 2011,
+    "perfumer": "Hamid Merati-Kashani"
+  },
+  "xerjoff-lira": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/casamorati/lira-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2011
+  },
+  "creed-silver-mountain-water": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Creed/Silver_Mountain_Water",
+    "checkedAt": "2026-12-10",
+    "year": 1995
+  },
+  "initio-musk-therapy": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Initio/musk-therapy-extrait-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2021
+  },
+  "initio-paragon": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Initio/paragon",
+    "checkedAt": "2026-12-10",
+    "year": 2022
+  },
+  "creed-virgin-island-water": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Creed/Virgin_Island_Water",
+    "checkedAt": "2026-12-10",
+    "year": 2007
+  },
+  "xerjoff-torino21": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Xerjoff/torino21",
+    "checkedAt": "2026-12-10",
+    "year": 2021
+  },
+  "mfk-gentle-fluidity-gold": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Maison_Francis_Kurkdjian/gentle-fluidity-gold-eau-de-parfum-1",
+    "checkedAt": "2026-12-10",
+    "year": 2019,
+    "perfumer": "Francis Kurkdjian"
+  },
+  "creed-green-irish-tweed": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Creed/Green_Irish_Tweed",
+    "checkedAt": "2026-12-10",
+    "year": 1985,
+    "perfumer": "Pierre Bourdon"
+  },
+  "mfk-oud-satin-mood": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Maison_Francis_Kurkdjian/Oud_Satin_Mood_Eau_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2015,
+    "perfumer": "Francis Kurkdjian"
+  },
+  "mfk-aqua-universalis": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Maison_Francis_Kurkdjian/Aqua_Universalis_Eau_de_Toilette",
+    "checkedAt": "2026-12-10",
+    "year": 2009,
+    "perfumer": "Francis Kurkdjian"
+  },
+  "kilian-love-dont-be-shy": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Kilian/Love",
+    "checkedAt": "2026-12-10",
+    "year": 2007,
+    "perfumer": "Calice Becker"
+  },
+  "kilian-apple-brandy-on-the-rocks": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Kilian/apple-brandy-on-the-rocks",
+    "checkedAt": "2026-12-10",
+    "year": 2021,
+    "perfumer": "Sidonie Lancesseur"
+  },
+  "kilian-black-phantom": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Kilian/black-phantom-memento-mori",
+    "checkedAt": "2026-12-10",
+    "year": 2017,
+    "perfumer": "Sidonie Lancesseur"
+  },
+  "amouage-reflection-man": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Amouage/Reflection_Man",
+    "checkedAt": "2026-12-10",
+    "year": 2007,
+    "perfumer": "Lucas Sieuzac"
+  },
+  "amouage-interlude-man": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Amouage/Interlude_Man",
+    "checkedAt": "2026-12-10",
+    "year": 2012,
+    "perfumer": "Pierre Negrin"
+  },
+  "nishane-hundred-silent-ways": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Nishane/Hundred_Silent_Ways",
+    "checkedAt": "2026-12-10",
+    "year": 2016,
+    "perfumer": "Jorge Lee"
+  },
+  "nishane-wulong-cha": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Nishane/Wlng_Cha",
+    "checkedAt": "2026-12-10",
+    "year": 2014,
+    "perfumer": "Jorge Lee"
+  },
+  "mancera-roses-vanille": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Mancera/roses-vanille-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2011
+  },
+  "amouage-honour-woman": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Amouage/Honour_Woman",
+    "checkedAt": "2026-12-10",
+    "year": 2011,
+    "perfumer": "Alexandra Carlin, Violaine Collas"
+  },
+  "mancera-red-tobacco": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Mancera/Red_Tobacco",
+    "checkedAt": "2026-12-10",
+    "year": 2017
+  },
+  "mancera-instant-crush": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Mancera/Instant_Crush",
+    "checkedAt": "2026-12-10",
+    "year": 2019
+  },
+  "montale-intense-cafe": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Montale/Intense_Cafe",
+    "checkedAt": "2026-12-10",
+    "year": 2013
+  },
+  "montale-chocolate-greedy": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Montale/Chocolate_Greedy",
+    "checkedAt": "2026-12-10",
+    "year": 2007
+  },
+  "bdk-rouge-smoking": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/bdk_Parfums/rouge-smoking-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2018,
+    "perfumer": "Amélie Bourgeois"
+  },
+  "bdk-pas-ce-soir": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/bdk_Parfums/pas-ce-soir-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2016,
+    "perfumer": "Violaine Collas, Mane"
+  },
+  "matiere-santal-austral": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/matiere-premiere/santal-austral-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2019,
+    "perfumer": "Aurélien Guichard"
+  },
+  "matiere-encens-suave": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/matiere-premiere/encens-suave-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2019,
+    "perfumer": "Aurélien Guichard"
+  },
+  "matiere-parisian-musc": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/matiere-premiere/parisian-musc",
+    "checkedAt": "2026-12-10",
+    "year": 2019,
+    "perfumer": "Aurélien Guichard"
+  },
+  "shl-mango-kiss": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Stephane_Humbert_Lucas/soleil-de-jeddah-mango-kiss",
+    "checkedAt": "2026-12-10",
+    "year": 2022,
+    "perfumer": "Stéphane Humbert Lucas"
+  },
+  "byredo-mojave-ghost": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Byredo/Mojave_Ghost_Eau_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2014
+  },
+  "ex-nihilo-fleur-narcotique": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Ex_Nihilo/fleur-narcotique-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2013,
+    "perfumer": "Quentin Bisch, Givaudan"
+  },
+  "byredo-blanche": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Byredo/Blanche_Eau_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2009
+  },
+  "byredo-gypsy-water": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Byredo/Gypsy_Water_Eau_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2008,
+    "perfumer": "Jérôme Epinette"
+  },
+  "ex-nihilo-the-hedonist": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Ex_Nihilo/the-hedonist-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2021,
+    "perfumer": "Jordi Fernández"
+  },
+  "shl-venom-incarnat": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Stephane_Humbert_Lucas/venom-incarnat",
+    "checkedAt": "2026-12-10",
+    "year": 2022,
+    "perfumer": "Stéphane Humbert Lucas"
+  },
+  "pdm-perseus": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Parfums_de_Marly/perseus",
+    "checkedAt": "2026-12-10",
+    "year": 2024,
+    "perfumer": "Nathalie Templer"
+  },
+  "pdm-carlisle": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Parfums_de_Marly/Carlisle",
+    "checkedAt": "2026-12-10",
+    "year": 2015,
+    "perfumer": "Quentin Bisch"
+  },
+  "initio-blessed-baraka": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Initio/Blessed_Baraka",
+    "checkedAt": "2026-12-10",
+    "year": 2015
+  },
+  "initio-narcotic-delight": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Initio/narcotic-delight",
+    "checkedAt": "2026-12-10",
+    "year": 2024
+  },
+  "pdm-haltane": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Parfums_de_Marly/haltane",
+    "checkedAt": "2026-12-10",
+    "year": 2021,
+    "perfumer": "Jordi Fernández"
+  },
+  "initio-atomic-rose": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Initio/atomic-rose-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2019,
+    "perfumer": "Givaudan"
+  },
+  "xerjoff-tony-iommi-monkey-special": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Xerjoff/tony-iommi-monkey-special",
+    "checkedAt": "2026-12-10",
+    "year": 2021
+  },
+  "xerjoff-dolce-amalfi": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/casamorati/dolce-amalfi-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2017,
+    "perfumer": "Miroslav Petkov"
+  },
+  "pdm-sedley": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Parfums_de_Marly/Sedley",
+    "checkedAt": "2026-12-10",
+    "year": 2019,
+    "perfumer": "Olivier Cresp, Hamid Merati-Kashani"
+  },
+  "xerjoff-more-than-words": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Xerjoff/more-than-words",
+    "checkedAt": "2026-12-10",
+    "year": 2012
+  },
+  "creed-original-vetiver": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Creed/Original_Vetiver",
+    "checkedAt": "2026-12-10",
+    "year": 2004
+  },
+  "creed-viking": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Creed/Viking",
+    "checkedAt": "2026-12-10",
+    "year": 2017
+  },
+  "xerjoff-renaissance": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Xerjoff/renaissance",
+    "checkedAt": "2026-12-10",
+    "year": 2011
+  },
+  "initio-high-frequency": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Initio/High_Frequency",
+    "checkedAt": "2026-12-10",
+    "year": 2016
+  },
+  "creed-queen-of-silk": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Creed/queen-of-silk",
+    "checkedAt": "2026-12-10",
+    "year": 2024,
+    "perfumer": "Emilie Bouge, Robertet"
+  },
+  "mfk-724": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Maison_Francis_Kurkdjian/724",
+    "checkedAt": "2026-12-10",
+    "year": 2022,
+    "perfumer": "Francis Kurkdjian"
+  },
+  "mfk-petit-matin": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Maison_Francis_Kurkdjian/Petit_Matin",
+    "checkedAt": "2026-12-10",
+    "year": 2016,
+    "perfumer": "Francis Kurkdjian"
+  },
+  "kilian-smoking-hot": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Kilian/smoking-hot",
+    "checkedAt": "2026-12-10",
+    "year": 2023,
+    "perfumer": "Mathieu Nardin"
+  },
+  "mfk-a-la-rose": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Maison_Francis_Kurkdjian/a-la-rose-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2014,
+    "perfumer": "Francis Kurkdjian"
+  },
+  "kilian-good-girl-gone-bad": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Kilian/Good_Girl_Gone_Bad",
+    "checkedAt": "2026-12-10",
+    "year": 2012,
+    "perfumer": "Alberto Morillas"
+  },
+  "amouage-crimson-rocks": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Amouage/crimson-rocks",
+    "checkedAt": "2026-12-10",
+    "year": 2020,
+    "perfumer": "Domitille Michalon-Bertier"
+  },
+  "amouage-epic-man": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Amouage/Epic_Man",
+    "checkedAt": "2026-12-10",
+    "year": 2009,
+    "perfumer": "Randa Hammami"
+  },
+  "kilian-roses-on-ice": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Kilian/roses-on-ice",
+    "checkedAt": "2026-12-10",
+    "year": 2020,
+    "perfumer": "Frank Voelkl"
+  },
+  "nishane-nanshe": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Nishane/nanshe",
+    "checkedAt": "2026-12-10",
+    "year": 2020,
+    "perfumer": "Cécile Zarokian"
+  },
+  "nishane-karagoz": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Nishane/Karagoz",
+    "checkedAt": "2026-12-10",
+    "year": 2017,
+    "perfumer": "Jorge Lee"
+  },
+  "mancera-tonka-cola": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Mancera/tonka-cola",
+    "checkedAt": "2026-12-10",
+    "year": 2022
+  },
+  "amouage-beach-hut-man": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Amouage/Beach_Hut_Man",
+    "checkedAt": "2026-12-10",
+    "year": 2017,
+    "perfumer": "Elise Bénat"
+  },
+  "mancera-aoud-lemon-mint": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Mancera/Aoud_Lemon_Mint",
+    "checkedAt": "2026-12-10",
+    "year": 2016
+  },
+  "montale-lucky-candy": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Montale/lucky-candy",
+    "checkedAt": "2026-12-10",
+    "year": 2023
+  },
+  "montale-starry-nights": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Montale/Starry_Nights",
+    "checkedAt": "2026-12-10",
+    "year": 2015
+  },
+  "mancera-french-riviera": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Mancera/french-riviera",
+    "checkedAt": "2026-12-10",
+    "year": 2022
+  },
+  "nishane-fan-your-flames": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Nishane/Fan_Your_Flames",
+    "checkedAt": "2026-12-10",
+    "year": 2016
+  },
+  "montale-dark-purple": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Montale/dark-purple-black-purple",
+    "checkedAt": "2026-12-10",
+    "year": 2011
+  },
+  "bdk-creme-de-cuir": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/bdk_Parfums/creme-de-cuir-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2018,
+    "perfumer": "Violaine Collas"
+  },
+  "bdk-velvet-tonka": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/bdk_Parfums/velvet-tonka",
+    "checkedAt": "2026-12-10",
+    "year": 2021,
+    "perfumer": "Alexandra Carlin"
+  },
+  "matiere-radical-rose": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/matiere-premiere/radical-rose",
+    "checkedAt": "2026-12-10",
+    "year": 2020,
+    "perfumer": "Aurélien Guichard"
+  },
+  "matiere-falcon-leather": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/matiere-premiere/falcon-leather",
+    "checkedAt": "2026-12-10",
+    "year": 2019,
+    "perfumer": "Aurélien Guichard"
+  },
+  "matiere-french-flower": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/matiere-premiere/french-flower",
+    "checkedAt": "2026-12-10",
+    "year": 2022,
+    "perfumer": "Aurélien Guichard"
+  },
+  "shl-black-gemstone": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Stephane_Humbert_Lucas/Black_Gemstone",
+    "checkedAt": "2026-12-10",
+    "year": 2013,
+    "perfumer": "Stéphane Humbert Lucas"
+  },
+  "shl-sand-dance": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Stephane_Humbert_Lucas/sand-dance",
+    "checkedAt": "2026-12-10",
+    "year": 2022,
+    "perfumer": "Stéphane Humbert Lucas"
+  },
+  "shl-sea-my-love": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Stephane_Humbert_Lucas/sea-my-love",
+    "checkedAt": "2026-12-10",
+    "year": 2024,
+    "perfumer": "Stéphane Humbert Lucas"
+  },
+  "ex-nihilo-lust-in-paradise": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Ex_Nihilo/lust-in-paradise-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2019,
+    "perfumer": "Louise Turner"
+  },
+  "ex-nihilo-vetiver-moloko": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Ex_Nihilo/Vetiver_Moloko",
+    "checkedAt": "2026-12-10",
+    "year": 2013,
+    "perfumer": "Guillaume Flavigny, Givaudan"
+  },
+  "ex-nihilo-outcast-blue": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Ex_Nihilo/outcast-blue-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2019,
+    "perfumer": "Jordi Fernández"
+  },
+  "byredo-rose-of-no-mans-land": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Byredo/Rose_of_No_Man_s_Land_Eau_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2015
+  },
+  "byredo-bibliotheque": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Byredo/Bibliotheque_Eau_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2017
+  },
+  "byredo-super-cedar": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Byredo/Super_Cedar",
+    "checkedAt": "2026-12-10",
+    "year": 2016,
+    "perfumer": "Jérôme Epinette, Robertet"
+  },
+  "pdm-layton-exclusif": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Parfums_de_Marly/Layton_Exclusif",
+    "checkedAt": "2026-12-10",
+    "year": 2017,
+    "perfumer": "Hamid Merati-Kashani"
+  },
+  "pdm-pegasus-exclusif": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Parfums_de_Marly/pegasus-exclusif",
+    "checkedAt": "2026-12-10",
+    "year": 2020,
+    "perfumer": "Hamid Merati-Kashani"
+  },
+  "pdm-delina-la-rosee": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Parfums_de_Marly/delina-la-rosee",
+    "checkedAt": "2026-12-10",
+    "year": 2021,
+    "perfumer": "Quentin Bisch"
+  },
+  "initio-psychedelic-love": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Initio/Psychedelic_Love",
+    "checkedAt": "2026-12-10",
+    "year": 2017
+  },
+  "initio-oud-for-happiness": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Initio/oud-for-happiness",
+    "checkedAt": "2026-12-10",
+    "year": 2021
+  },
+  "pdm-delina-exclusif": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Parfums_de_Marly/Delina_Exclusif",
+    "checkedAt": "2026-12-10",
+    "year": 2017,
+    "perfumer": "Quentin Bisch"
+  },
+  "pdm-cassili": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Parfums_de_Marly/Cassili",
+    "checkedAt": "2026-12-10",
+    "year": 2019,
+    "perfumer": "Calice Becker, Nanako Ogi"
+  },
+  "initio-absolute-aphrodisiac": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Initio/Absolute_Aphrodisiac",
+    "checkedAt": "2026-12-10",
+    "year": 2015
+  },
+  "initio-addictive-vibration": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Initio/Addictive_Vibration",
+    "checkedAt": "2026-12-10",
+    "year": 2016,
+    "perfumer": "Pierre-Constantin Guéros, Maurice Roucel"
+  },
+  "pdm-meliora": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Parfums_de_Marly/Meliora",
+    "checkedAt": "2026-12-10",
+    "year": 2012,
+    "perfumer": "Nathalie Lorson"
+  },
+  "xerjoff-uden": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Xerjoff/uden",
+    "checkedAt": "2026-12-10",
+    "year": 2009
+  },
+  "xerjoff-accento": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Xerjoff/Accento",
+    "checkedAt": "2026-12-10",
+    "year": 2011,
+    "perfumer": "Christian Carbonnel a.k.a. Chris Maurice"
+  },
+  "xerjoff-nio": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Xerjoff/nio",
+    "checkedAt": "2026-12-10",
+    "year": 2009,
+    "perfumer": "Jacques Flori"
+  },
+  "xerjoff-erba-gold": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Xerjoff/Erba_Gold",
+    "checkedAt": "2026-12-10",
+    "year": 2016,
+    "perfumer": "Christian Carbonnel a.k.a. Chris Maurice"
+  },
+  "xerjoff-40-knots": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Xerjoff/40-knots",
+    "checkedAt": "2026-12-10",
+    "year": 2012
+  },
+  "xerjoff-italica": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/casamorati/italica",
+    "checkedAt": "2026-12-10",
+    "year": 2016
+  },
+  "creed-royal-oud": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Creed/Royal_Oud",
+    "checkedAt": "2026-12-10",
+    "year": 2011,
+    "perfumer": "Julien Rasquinet"
+  },
+  "creed-aventus-for-her": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Creed/Aventus_for_Her",
+    "checkedAt": "2026-12-10",
+    "year": 2016
+  },
+  "creed-millesime-imperial": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Creed/Millesime_Imperial",
+    "checkedAt": "2026-12-10",
+    "year": 1994
+  },
+  "creed-original-santal": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Creed/Original_Santal",
+    "checkedAt": "2026-12-10",
+    "year": 2005
+  },
+  "mfk-gentle-fluidity-silver": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Maison_Francis_Kurkdjian/gentle-fluidity-silver",
+    "checkedAt": "2026-12-10",
+    "year": 2019,
+    "perfumer": "Francis Kurkdjian"
+  },
+  "mfk-aqua-celestia": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Maison_Francis_Kurkdjian/Aqua_Celestia",
+    "checkedAt": "2026-12-10",
+    "year": 2017,
+    "perfumer": "Francis Kurkdjian"
+  },
+  "mfk-oud": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Maison_Francis_Kurkdjian/Oud",
+    "checkedAt": "2026-12-10",
+    "year": 2012,
+    "perfumer": "Francis Kurkdjian"
+  },
+  "mfk-aqua-vitae": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Maison_Francis_Kurkdjian/Aqua_Vitae",
+    "checkedAt": "2026-12-10",
+    "year": 2013,
+    "perfumer": "Francis Kurkdjian"
+  },
+  "creed-love-in-white": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Creed/Love_In_White",
+    "checkedAt": "2026-12-10",
+    "year": 2005
+  },
+  "mfk-baccarat-rouge-540-extrait": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Maison_Francis_Kurkdjian/Baccarat_Rouge_540_Extrait_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2017,
+    "perfumer": "Francis Kurkdjian"
+  },
+  "kilian-intoxicated": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Kilian/Intoxicated",
+    "checkedAt": "2026-12-10",
+    "year": 2014,
+    "perfumer": "Calice Becker"
+  },
+  "kilian-straight-to-heaven": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Kilian/straight-to-heaven-white-cristal-perfume",
+    "checkedAt": "2026-12-10",
+    "year": 2007,
+    "perfumer": "Sidonie Lancesseur"
+  },
+  "kilian-blue-moon-ginger-dash": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Kilian/blue-moon-ginger-dash",
+    "checkedAt": "2026-12-10",
+    "year": 2023,
+    "perfumer": "Sidonie Lancesseur"
+  },
+  "kilian-princess": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Kilian/i-don-t-need-a-prince-by-my-side-to-be-a-princess",
+    "checkedAt": "2026-12-10",
+    "year": 2018,
+    "perfumer": "Honorine Blanc"
+  },
+  "amouage-jubilation-xxv-man": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Amouage/Jubilation_25_for_Men",
+    "checkedAt": "2026-12-10",
+    "year": 2008,
+    "perfumer": "Bertrand Duchaufour"
+  },
+  "kilian-rolling-in-love": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Kilian/rolling-in-love",
+    "checkedAt": "2026-12-10",
+    "year": 2019,
+    "perfumer": "Pascal Gaurin"
+  },
+  "nishane-colognise": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Nishane/Colognise",
+    "checkedAt": "2026-12-10",
+    "year": 2018
+  },
+  "nishane-ambra-calabria": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Nishane/Ambra_Calabria",
+    "checkedAt": "2026-12-10",
+    "year": 2014,
+    "perfumer": "Jorge Lee"
+  },
+  "amouage-love-tuberose": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Amouage/Love_Tuberose",
+    "checkedAt": "2026-12-10",
+    "year": 2018,
+    "perfumer": "Nathalie Lorson"
+  },
+  "amouage-sunshine-woman": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Amouage/Sunshine",
+    "checkedAt": "2026-12-10",
+    "year": 2014,
+    "perfumer": "Sidonie Lancesseur, Robertet"
+  },
+  "amouage-lyric-man": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Amouage/Lyric_Man",
+    "checkedAt": "2026-12-10",
+    "year": 2008,
+    "perfumer": "Daniel Visentin"
+  },
+  "amouage-epic-woman": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Amouage/Epic_Woman",
+    "checkedAt": "2026-12-10",
+    "year": 2009,
+    "perfumer": "Cécile Zarokian, Daniel Maurel, Angéline Leporini"
+  },
+  "amouage-dia-woman": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Amouage/Dia_for_Women",
+    "checkedAt": "2026-12-10",
+    "year": 2002,
+    "perfumer": "Jean-Claude Ellena"
+  },
+  "nishane-ege": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Nishane/ege",
+    "checkedAt": "2026-12-10",
+    "year": 2020,
+    "perfumer": "Ilias Ermenidis"
+  },
+  "nishane-ani-x": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Nishane/ani-x",
+    "checkedAt": "2026-12-10",
+    "year": 2023,
+    "perfumer": "Cécile Zarokian"
+  },
+  "nishane-hacivat-x": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Nishane/hacivat-x",
+    "checkedAt": "2026-12-10",
+    "year": 2023,
+    "perfumer": "Julien Rasquinet"
+  },
+  "nishane-tempfluo": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Nishane/tempfluo",
+    "checkedAt": "2026-12-10",
+    "year": 2022,
+    "perfumer": "Anne Flipo"
+  },
+  "mancera-black-gold": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Mancera/Black_Gold",
+    "checkedAt": "2026-12-10",
+    "year": 2017
+  },
+  "mancera-hindu-kush": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Mancera/Hindu_Kush",
+    "checkedAt": "2026-12-10",
+    "year": 2018
+  },
+  "mancera-amore-caffe": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Mancera/amore-caffe",
+    "checkedAt": "2026-12-10",
+    "year": 2023
+  },
+  "mancera-sicily": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Mancera/Sicily",
+    "checkedAt": "2026-12-10",
+    "year": 2016
+  },
+  "mancera-juicy-flowers": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Mancera/juicy-flowers",
+    "checkedAt": "2026-12-10",
+    "year": 2020
+  },
+  "montale-sweet-vanilla": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Montale/Sweet_Vanilla",
+    "checkedAt": "2026-12-10",
+    "year": 2015
+  },
+  "montale-sensual-instinct": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Montale/Sensual_Instinct",
+    "checkedAt": "2026-12-10",
+    "year": 2019
+  },
+  "montale-oud-tobacco": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Montale/oud-tobacco",
+    "checkedAt": "2026-12-10",
+    "year": 2020
+  },
+  "bdk-bouquet-de-hongrie": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/bdk_Parfums/bouquet-de-hongrie-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2016,
+    "perfumer": "Serge Majoullier, Mane"
+  },
+  "bdk-citrus-riviera": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/bdk_Parfums/citrus-riviera",
+    "checkedAt": "2026-12-10",
+    "year": 2020,
+    "perfumer": "Ralf Schwieger, Mane"
+  },
+  "bdk-312-saint-honore": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/bdk_Parfums/312-saint-honore",
+    "checkedAt": "2026-12-10",
+    "year": 2024,
+    "perfumer": "Alexandra Carlin"
+  },
+  "bdk-gris-charnel-extrait": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/bdk_Parfums/gris-charnel-extrait",
+    "checkedAt": "2026-12-10",
+    "year": 2022,
+    "perfumer": "Mathilde Bijaoui, Mane"
+  },
+  "matiere-cologne-cedrat": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/matiere-premiere/cologne-cedrat",
+    "checkedAt": "2026-12-10",
+    "year": 2019,
+    "perfumer": "Aurélien Guichard"
+  },
+  "matiere-crystal-saffron": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/matiere-premiere/crystal-saffron",
+    "checkedAt": "2026-12-10",
+    "year": 2022,
+    "perfumer": "Aurélien Guichard, Takasago / 高砂"
+  },
+  "matiere-neroli-oranger": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/matiere-premiere/neroli-oranger",
+    "checkedAt": "2026-12-10",
+    "year": 2019,
+    "perfumer": "Aurélien Guichard"
+  },
+  "shl-pink-boa": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Stephane_Humbert_Lucas/pink-boa",
+    "checkedAt": "2026-12-10",
+    "year": 2022,
+    "perfumer": "Stéphane Humbert Lucas"
+  },
+  "shl-crying-of-evil": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Stephane_Humbert_Lucas/crying-of-evil",
+    "checkedAt": "2026-12-10",
+    "year": 2022,
+    "perfumer": "Stéphane Humbert Lucas"
+  },
+  "shl-une-nuit-a-doha": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Stephane_Humbert_Lucas/Une_Nuit__Doha",
+    "checkedAt": "2026-12-10",
+    "year": 2014,
+    "perfumer": "Stéphane Humbert Lucas"
+  },
+  "shl-oumma": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Stephane_Humbert_Lucas/Oumma",
+    "checkedAt": "2026-12-10",
+    "year": 2013,
+    "perfumer": "Stéphane Humbert Lucas"
+  },
+  "ex-nihilo-gold-immortals": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Ex_Nihilo/gold-immortals",
+    "checkedAt": "2026-12-10",
+    "year": 2020,
+    "perfumer": "Jordi Fernández"
+  },
+  "shl-lady-white-snake": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Stephane_Humbert_Lucas/lady-white-snake",
+    "checkedAt": "2026-12-10",
+    "year": 2022,
+    "perfumer": "Stéphane Humbert Lucas"
+  },
+  "ex-nihilo-honore-delights": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Ex_Nihilo/honore-delights",
+    "checkedAt": "2026-12-10",
+    "year": 2019,
+    "perfumer": "Nathalie Gracia-Cetto"
+  },
+  "ex-nihilo-spiky-muse": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Ex_Nihilo/spiky-muse",
+    "checkedAt": "2026-12-10",
+    "year": 2025,
+    "perfumer": "Louise Turner"
+  },
+  "ex-nihilo-speed-legends": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Ex_Nihilo/speed-legends",
+    "checkedAt": "2026-12-10",
+    "perfumer": "Jordi Fernández"
+  },
+  "byredo-la-tulipe": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Byredo/La_Tulipe_Eau_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2010,
+    "perfumer": "Jérôme Epinette"
+  },
+  "ex-nihilo-explicit": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Ex_Nihilo/explicite",
+    "checkedAt": "2026-12-10",
+    "year": 2020,
+    "perfumer": "Jordi Fernández"
+  },
+  "byredo-rose-noir": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Byredo/Rose_Noir_Eau_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2008,
+    "perfumer": "Jérôme Epinette, Robertet"
+  },
+  "byredo-sundazed": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Byredo/Sundazed_Eau_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2019,
+    "perfumer": "Jérôme Epinette, Robertet"
+  },
+  "byredo-black-saffron": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Byredo/Black_Saffron_Eau_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2012
+  },
+  "fm-rose-cuir": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/rose-cuir",
+    "checkedAt": "2026-12-10",
+    "year": 2019,
+    "perfumer": "Jean-Claude Ellena"
+  },
+  "ysl-libre": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Yves_Saint_Laurent/libre-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2019,
+    "perfumer": "Anne Flipo, Carlos Benaïm"
+  },
+  "chanel-bleu": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Chanel/Bleu_de_Chanel_Eau_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2014,
+    "perfumer": "Jacques Polge"
+  },
+  "dior-sauvage": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Dior/Sauvage_Eau_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2018,
+    "perfumer": "François Demachy"
+  },
+  "armani-acqua-di-gio": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Giorgio_Armani/Acqua_di_Gio_pour_Homme_Eau_de_Toilette",
+    "checkedAt": "2026-12-10",
+    "year": 1996,
+    "perfumer": "Alberto Morillas, Annick Ménardo, Annie Buzantian, Jacques Cavallier-Belletrud"
+  },
+  "valentino-born-in-roma": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Valentino/Valentino_Donna_Born_In_Roma",
+    "checkedAt": "2026-12-10",
+    "year": 2019,
+    "perfumer": "Amandine Clerc-Marie, Honorine Blanc"
+  },
+  "rabanne-one-million": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Rabanne/1_Million_Eau_de_Toilette",
+    "checkedAt": "2026-12-10",
+    "year": 2008,
+    "perfumer": "Christophe Raynaud, Olivier Pescheux, Michel Girard"
+  },
+  "prada-paradoxe": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Prada/paradoxe-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2022,
+    "perfumer": "Nadège Le Garlantezec, Antoine Maisondieu, Shyamala Maisondieu, Givaudan"
+  },
+  "versace-eros": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Versace/Eros_Eau_de_Toilette",
+    "checkedAt": "2026-12-10",
+    "year": 2012,
+    "perfumer": "Aurélien Guichard, Givaudan"
+  },
+  "dg-light-blue": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Dolce_Gabbana/light-blue-eau-de-toilette",
+    "checkedAt": "2026-12-10",
+    "year": 2001,
+    "perfumer": "Olivier Cresp"
+  },
+  "gucci-bloom": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Gucci/Bloom_Eau_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2017,
+    "perfumer": "Alberto Morillas"
+  },
+  "azzaro-most-wanted": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Azzaro/the-most-wanted-eau-de-parfum-intense",
+    "checkedAt": "2026-12-10",
+    "year": 2021,
+    "perfumer": "Shyamala Maisondieu, Nadège Le Garlantezec, Michel Girard, Givaudan"
+  },
+  "hermes-terre": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Hermes/Terre_d_Hermes_Eau_de_Toilette",
+    "checkedAt": "2026-12-10",
+    "year": 2006,
+    "perfumer": "Jean-Claude Ellena"
+  },
+  "dior-jadore": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Dior/J_Adore",
+    "checkedAt": "2026-12-10",
+    "year": 1999,
+    "perfumer": "Calice Becker"
+  },
+  "tom-ford-oud-wood": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Tom_Ford/Oud_Wood_Eau_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2007,
+    "perfumer": "Richard Herpin"
+  },
+  "chanel-allure-homme-sport": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Chanel/Allure_Homme_Sport_Eau_de_Toilette",
+    "checkedAt": "2026-12-10",
+    "year": 2004,
+    "perfumer": "Jacques Polge"
+  },
+  "chanel-chance-eau-tendre": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Chanel/Chance_Eau_Tendre_Eau_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2019,
+    "perfumer": "Olivier Polge"
+  },
+  "ysl-y": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Yves_Saint_Laurent/Y_Eau_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2018,
+    "perfumer": "Dominique Ropion"
+  },
+  "ysl-black-opium": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Yves_Saint_Laurent/Black_Opium",
+    "checkedAt": "2026-12-10",
+    "year": 2014,
+    "perfumer": "Nathalie Lorson, Marie Salamagne, Olivier Cresp, Honorine Blanc"
+  },
+  "armani-my-way": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Giorgio_Armani/my-way-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2020,
+    "perfumer": "Carlos Benaïm, Bruno Jovanovic, IFF (International Flavors & Fragrances)"
+  },
+  "rabanne-invictus": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Rabanne/Invictus_Eau_de_Toilette",
+    "checkedAt": "2026-12-10",
+    "year": 2013,
+    "perfumer": "Véronique Nyberg, Anne Flipo, Olivier Polge, Dominique Ropion"
+  },
+  "jpg-le-beau-le-parfum": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Jean_Paul_Gaultier/le-beau-le-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2022,
+    "perfumer": "Quentin Bisch"
+  },
+  "rabanne-fame": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Rabanne/fame-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2022,
+    "perfumer": "Dora Baghriche-Arnaud, Marie Salamagne, Alberto Morillas, Fabrice Pellegrin"
+  },
+  "prada-luna-rossa-carbon": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Prada/luna-rossa-carbon-eau-de-toilette",
+    "checkedAt": "2026-12-10",
+    "year": 2017,
+    "perfumer": "Daniela Andrier"
+  },
+  "valentino-uomo-born-in-roma": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Valentino/valentino-uomo-born-in-roma",
+    "checkedAt": "2026-12-10",
+    "year": 2019,
+    "perfumer": "Antoine Maisondieu, Guillaume Flavigny"
+  },
+  "givenchy-gentleman-reserve-privee": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Givenchy/gentleman-givenchy-reserve-privee",
+    "checkedAt": "2026-12-10",
+    "year": 2022,
+    "perfumer": "Nathalie Lorson, Olivier Cresp"
+  },
+  "givenchy-irresistible": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Givenchy/irresistible-givenchy-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2020,
+    "perfumer": "Fanny Bal, Dominique Ropion, Anne Flipo"
+  },
+  "versace-dylan-blue": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Versace/Versace_pour_Homme_Dylan_Blue_Eau_de_Toilette",
+    "checkedAt": "2026-12-10",
+    "year": 2016,
+    "perfumer": "Alberto Morillas, DSM-Firmenich"
+  },
+  "versace-crystal-noir": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Versace/Crystal_Noir_Eau_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2004
+  },
+  "gucci-flora-gorgeous-gardenia": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Gucci/flora-gorgeous-gardenia-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2021,
+    "perfumer": "Honorine Blanc"
+  },
+  "dg-light-blue-pour-homme": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Dolce_Gabbana/Light_Blue_pour_Homme_Eau_de_Toilette",
+    "checkedAt": "2026-12-10",
+    "year": 2007,
+    "perfumer": "Alberto Morillas"
+  },
+  "gucci-guilty-pour-homme": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Gucci/guilty-pour-homme-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2020,
+    "perfumer": "Jacques Huclier"
+  },
+  "azzaro-wanted": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Azzaro/wanted-eau-de-toilette",
+    "checkedAt": "2026-12-10",
+    "year": 2016,
+    "perfumer": "Fabrice Pellegrin, DSM-Firmenich"
+  },
+  "hermes-twilly": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Hermes/twilly-d-hermes-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2017,
+    "perfumer": "Christine Nagel"
+  },
+  "azzaro-chrome": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Azzaro/Chrome_Eau_de_Toilette",
+    "checkedAt": "2026-12-10",
+    "year": 1996,
+    "perfumer": "Gerard Haury"
+  },
+  "hermes-h24": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Hermes/h24-eau-de-toilette",
+    "checkedAt": "2026-12-10",
+    "year": 2021,
+    "perfumer": "Christine Nagel"
+  },
+  "tom-ford-tobacco-vanille": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Tom_Ford/Tobacco_Vanille_Eau_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2007,
+    "perfumer": "Olivier Gillotin"
+  },
+  "dior-poison-girl": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Dior/Poison_Girl_Eau_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2016,
+    "perfumer": "François Demachy"
+  },
+  "dior-fahrenheit": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Dior/Fahrenheit_Eau_de_Toilette",
+    "checkedAt": "2026-12-10",
+    "year": 1988,
+    "perfumer": "Maurice Roger, Jean-Louis Sieuzac"
+  },
+  "chanel-coco-mademoiselle": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Chanel/Coco_Mademoiselle",
+    "checkedAt": "2026-12-10",
+    "year": 2001,
+    "perfumer": "Jacques Polge"
+  },
+  "dior-sauvage-elixir": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Dior/sauvage-elixir",
+    "checkedAt": "2026-12-10",
+    "year": 2021,
+    "perfumer": "François Demachy"
+  },
+  "chanel-no5": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Chanel/N5_Eau_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 1986,
+    "perfumer": "Jacques Polge"
+  },
+  "chanel-chance-eau-fraiche": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Chanel/chance-eau-fraiche-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2023,
+    "perfumer": "Olivier Polge"
+  },
+  "chanel-gabrielle": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Chanel/Gabrielle_Chanel",
+    "checkedAt": "2026-12-10",
+    "year": 2017,
+    "perfumer": "Olivier Polge"
+  },
+  "ysl-myslf": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Yves_Saint_Laurent/myslf-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2023,
+    "perfumer": "Christophe Raynaud, Daniela Andrier, Antoine Maisondieu, Givaudan"
+  },
+  "ysl-la-nuit-de-lhomme": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Yves_Saint_Laurent/La_Nuit_de_L_Homme_Eau_de_Toilette",
+    "checkedAt": "2026-12-10",
+    "year": 2009,
+    "perfumer": "Anne Flipo, Pierre Wargnye, Dominique Ropion"
+  },
+  "ysl-lhomme": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Yves_Saint_Laurent/l-homme-eau-de-toilette",
+    "checkedAt": "2026-12-10",
+    "year": 2006,
+    "perfumer": "Anne Flipo, Pierre Wargnye, Dominique Ropion"
+  },
+  "armani-si-passione": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Giorgio_Armani/S_Passione",
+    "checkedAt": "2026-12-10",
+    "year": 2018,
+    "perfumer": "Julie Massé, Mane"
+  },
+  "ysl-mon-paris": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Yves_Saint_Laurent/Mon_Paris",
+    "checkedAt": "2026-12-10",
+    "year": 2016,
+    "perfumer": "Olivier Cresp, Harry Frémont, Dora Baghriche-Arnaud, DSM-Firmenich"
+  },
+  "armani-si": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Giorgio_Armani/Si",
+    "checkedAt": "2026-12-10",
+    "year": 2013,
+    "perfumer": "Christine Nagel, Julie Massé"
+  },
+  "jpg-le-male": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Jean_Paul_Gaultier/Le_Male_Eau_de_Toilette",
+    "checkedAt": "2026-12-10",
+    "year": 1995,
+    "perfumer": "Francis Kurkdjian"
+  },
+  "jpg-scandal-pour-homme": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Jean_Paul_Gaultier/scandal-pour-homme",
+    "checkedAt": "2026-12-10",
+    "year": 2021,
+    "perfumer": "Quentin Bisch, Christophe Raynaud, Nathalie Gracia-Cetto"
+  },
+  "rabanne-phantom": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Rabanne/phantom",
+    "checkedAt": "2026-12-10",
+    "year": 2021,
+    "perfumer": "Anne Flipo, Dominique Ropion, Juliette Karagueuzoglou, Loc Dong"
+  },
+  "rabanne-pure-xs": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Rabanne/Pure_XS",
+    "checkedAt": "2026-12-10",
+    "year": 2017,
+    "perfumer": "Caroline Dumur, Anne Flipo, Bruno Jovanovic, IFF (International Flavors & Fragrances)"
+  },
+  "rabanne-olympea": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Rabanne/Olympea_Eau_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2015,
+    "perfumer": "Anne Flipo, Loc Dong, Dominique Ropion, IFF (International Flavors & Fragrances)"
+  },
+  "valentino-donna-born-in-roma-intense": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Valentino/valentino-donna-born-in-roma-intense",
+    "checkedAt": "2026-12-10",
+    "year": 2023,
+    "perfumer": "Amandine Clerc-Marie, Honorine Blanc"
+  },
+  "prada-luna-rossa-ocean": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Prada/luna-rossa-ocean-eau-de-toilette",
+    "checkedAt": "2026-12-10",
+    "year": 2021,
+    "perfumer": "Anne Flipo, Carlos Benaïm, IFF (International Flavors & Fragrances)"
+  },
+  "givenchy-gentleman-society": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Givenchy/gentleman-society-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2023,
+    "perfumer": "Karine Dubreuil-Sereni, Maïa Lernout, Takasago / 高砂"
+  },
+  "givenchy-gentleman-boisee": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Givenchy/gentleman-eau-de-parfum-boisee",
+    "checkedAt": "2026-12-10",
+    "year": 2020,
+    "perfumer": "Olivier Cresp, Nathalie Lorson"
+  },
+  "givenchy-linterdit-rouge": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Givenchy/l-interdit-eau-de-parfum-rouge",
+    "checkedAt": "2026-12-10",
+    "year": 2021,
+    "perfumer": "Dominique Ropion, Anne Flipo, Fanny Bal"
+  },
+  "givenchy-amarige": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Givenchy/Amarige_Eau_de_Toilette",
+    "checkedAt": "2026-12-10",
+    "year": 1991,
+    "perfumer": "Dominique Ropion, Jean-Louis Sieuzac, Roure Bertrand"
+  },
+  "versace-bright-crystal": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Versace/bright-crystal-eau-de-toilette",
+    "checkedAt": "2026-12-10",
+    "year": 2006,
+    "perfumer": "Alberto Morillas"
+  },
+  "versace-pour-homme": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Versace/Versace_pour_Homme",
+    "checkedAt": "2026-12-10",
+    "year": 2008,
+    "perfumer": "Alberto Morillas"
+  },
+  "versace-dylan-purple": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Versace/versace-pour-femme-dylan-purple-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2022,
+    "perfumer": "Christophe Raynaud"
+  },
+  "dg-devotion": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Dolce_Gabbana/devotion-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2023,
+    "perfumer": "Olivier Cresp"
+  },
+  "dg-k": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Dolce_Gabbana/k-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2020,
+    "perfumer": "Daphné Bugey, Nathalie Lorson"
+  },
+  "dg-q": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Dolce_Gabbana/q-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2023,
+    "perfumer": "Daphné Bugey"
+  },
+  "dg-the-only-one": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Dolce_Gabbana/the-only-one-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2018,
+    "perfumer": "Violaine Collas"
+  },
+  "gucci-flora-gorgeous-magnolia": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Gucci/flora-gorgeous-magnolia",
+    "checkedAt": "2026-12-10",
+    "year": 2023,
+    "perfumer": "Daphné Bugey, Marie Salamagne"
+  },
+  "gucci-guilty-pour-femme": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Gucci/Guilty_pour_Femme_Eau_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2019
+  },
+  "azzaro-most-wanted-parfum": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Azzaro/the-most-wanted-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2022,
+    "perfumer": "Shyamala Maisondieu, Roxanne Kirkpatrick"
+  },
+  "azzaro-pour-homme": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Azzaro/Azzaro_pour_Homme",
+    "checkedAt": "2026-12-10",
+    "year": 1978,
+    "perfumer": "Gérard Anthony, Martin Heiddenreich, Richard Wirtz"
+  },
+  "hermes-jardin-sur-le-nil": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Hermes/un-jardin-sur-le-nil-eau-de-toilette",
+    "checkedAt": "2026-12-10",
+    "year": 2005,
+    "perfumer": "Jean-Claude Ellena"
+  },
+  "hermes-eau-des-merveilles": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Hermes/eau-des-merveilles-eau-de-toilette",
+    "checkedAt": "2026-12-10",
+    "year": 2004,
+    "perfumer": "Ralf Schwieger, Nathalie Feisthauer"
+  },
+  "tom-ford-lost-cherry": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Tom_Ford/Lost_Cherry",
+    "checkedAt": "2026-12-10",
+    "year": 2018,
+    "perfumer": "Louise Turner"
+  },
+  "tom-ford-bitter-peach": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Tom_Ford/bitter-peach-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2020,
+    "perfumer": "Jean-Marc Chaillan, Laurent Le Guernec, IFF (International Flavors & Fragrances)"
+  },
+  "tom-ford-neroli-portofino": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Tom_Ford/Neroli_Portofino_Eau_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2007,
+    "perfumer": "Rodrigo Flores-Roux"
+  },
+  "tom-ford-black-orchid": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Tom_Ford/Black_Orchid_Eau_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2006,
+    "perfumer": "David Apel, Pierre Negrin"
+  },
+  "dior-sauvage-edt": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Dior/Sauvage_Eau_de_Toilette",
+    "checkedAt": "2026-12-10",
+    "year": 2015,
+    "perfumer": "François Demachy"
+  },
+  "dior-sauvage-parfum": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Dior/sauvage-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2019,
+    "perfumer": "François Demachy"
+  },
+  "chanel-bleu-edt": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Chanel/Bleu_de_Chanel",
+    "checkedAt": "2026-12-10",
+    "year": 2010,
+    "perfumer": "Jacques Polge"
+  },
+  "chanel-bleu-parfum": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Chanel/Bleu_de_Chanel_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2018,
+    "perfumer": "Olivier Polge"
+  },
+  "dior-hypnotic-poison": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Dior/Hypnotic_Poison",
+    "checkedAt": "2026-12-10",
+    "year": 1998,
+    "perfumer": "Annick Ménardo"
+  },
+  "ysl-libre-intense": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Yves_Saint_Laurent/libre-eau-de-parfum-intense",
+    "checkedAt": "2026-12-10",
+    "year": 2020,
+    "perfumer": "Anne Flipo, Carlos Benaïm"
+  },
+  "ysl-libre-le-parfum": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Yves_Saint_Laurent/libre-le-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2022,
+    "perfumer": "Anne Flipo, Carlos Benaïm"
+  },
+  "ysl-black-opium-le-parfum": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Yves_Saint_Laurent/black-opium-le-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2022,
+    "perfumer": "Nathalie Lorson, Marie Salamagne, Honorine Blanc, Olivier Cresp"
+  },
+  "ysl-myslf-le-parfum": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Yves_Saint_Laurent/myslf-le-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2024,
+    "perfumer": "Daniela Andrier, Givaudan"
+  },
+  "armani-stronger-with-you-absolutely": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Giorgio_Armani/emporio-armani-stronger-with-you-absolutely",
+    "checkedAt": "2026-12-10",
+    "year": 2021,
+    "perfumer": "Cécile Matton"
+  },
+  "armani-code-parfum": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Giorgio_Armani/armani-code-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2022,
+    "perfumer": "Antoine Maisondieu"
+  },
+  "armani-my-way-intense": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Giorgio_Armani/my-way-intense",
+    "checkedAt": "2026-12-10",
+    "year": 2021,
+    "perfumer": "Carlos Benaïm, Bruno Jovanovic"
+  },
+  "jpg-le-male-elixir": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Jean_Paul_Gaultier/le-male-elixir",
+    "checkedAt": "2026-12-10",
+    "year": 2023,
+    "perfumer": "Quentin Bisch"
+  },
+  "jpg-divine": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Jean_Paul_Gaultier/gaultier-divine",
+    "checkedAt": "2026-12-10",
+    "year": 2023,
+    "perfumer": "Quentin Bisch"
+  },
+  "rabanne-one-million-parfum": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Rabanne/1-million-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2020,
+    "perfumer": "Christophe Raynaud, Quentin Bisch"
+  },
+  "rabanne-fame-parfum": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Rabanne/fame-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2023,
+    "perfumer": "Dora Baghriche-Arnaud, Marie Salamagne, Alberto Morillas"
+  },
+  "rabanne-lady-million": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Rabanne/Lady_Million",
+    "checkedAt": "2026-12-10",
+    "year": 2010,
+    "perfumer": "Anne Flipo, Béatrice Piquet, Dominique Ropion, Laurent Le Guernec"
+  },
+  "prada-luna-rossa": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Prada/Luna_Rossa_Eau_de_Toilette",
+    "checkedAt": "2026-12-10",
+    "year": 2012,
+    "perfumer": "Daniela Andrier"
+  },
+  "rabanne-phantom-parfum": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Rabanne/phantom-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2023,
+    "perfumer": "Dominique Ropion, Anne Flipo, Juliette Karagueuzoglou"
+  },
+  "prada-luna-rossa-ocean-edp": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Prada/luna-rossa-ocean-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2023,
+    "perfumer": "Anne Flipo, Carlos Benaïm"
+  },
+  "prada-infusion-de-vanille": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Prada/infusion-de-vanille",
+    "checkedAt": "2026-12-10",
+    "year": 2022,
+    "perfumer": "Daniela Andrier"
+  },
+  "givenchy-gentleman-edt": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Givenchy/Gentleman_Givenchy_Eau_de_Toilette",
+    "checkedAt": "2026-12-10",
+    "year": 2017,
+    "perfumer": "Olivier Cresp, Nathalie Lorson, DSM-Firmenich"
+  },
+  "givenchy-gentleman-edp": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Givenchy/Gentleman_Givenchy_Eau_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2018,
+    "perfumer": "Olivier Cresp, Nathalie Lorson, DSM-Firmenich"
+  },
+  "givenchy-linterdit-intense": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Givenchy/l-interdit-eau-de-parfum-intense",
+    "checkedAt": "2026-12-10",
+    "year": 2020,
+    "perfumer": "Dominique Ropion, Anne Flipo, Fanny Bal"
+  },
+  "versace-eros-edp": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Versace/eros-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2020,
+    "perfumer": "Olivier Pescheux"
+  },
+  "versace-yellow-diamond": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Versace/Yellow_Diamond",
+    "checkedAt": "2026-12-10",
+    "year": 2011
+  },
+  "versace-eros-energy": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Versace/eros-energy",
+    "checkedAt": "2026-12-10",
+    "year": 2024,
+    "perfumer": "Jordi Fernández, Givaudan"
+  },
+  "versace-eros-parfum": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Versace/eros-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2021,
+    "perfumer": "Olivier Pescheux"
+  },
+  "versace-dylan-blue-pour-femme": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Versace/Versace_pour_Femme_Dylan_Blue",
+    "checkedAt": "2026-12-10",
+    "year": 2017,
+    "perfumer": "Calice Becker, Givaudan"
+  },
+  "dg-the-one-pour-femme": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Dolce_Gabbana/The_One_Eau_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2006,
+    "perfumer": "Christine Nagel"
+  },
+  "dg-k-edt": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Dolce_Gabbana/k-eau-de-toilette",
+    "checkedAt": "2026-12-10",
+    "year": 2019,
+    "perfumer": "Daphné Bugey, Nathalie Lorson"
+  },
+  "dg-devotion-intense": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Dolce_Gabbana/devotion-eau-de-parfum-intense",
+    "checkedAt": "2026-12-10",
+    "year": 2024,
+    "perfumer": "Olivier Cresp"
+  },
+  "dg-q-parfum": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Dolce_Gabbana/q-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2025,
+    "perfumer": "Daphné Bugey, DSM-Firmenich"
+  },
+  "azzaro-wanted-edp": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Azzaro/wanted-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2023
+  },
+  "azzaro-most-wanted-edt-intense": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Azzaro/the-most-wanted-eau-de-toilette-intense",
+    "checkedAt": "2026-12-10",
+    "year": 2024,
+    "perfumer": "Nicolas Bonneville, Honorine Blanc, DSM-Firmenich"
+  },
+  "gucci-flora-gorgeous-orchid": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Gucci/flora-gorgeous-orchid",
+    "checkedAt": "2026-12-10",
+    "year": 2024,
+    "perfumer": "Marie Salamagne, DSM-Firmenich"
+  },
+  "hermes-h24-edp": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Hermes/h24-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2022,
+    "perfumer": "Christine Nagel"
+  },
+  "hermes-h24-herbes-vives": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Hermes/h24-herbes-vives",
+    "checkedAt": "2026-12-10",
+    "year": 2024,
+    "perfumer": "Christine Nagel"
+  },
+  "hermes-terre-parfum": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Hermes/Terre_d_Hermes_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2009,
+    "perfumer": "Jean-Claude Ellena"
+  },
+  "hermes-barenia": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Hermes/barenia-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2024,
+    "perfumer": "Christine Nagel"
+  },
+  "tom-ford-soleil-blanc": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Tom_Ford/Soleil_Blanc_Eau_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2016,
+    "perfumer": "Givaudan"
+  },
+  "tom-ford-costa-azzurra": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Tom_Ford/Costa_Azzurra_Eau_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2014,
+    "perfumer": "Yann Vasnier"
+  },
+  "ex-nihilo-santal-calling": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Ex_Nihilo/santal-calling",
+    "checkedAt": "2026-12-10",
+    "year": 2022,
+    "perfumer": "Antoine Maisondieu"
+  },
+  "byredo-eleventh-hour": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Byredo/Eleventh_Hour_Eau_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2018,
+    "perfumer": "Jérôme Epinette"
+  },
+  "byredo-mixed-emotions": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Byredo/mixed-emotions",
+    "checkedAt": "2026-12-10",
+    "year": 2021
+  },
+  "byredo-de-los-santos": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Byredo/de-los-santos",
+    "checkedAt": "2026-12-10",
+    "year": 2022,
+    "perfumer": "Jérôme Epinette, Robertet"
+  },
+  "gb-pacific-rock-moss": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Goldfield__Banks/Pacific_Rock_Moss",
+    "checkedAt": "2026-12-10",
+    "year": 2016,
+    "perfumer": "François Merle-Baudoin, Carine Certain Boin"
+  },
+  "gb-ingenious-ginger": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Goldfield__Banks/ingenious-ginger",
+    "checkedAt": "2026-12-10",
+    "year": 2023,
+    "perfumer": "Hamid Merati-Kashani"
+  },
+  "gb-bohemian-lime": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Goldfield__Banks/bohemian-lime",
+    "checkedAt": "2026-12-10",
+    "year": 2020,
+    "perfumer": "Amélie Jacquin"
+  },
+  "gb-sunset-hour": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Goldfield__Banks/sunset-hour",
+    "checkedAt": "2026-12-10",
+    "year": 2021,
+    "perfumer": "Honorine Blanc"
+  },
+  "gb-silky-woods": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Goldfield__Banks/silky-woods",
+    "checkedAt": "2026-12-10",
+    "year": 2021,
+    "perfumer": "Hamid Merati-Kashani"
+  },
+  "gb-purple-suede": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Goldfield__Banks/purple-suede",
+    "checkedAt": "2026-12-10",
+    "year": 2022,
+    "perfumer": "Ilias Ermenidis"
+  },
+  "gb-island-lush": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Goldfield__Banks/island-lush",
+    "checkedAt": "2026-12-10",
+    "year": 2022,
+    "perfumer": "Amélie Jacquin"
+  },
+  "gb-mystic-bliss": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Goldfield__Banks/mystic-bliss",
+    "checkedAt": "2026-12-10",
+    "year": 2024,
+    "perfumer": "Florian Gallo, DSM-Firmenich"
+  },
+  "gb-silky-woods-elixir": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Goldfield__Banks/silky-woods-elixir",
+    "checkedAt": "2026-12-10",
+    "year": 2023,
+    "perfumer": "Olivier Cresp, Hamid Merati-Kashani, DSM-Firmenich"
+  },
+  "gb-desert-rosewood": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Goldfield__Banks/Desert_Rosewood",
+    "checkedAt": "2026-12-10",
+    "year": 2016,
+    "perfumer": "François Merle-Baudoin"
+  },
+  "gb-wood-infusion": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Goldfield__Banks/Wood_Infusion",
+    "checkedAt": "2026-12-10",
+    "year": 2017,
+    "perfumer": "Hamid Merati-Kashani"
+  },
+  "gb-pacific-rock-flower": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Goldfield__Banks/pacific-rock-flower",
+    "checkedAt": "2026-12-10",
+    "year": 2025,
+    "perfumer": "Emilie Bouge"
+  },
+  "gb-white-sandalwood": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Goldfield__Banks/White_Sandalwood",
+    "checkedAt": "2026-12-10",
+    "year": 2016,
+    "perfumer": "François Merle-Baudoin"
+  },
+  "gb-velvet-splendour": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Goldfield__Banks/Velvet_Splendour",
+    "checkedAt": "2026-12-10",
+    "year": 2019,
+    "perfumer": "Wessel-Jan Kos"
+  },
+  "gb-blue-cypress": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Goldfield__Banks/Blue_Cypress",
+    "checkedAt": "2026-12-10",
+    "year": 2016,
+    "perfumer": "François Merle-Baudoin"
+  },
+  "gb-southern-bloom": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Goldfield__Banks/Southern_Bloom",
+    "checkedAt": "2026-12-10",
+    "year": 2018,
+    "perfumer": "François Merle-Baudoin"
+  },
+  "gb-tales-of-amber": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Goldfield__Banks/tales-of-amber",
+    "checkedAt": "2026-12-10",
+    "year": 2025,
+    "perfumer": "Suzy Le Helley"
+  },
+  "gb-rose-magnitude": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Goldfield__Banks/rose-magnitude",
+    "checkedAt": "2026-12-10",
+    "year": 2026,
+    "perfumer": "Clément Marx, Robertet"
+  },
+  "gb-sunset-hour-dark-peach": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Goldfield__Banks/sunset-hour-dark-peach",
+    "checkedAt": "2026-12-10",
+    "year": 2026,
+    "perfumer": "Clément Marx"
+  },
+  "gb-pacific-rock-swell": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Goldfield__Banks/pacific-rock-swell",
+    "checkedAt": "2026-12-10",
+    "year": 2026,
+    "perfumer": "Leonardo Lucheze, Takasago / 高砂"
+  },
+  "fm-northern-love": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/northern-love",
+    "checkedAt": "2026-12-10",
+    "year": 2026,
+    "perfumer": "Bruno Jovanovic"
+  },
+  "fm-portrait-of-a-lady": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/portrait-of-a-lady-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2010,
+    "perfumer": "Dominique Ropion"
+  },
+  "fm-acne-studios": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/acne-studios-par-frederic-malle",
+    "checkedAt": "2026-12-10",
+    "year": 2024,
+    "perfumer": "Suzy Le Helley"
+  },
+  "fm-carnal-flower": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/carnal-flower-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2005,
+    "perfumer": "Dominique Ropion"
+  },
+  "fm-musc-ravageur": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/musc-ravageur-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2000,
+    "perfumer": "Maurice Roucel"
+  },
+  "fm-hope": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/hope-1",
+    "checkedAt": "2026-12-10",
+    "year": 2024,
+    "perfumer": "Dominique Ropion"
+  },
+  "fm-rose-tonnerre": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/rose-tonnerre-une-rose",
+    "checkedAt": "2026-12-10",
+    "year": 2003,
+    "perfumer": "Edouard Fléchier"
+  },
+  "fm-angeliques-sous-la-pluie": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/Angeliques_sous_la_Pluie",
+    "checkedAt": "2026-12-10",
+    "year": 2000,
+    "perfumer": "Jean-Claude Ellena"
+  },
+  "fm-heaven-can-wait": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/heaven-can-wait",
+    "checkedAt": "2026-12-10",
+    "year": 2023,
+    "perfumer": "Jean-Claude Ellena"
+  },
+  "fm-uncut-gem": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/uncut-gem",
+    "checkedAt": "2026-12-10",
+    "year": 2022,
+    "perfumer": "Maurice Roucel"
+  },
+  "fm-bigarade-concentree": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/Bigarade_Concentree",
+    "checkedAt": "2026-12-10",
+    "year": 2002,
+    "perfumer": "Jean-Claude Ellena"
+  },
+  "fm-cologne-indelebile": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/Cologne_Indelebile",
+    "checkedAt": "2026-12-10",
+    "year": 2015,
+    "perfumer": "Dominique Ropion"
+  },
+  "fm-dans-tes-bras": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/Dans_Tes_Bras",
+    "checkedAt": "2026-12-10",
+    "year": 2008,
+    "perfumer": "Maurice Roucel"
+  },
+  "fm-dawn": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/dawn-eau-de-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2018,
+    "perfumer": "Carlos Benaïm"
+  },
+  "fm-eau-de-magnolia": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/Eau_de_Magnolia",
+    "checkedAt": "2026-12-10",
+    "year": 2014,
+    "perfumer": "Carlos Benaïm"
+  },
+  "fm-french-lover": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/French_Lover_Bois_d_Orage",
+    "checkedAt": "2026-12-10",
+    "year": 2007,
+    "perfumer": "Pierre Bourdon"
+  },
+  "fm-en-passant": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/En_Passant",
+    "checkedAt": "2026-12-10",
+    "year": 2000,
+    "perfumer": "Olivia Giacobetti"
+  },
+  "fm-geranium-pour-monsieur": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/Geranium_pour_Monsieur",
+    "checkedAt": "2026-12-10",
+    "year": 2009,
+    "perfumer": "Dominique Ropion"
+  },
+  "fm-iris-poudre": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/Iris_Poudre",
+    "checkedAt": "2026-12-10",
+    "year": 2000,
+    "perfumer": "Pierre Bourdon"
+  },
+  "fm-l-eau-d-hiver": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/L_Eau_d_Hiver",
+    "checkedAt": "2026-12-10",
+    "year": 2003,
+    "perfumer": "Jean-Claude Ellena"
+  },
+  "fm-le-parfum-de-therese": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/Le_Parfum_de_Therese",
+    "checkedAt": "2026-12-10",
+    "year": 2000,
+    "perfumer": "Edmond Roudnitska"
+  },
+  "fm-lys-mediterranee": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/Lys_Mediterranee",
+    "checkedAt": "2026-12-10",
+    "year": 2000,
+    "perfumer": "Edouard Fléchier"
+  },
+  "fm-lipstick-rose": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/Lipstick_Rose",
+    "checkedAt": "2026-12-10",
+    "year": 2000,
+    "perfumer": "Ralf Schwieger"
+  },
+  "fm-monsieur": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/Monsieur_",
+    "checkedAt": "2026-12-10",
+    "year": 2016,
+    "perfumer": "Bruno Jovanovic"
+  },
+  "fm-music-for-a-while": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/Music_for_a_While",
+    "checkedAt": "2026-12-10",
+    "year": 2018,
+    "perfumer": "Carlos Benaïm"
+  },
+  "fm-sale-gosse": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/Sale_Gosse",
+    "checkedAt": "2026-12-10",
+    "year": 2017,
+    "perfumer": "Fanny Bal"
+  },
+  "fm-outrageous": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/Outrageous",
+    "checkedAt": "2026-12-10",
+    "year": 2007,
+    "perfumer": "Sophia Grojsman"
+  },
+  "fm-synthetic-nature": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/synthetic-nature-synthetic-jungle",
+    "checkedAt": "2026-12-10",
+    "year": 2021,
+    "perfumer": "Anne Flipo"
+  },
+  "fm-the-night": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/the-night",
+    "checkedAt": "2026-12-10",
+    "year": 2014,
+    "perfumer": "Dominique Ropion"
+  },
+  "fm-une-fleur-de-cassie": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/Une_Fleur_de_Cassie",
+    "checkedAt": "2026-12-10",
+    "year": 2000,
+    "perfumer": "Dominique Ropion"
+  },
+  "fm-the-moon": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/the-moon-1",
+    "checkedAt": "2026-12-10",
+    "year": 2019,
+    "perfumer": "Julien Rasquinet"
+  },
+  "fm-vetiver-extraordinaire": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Editions_de_Parfum_Frederic_Malle/Vetiver_Extraordinaire",
+    "checkedAt": "2026-12-10",
+    "year": 2002,
+    "perfumer": "Dominique Ropion"
+  },
+  "jpg-le-male-le-parfum": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Jean_Paul_Gaultier/le-male-le-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2020,
+    "perfumer": "Nathalie Gracia-Cetto, Quentin Bisch, Louise Turner"
+  },
+  "armani-stronger-with-you-intensely": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Giorgio_Armani/emporio-armani-stronger-with-you-intensely-1",
+    "checkedAt": "2026-12-10",
+    "year": 2018,
+    "perfumer": "Cécile Matton, Mane"
+  },
+  "jpg-la-belle": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Jean_Paul_Gaultier/La_Belle",
+    "checkedAt": "2026-12-10",
+    "year": 2019,
+    "perfumer": "Sonia Constant, Quentin Bisch"
+  },
+  "valentino-uomo-born-in-roma-intense": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Valentino/valentino-uomo-born-in-roma-intense",
+    "checkedAt": "2026-12-10",
+    "year": 2023,
+    "perfumer": "Guillaume Flavigny, Antoine Maisondieu"
+  },
+  "prada-lhomme": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Prada/L_Homme",
+    "checkedAt": "2026-12-10",
+    "year": 2016,
+    "perfumer": "Daniela Andrier"
+  },
+  "dior-miss-dior": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Dior/Miss_Dior_Original_Esprit_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "perfumer": "Edmond Roudnitska"
+  },
+  "jpg-ultra-male": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Jean_Paul_Gaultier/Ultra_Male",
+    "checkedAt": "2026-12-10",
+    "year": 2015,
+    "perfumer": "Francis Kurkdjian"
+  },
+  "rabanne-invictus-victory-elixir": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Rabanne/invictus-victory-elixir",
+    "checkedAt": "2026-12-10",
+    "year": 2023,
+    "perfumer": "Domitille Michalon-Bertier, Anne Flipo, Nicolas Beaulieu"
+  },
+  "jpg-scandal": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Jean_Paul_Gaultier/Scandal",
+    "checkedAt": "2026-12-10",
+    "year": 2017,
+    "perfumer": "Daphné Bugey, Christophe Raynaud, Fabrice Pellegrin, DSM-Firmenich"
+  },
+  "valentino-uomo-coral-fantasy": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Valentino/valentino-uomo-born-in-roma-coral-fantasy",
+    "checkedAt": "2026-12-10",
+    "year": 2022,
+    "perfumer": "Nicolas Beaulieu, Jean-Christophe Hérault"
+  },
+  "valentino-donna-coral-fantasy": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Valentino/valentino-donna-born-in-roma-coral-fantasy",
+    "checkedAt": "2026-12-10",
+    "year": 2022,
+    "perfumer": "Nadège Le Garlantezec, Jacques Huclier"
+  },
+  "prada-luna-rossa-black": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Prada/Luna_Rossa_Black",
+    "checkedAt": "2026-12-10",
+    "year": 2018,
+    "perfumer": "Daniela Andrier"
+  },
+  "valentino-uomo-yellow-dream": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Valentino/valentino-uomo-born-in-roma-yellow-dream",
+    "checkedAt": "2026-12-10",
+    "year": 2021,
+    "perfumer": "Julie Massé, Violaine Collas"
+  },
+  "prada-paradoxe-intense": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Prada/paradoxe-intense",
+    "checkedAt": "2026-12-10",
+    "year": 2023,
+    "perfumer": "Nadège Le Garlantezec, Shyamala Maisondieu, Antoine Maisondieu"
+  },
+  "versace-eros-flame": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Versace/Eros_Flame",
+    "checkedAt": "2026-12-10",
+    "year": 2018,
+    "perfumer": "Olivier Pescheux"
+  },
+  "gucci-flora-gorgeous-jasmine": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Gucci/flora-gorgeous-jasmine",
+    "checkedAt": "2026-12-10",
+    "year": 2022,
+    "perfumer": "Alberto Morillas"
+  },
+  "gucci-intense-oud": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Gucci/Gucci_Intense_Oud",
+    "checkedAt": "2026-12-10",
+    "year": 2015,
+    "perfumer": "Aurélien Guichard"
+  },
+  "azzaro-wanted-by-night": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Azzaro/Wanted_by_Night",
+    "checkedAt": "2026-12-10",
+    "year": 2018,
+    "perfumer": "Quentin Bisch, Michel Girard"
+  },
+  "azzaro-chrome-extreme": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Azzaro/chrome-extreme",
+    "checkedAt": "2026-12-10",
+    "year": 2020
+  },
+  "hermes-twilly-eau-ginger": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Hermes/twilly-d-hermes-eau-ginger",
+    "checkedAt": "2026-12-10",
+    "year": 2021,
+    "perfumer": "Christine Nagel"
+  },
+  "hermes-jardin-mediterranee": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Hermes/Un_Jardin_en_Mediterranee",
+    "checkedAt": "2026-12-10",
+    "year": 2003,
+    "perfumer": "Jean-Claude Ellena"
+  },
+  "chanel-allure-homme-sport-eau-extreme": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Chanel/Allure_Homme_Sport_Eau_Extrme",
+    "checkedAt": "2026-12-10",
+    "year": 2012,
+    "perfumer": "Jacques Polge"
+  },
+  "chanel-chance": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Chanel/Chance",
+    "checkedAt": "2026-12-10",
+    "year": 2002,
+    "perfumer": "Jacques Polge"
+  },
+  "chanel-chance-eau-splendide": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Chanel/chance-eau-splendide",
+    "checkedAt": "2026-12-10",
+    "year": 2025,
+    "perfumer": "Olivier Polge"
+  },
+  "armani-stronger-with-you": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Giorgio_Armani/Emporio_Armani_Stronger_With_You",
+    "checkedAt": "2026-12-10",
+    "year": 2017,
+    "perfumer": "Cécile Matton, Mane"
+  },
+  "jpg-le-beau": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Jean_Paul_Gaultier/Le_Beau",
+    "checkedAt": "2026-12-10",
+    "year": 2019,
+    "perfumer": "Quentin Bisch, Sonia Constant"
+  },
+  "jpg-le-beau-paradise-garden": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Jean_Paul_Gaultier/le-beau-paradise-garden",
+    "checkedAt": "2026-12-10",
+    "year": 2024,
+    "perfumer": "Quentin Bisch"
+  },
+  "rabanne-one-million-elixir": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Rabanne/1-million-elixir",
+    "checkedAt": "2026-12-10",
+    "year": 2022,
+    "perfumer": "Christophe Raynaud, Quentin Bisch"
+  },
+  "jpg-la-belle-le-parfum": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Jean_Paul_Gaultier/la-belle-le-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2021,
+    "perfumer": "Quentin Bisch, Sonia Constant"
+  },
+  "valentino-donna-green-stravaganza": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Valentino/valentino-donna-born-in-roma-green-stravaganza-1",
+    "checkedAt": "2026-12-10",
+    "year": 2024,
+    "perfumer": "Juliette Karagueuzoglou, Nathalie Lorson, Domitille Michalon-Bertier, Carlos Benaïm"
+  },
+  "valentino-uomo-green-stravaganza": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Valentino/valentino-uomo-born-in-roma-green-stravaganza",
+    "checkedAt": "2026-12-10",
+    "year": 2024,
+    "perfumer": "Nathalie Lorson"
+  },
+  "prada-lhomme-intense": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Prada/L_Homme_Intense",
+    "checkedAt": "2026-12-10",
+    "year": 2017,
+    "perfumer": "Daniela Andrier"
+  },
+  "prada-infusion-de-gingembre": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Prada/infusion-de-gingembre",
+    "checkedAt": "2026-12-10",
+    "year": 2024,
+    "perfumer": "Daniela Andrier"
+  },
+  "givenchy-gentleman-society-extreme": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Givenchy/gentleman-society-eau-de-parfum-extreme",
+    "checkedAt": "2026-12-10",
+    "year": 2024,
+    "perfumer": "Karine Dubreuil-Sereni, Takasago / 高砂"
+  },
+  "givenchy-irresistible-very-floral": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Givenchy/irresistible-givenchy-eau-de-parfum-very-floral",
+    "checkedAt": "2026-12-10",
+    "year": 2024,
+    "perfumer": "Fanny Bal, Anne Flipo, Caroline Dumur, IFF (International Flavors & Fragrances)"
+  },
+  "gucci-guilty-elixir-pour-homme": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Gucci/guilty-elixir-de-parfum-pour-homme",
+    "checkedAt": "2026-12-10",
+    "year": 2023,
+    "perfumer": "Nathalie Gracia-Cetto, Quentin Bisch"
+  },
+  "gucci-guilty-elixir-pour-femme": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Gucci/guilty-elixir-de-parfum-pour-femme",
+    "checkedAt": "2026-12-10",
+    "year": 2023,
+    "perfumer": "Nathalie Gracia-Cetto, Quentin Bisch"
+  },
+  "gucci-bloom-profumo-di-fiori": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Gucci/bloom-profumo-di-fiori",
+    "checkedAt": "2026-12-10",
+    "year": 2020,
+    "perfumer": "Alberto Morillas"
+  },
+  "azzaro-forever-wanted-elixir": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Azzaro/forever-wanted-elixir",
+    "checkedAt": "2026-12-10",
+    "year": 2025,
+    "perfumer": "Honorine Blanc, Clément Gavarry, Sophie Labbé, DSM-Firmenich"
+  },
+  "tom-ford-vanille-fatale": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Tom_Ford/Vanille_Fatale",
+    "checkedAt": "2026-12-10",
+    "year": 2017,
+    "perfumer": "Yann Vasnier, Givaudan"
+  },
+  "mfk-baccarat-rouge-540": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Maison_Francis_Kurkdjian/Baccarat_Rouge_540_Eau_de_Parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2016,
+    "perfumer": "Francis Kurkdjian"
+  },
+  "nishane-ani": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Nishane/Ani",
+    "checkedAt": "2026-12-10",
+    "year": 2019,
+    "perfumer": "Cécile Zarokian"
+  },
+  "initio-magnetic-blend-7": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Initio/Magnetic_Blend_7",
+    "checkedAt": "2026-12-10",
+    "year": 2015
+  },
+  "azzaro-chrome-parfum": {
+    "sourceUrl": "https://www.parfumo.com/Perfumes/Azzaro/chrome-parfum",
+    "checkedAt": "2026-12-10",
+    "year": 2023,
+    "perfumer": "Daniela Andrier, Christophe Raynaud, Antoine Maisondieu, Shyamala Maisondieu"
+  },
+  "fm-promise": {
+    "perfumer": "Dominique Ropion",
+    "sourceUrl": "https://www.fredericmalle.com/product/19566/54296/parfums/promise/by-dominique-ropion"
+  }
+}

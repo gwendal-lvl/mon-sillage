@@ -1,0 +1,47 @@
+.observation-comment-field,
+.observation-journal-hint,
+.observations-form .journal-error { grid-column: 1 / -1; }
+.observations-form textarea { width: 100%; min-width: 0; box-sizing: border-box; padding: 12px 14px; border: 1px solid #d9ded3; border-radius: 8px; background: #fff; color: #233d32; font: inherit; resize: vertical; }
+.observation-comment-field small { display: block; margin-top: 6px; color: #657066; font-size: 14px; }
+.observations-form .observation-journal-hint { margin: 0; font-size: 14px; }
+.journal-error { color: #8d332a; overflow-wrap: anywhere; }
+.collection-backup-panel { margin-bottom: 28px; border: 1px solid #dfe4d9; border-radius: 12px; background: #f0f2eb; }
+.collection-backup-panel > summary { padding: 18px 22px; cursor: pointer; font-weight: 600; }
+.collection-backup-content { display: grid; gap: 18px; padding: 0 22px 22px; }
+.collection-backup-content p { margin: 0; }
+.collection-backup-content > button { justify-self: start; }
+.backup-import { display: grid; gap: 12px; padding-top: 8px; }
+.backup-import label { font-weight: 600; }
+.backup-warning { color: #5d645c; font-size: 14px; line-height: 1.6; }
+.backup-import input { max-width: 100%; font: inherit; font-size: 14px; }
+.backup-import input::file-selector-button { margin-right: 12px; padding: 9px 12px; border: 1px solid #cbd3c5; border-radius: 6px; color: #233d32; background: #fff; font: inherit; cursor: pointer; }
+.backup-preview { display: grid; gap: 12px; padding: 20px; border: 1px solid #cbd5c5; border-radius: 8px; background: #fff; }
+.backup-preview h3 { margin: 0; font-size: 19px; }
+.backup-filename { overflow-wrap: anywhere; font-size: 14px; color: #657066; }
+.backup-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px; }
+.backup-status { color: #233d32; font-weight: 600; }
+.test-journal .section-heading { margin-top: 30px; }
+.journal-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.journal-entry { min-width: 0; padding: 26px; border: 1px solid #e1e6db; border-radius: 12px; background: #fff; }
+.journal-entry-heading { display: flex; justify-content: space-between; align-items: start; gap: 16px; }
+.journal-entry-heading > div { min-width: 0; }
+.journal-entry h3 { margin: 5px 0 7px; font: 27px/1.2 Georgia, serif; }
+.journal-entry h3 .text-button { display: inline; padding: 0; font: inherit; text-align: left; overflow-wrap: anywhere; }
+.journal-entry .perfume-brand { font-size: 14px; }
+.journal-rating { display: flex; flex: 0 0 auto; align-items: baseline; gap: 4px; color: #233d32; font: 36px/1 Georgia, serif; }
+.journal-rating small { font: 14px Arial, sans-serif; }
+.journal-date { margin: 18px 0; color: #657066; font-size: 14px; }
+.journal-comment { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.65; }
+.journal-comment-empty { color: #757d72; font-size: 14px; }
+.journal-metrics { display: flex; flex-wrap: wrap; gap: 14px 24px; margin: 20px 0; padding-top: 18px; border-top: 1px solid #edf0e8; }
+.journal-metrics:empty { display: none; }
+.journal-metrics dt { color: #697465; font-size: 14px; }
+.journal-metrics dd { margin: 5px 0 0; font-size: 15px; color: #233d32; }
+@media (max-width: 700px) {
+  .journal-grid { grid-template-columns: minmax(0, 1fr); }
+  .journal-entry { padding: 22px; }
+  .collection-backup-panel > summary { padding: 16px; }
+  .collection-backup-content { padding: 0 16px 18px; }
+  .backup-preview { padding: 16px; }
+  .backup-actions .button { width: 100%; }
+}

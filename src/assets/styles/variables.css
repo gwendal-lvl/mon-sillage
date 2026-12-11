@@ -1,0 +1,14 @@
+:root {
+  --background: #f7f8f4;
+  --surface: #ffffff;
+  --surface-soft: #edf0e8;
+  --forest: #233d32;
+  --forest-dark: #192c24;
+  --text: #263a30;
+  --muted: #687369;
+  --line: #dce2d8;
+  --citron: #e3e9ac;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: "Segoe UI", Arial, sans-serif;
+  --shadow: 0 18px 55px rgba(25, 44, 36, 0.09);
+}
