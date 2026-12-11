@@ -1,4 +1,4 @@
-// Les filtres utilisent des identifiants stables, quelle que soit la langue.
+// Filters use stable IDs shared by the catalogue and saved collections.
 export function normaliseText(value = "") {
   return String(value)
     .toLowerCase()
@@ -19,132 +19,183 @@ export function allNotes(perfume) {
   ];
 }
 
-// Correspondances éditoriales : une note documentée signale une facette.
-// Elles ne représentent pas les votes ni les proportions de Fragrantica.
+// Editorial rules associate documented notes with fragrance facets.
+// These are not Fragrantica votes or formula proportions.
 const noteFacets = {
   citrus: [
     "bergamote",
+    "fleur-oranger",
     "citron",
     "mandarine",
     "orange",
     "pamplemousse",
-    "lime",
+    "citron-vert",
     "yuzu",
-    "clementine",
     "cedrat",
+    "citron-caviar",
+    "orange-amere",
   ],
   vanilla: ["vanille"],
   tobacco: ["tabac"],
   rum: ["rhum"],
   cinnamon: ["cannelle"],
-  woody: ["santal", "cedre", "vetiver", "bois", "oud", "patchouli", "gaiac"],
-  musky: ["musc"],
-  amber: ["ambre", "labdanum", "benjoin", "ambroxan"],
-  powdery: ["iris", "violette", "heliotrope"],
+  woody: [
+    "santal",
+    "oud",
+    "vetiver",
+    "bois-ambres",
+    "cachemire",
+    "gaiac",
+    "cedre",
+    "framboise",
+    "bois",
+    "patchouli",
+    "bois-rose",
+    "chene",
+    "bois-rose-desert",
+  ],
+  musky: ["musc", "musc-blanc", "muscade"],
+  amber: [
+    "ambre-gris",
+    "ambre-noir",
+    "ambre",
+    "benjoin",
+    "bois-ambres",
+    "labdanum",
+    "ambrette",
+    "ambroxan",
+  ],
+  powdery: ["iris", "violette", "feuille-violette", "heliotrope"],
   floral: [
     "rose",
     "jasmin",
-    "pivoine",
-    "magnolia",
+    "fleur-oranger",
+    "poivre-rose",
     "iris",
-    "fleur",
     "tubereuse",
-    "ylang",
+    "ylang-ylang",
+    "pivoine",
+    "bois-rose",
+    "magnolia",
+    "laurier-rose",
+    "fleurs-blanches",
+    "fleur-gingembre",
+    "bois-rose-desert",
   ],
-  "white-floral": ["jasmin", "tubereuse", "fleur d oranger", "gardenia"],
-  rose: ["rose"],
+  "white-floral": ["jasmin", "fleur-oranger", "tubereuse", "gardenia"],
+  rose: [
+    "rose",
+    "poivre-rose",
+    "bois-rose",
+    "laurier-rose",
+    "bois-rose-desert",
+  ],
   iris: ["iris"],
-  violet: ["violette"],
+  violet: ["violette", "feuille-violette"],
   lavender: ["lavande"],
   fruity: [
-    "poire",
-    "pomme",
-    "peche",
+    "figue",
     "mangue",
+    "fruits",
     "ananas",
     "cassis",
     "framboise",
-    "fraise",
-    "prune",
     "litchi",
+    "poire",
+    "pomme",
+    "peche",
     "cerise",
-    "figue",
-    "fruit",
+    "prune",
+    "fraise",
+    "peche-desert",
   ],
   sweet: [
     "vanille",
     "caramel",
-    "sucre",
+    "tonka",
     "miel",
     "praline",
-    "chocolat",
+    "sucre-brun",
     "guimauve",
-    "tonka",
   ],
-  "warm-spicy": ["cannelle", "girofle", "safran", "muscade", "gingembre"],
-  "fresh-spicy": ["poivre", "cardamome", "basilic", "coriandre", "genievre"],
+  "warm-spicy": [
+    "cannelle",
+    "gingembre",
+    "muscade",
+    "safran",
+    "girofle",
+    "fleur-gingembre",
+  ],
+  "fresh-spicy": [
+    "cardamome",
+    "poivre-noir",
+    "genevrier",
+    "basilic",
+    "coriandre",
+    "poivre-timut",
+  ],
   aromatic: [
     "lavande",
-    "sauge",
+    "menthe",
     "romarin",
+    "sauge",
+    "genevrier",
     "basilic",
     "thym",
-    "menthe",
-    "genievre",
   ],
-  green: ["feuille", "herbe", "galbanum", "the vert"],
-  leather: ["cuir", "daim"],
+  green: ["feuille-violette", "herbes", "galbanum"],
+  leather: ["cuir"],
   oud: ["oud"],
   patchouli: ["patchouli"],
   vetiver: ["vetiver"],
-  earthy: ["patchouli", "vetiver", "mousse"],
-  mossy: ["mousse"],
-  smoky: ["encens", "fumee", "goudron"],
-  balsamic: ["benjoin", "labdanum", "myrrhe", "baume", "encens"],
-  aquatic: ["aquatique", "marin", "eau"],
-  marine: ["marin", "algue", "sel"],
-  salty: ["sel", "sale"],
-  coconut: ["noix de coco", "coco"],
+  earthy: [
+    "vetiver",
+    "mousse-chene",
+    "pamplemousse",
+    "patchouli",
+    "mousse",
+    "mousse-cotiere",
+  ],
+  mossy: ["mousse-chene", "pamplemousse", "mousse", "mousse-cotiere"],
+  smoky: ["encens"],
+  balsamic: [
+    "benjoin",
+    "encens",
+    "labdanum",
+    "myrrhe",
+    "sapin",
+    "baume-perou",
+    "baume-tolu",
+  ],
+  aquatic: ["bouleau", "coumarine", "notes-marines", "romarin"],
+  marine: ["coumarine", "notes-marines", "romarin", "algues"],
+  salty: ["sel"],
+  coconut: ["coco", "cire-coco"],
   coffee: ["cafe"],
-  chocolate: ["chocolat", "cacao"],
+  chocolate: ["cacao"],
   honey: ["miel"],
   caramel: ["caramel"],
   almond: ["amande"],
-  nutty: ["noisette", "pistache", "amande"],
-  lactonic: ["lait", "creme", "noix de coco"],
-  alcoholic: ["rhum", "cognac", "whisky", "liqueur"],
-  fresh: ["menthe", "aquatique", "the", "bergamote"],
+  nutty: ["noisette", "amande", "pistache"],
+  lactonic: ["coco"],
+  alcoholic: ["cognac", "rhum", "whisky"],
+  fresh: ["bergamote", "menthe", "the", "jacinthe"],
 };
 
 const aliases = {
-  boise: "woody",
-  ambre: "amber",
-  floral: "floral",
-  frais: "fresh",
+  ambery: "amber",
+  fresh: "fresh",
   gourmand: "sweet",
-  epice: "warm-spicy",
-  "epice frais": "fresh-spicy",
-  "epice chaud": "warm-spicy",
-  musque: "musky",
-  poudre: "powdery",
-  fruite: "fruity",
-  vanille: "vanilla",
-  aromatique: "aromatic",
-  cuire: "leather",
-  aquatique: "aquatic",
-  mineral: "mineral",
+  spicy: "warm-spicy",
+  "fresh spicy": "fresh-spicy",
+  "warm spicy": "warm-spicy",
+  vanillic: "vanilla",
+  leathery: "leather",
   chypre: "mossy",
-  fume: "smoky",
-  sucre: "sweet",
-  tabac: "tobacco",
-  rhum: "rum",
-  cannelle: "cinnamon",
-  terreux: "earthy",
-  agrume: "citrus",
-  hesperide: "citrus",
+  boozy: "alcoholic",
 };
 
-export function accordIdsFor(perfume, taxonomy, notes) {
+export function accordIdsFor(perfume, taxonomy) {
   const ids = [];
   const add = (id) => {
     if (id && taxonomy.some((a) => a.id === id) && !ids.includes(id))
@@ -153,19 +204,13 @@ export function accordIdsFor(perfume, taxonomy, notes) {
   for (const label of perfume.accords) {
     const text = normaliseText(label);
     const match = taxonomy.find((a) =>
-      [a.label, a.labelEn, a.id].some((value) => normaliseText(value) === text),
+      [a.label, a.id].some((value) => normaliseText(value) === text),
     );
     add(match?.id || aliases[text]);
   }
-  const noteNames = allNotes(perfume).map((id) =>
-    normaliseText(notes.find((n) => n.id === id)?.name || id),
-  );
+  const documentedNotes = allNotes(perfume);
   for (const id in noteFacets) {
-    if (
-      noteNames.some((name) =>
-        noteFacets[id].some((word) => name.includes(word)),
-      )
-    )
+    if (documentedNotes.some((noteId) => noteFacets[id].includes(noteId)))
       add(id);
   }
   return ids;
@@ -213,7 +258,7 @@ export function metricsFor(id, marketData, observations) {
   };
 }
 
-// Les valeurs absentes restent à la fin, pour les deux sens de tri.
+// Missing values stay last in both sorting directions.
 export function compareOptional(first, second, direction = 1) {
   const missingFirst = first === null || first === undefined;
   const missingSecond = second === null || second === undefined;
@@ -272,7 +317,7 @@ export function filterCatalogue(catalogue, filters, collection) {
   });
 }
 
-export function sortCatalogue(items, sort, locale = "fr") {
+export function sortCatalogue(items, sort) {
   const result = [...items];
   const selected = [
     "pdm-layton",
@@ -297,10 +342,10 @@ export function sortCatalogue(items, sort, locale = "fr") {
     const [field, order = "asc"] = sort.split("-");
     const direction = order === "desc" ? -1 : 1;
     if (field === "name" || field === "brand")
-      return a[field].localeCompare(b[field], locale) * direction;
+      return a[field].localeCompare(b[field], "en") * direction;
     return (
       compareOptional(getNumber(a, field), getNumber(b, field), direction) ||
-      a.name.localeCompare(b.name, locale)
+      a.name.localeCompare(b.name, "en")
     );
   });
   return result;

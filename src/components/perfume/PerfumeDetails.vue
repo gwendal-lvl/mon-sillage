@@ -40,7 +40,7 @@ export default {
   methods: {
     noteName(id) {
       const note = this.notes.find((entry) => entry.id === id);
-      return note ? this.$noteLabel(note) : id.replaceAll("-", " ");
+      return note ? note.name : id.replaceAll("-", " ");
     },
   },
 };
@@ -52,44 +52,44 @@ export default {
       <img
         v-if="!imageFailed"
         :src="perfume.image"
-        :alt="$t('Flacon de') + ' ' + perfume.name"
+        :alt="'Bottle of' + ' ' + perfume.name"
         @error="imageFailed = true"
       /><AppIcon v-else name="bottle" />
     </div>
     <div class="detail-content">
       <p class="eyebrow">
         {{ perfume.brand }} ·
-        {{ $t(perfume.type === "niche" ? "Maison de niche" : "Designer") }}
+        {{ perfume.type === "niche" ? "Niche house" : "Designer" }}
       </p>
       <h2 id="perfume-dialog-title" class="section-title">
         {{ perfume.name }}
       </h2>
-      <p class="perfume-concentration">{{ $t(perfume.concentration) }}</p>
+      <p class="perfume-concentration">{{ perfume.concentration }}</p>
       <dl
         v-if="perfume.info?.perfumer || perfume.info?.year"
         class="fragrance-info"
       >
         <div v-if="perfume.info.perfumer">
-          <dt>{{ $t("Parfumeur") }}</dt>
+          <dt>Perfumer</dt>
           <dd>
             {{ perfume.info.perfumer }}
             <a
               :href="perfume.info.perfumerSourceUrl || perfume.info.sourceUrl"
               target="_blank"
               rel="noopener noreferrer"
-              >{{ $t("Source des informations") }}</a
+              >Information source</a
             >
           </dd>
         </div>
         <div v-if="perfume.info.year">
-          <dt>{{ $t("Année de sortie") }}</dt>
+          <dt>Release year</dt>
           <dd>
             {{ perfume.info.year }}
             <a
               :href="perfume.info.sourceUrl"
               target="_blank"
               rel="noopener noreferrer"
-              >{{ $t("Source des informations") }}</a
+              >Information source</a
             >
           </dd>
         </div>
@@ -99,10 +99,10 @@ export default {
           v-for="accord in perfume.accords"
           :key="accord"
           class="accord-tag"
-          >{{ $t(accord) }}</span
+          >{{ accord }}</span
         >
       </div>
-      <p>{{ $perfumeDescription(perfume) }}</p>
+      <p>{{ perfume.description }}</p>
       <AccordProfile
         :ids="perfume.accordIds"
         @select="$emit('accord', $event)"
@@ -110,11 +110,8 @@ export default {
       <PerfumeMetrics :metrics="perfume.metrics" />
       <UsageProfile :perfume="perfume" />
       <p class="collection-notice">
-        {{
-          $t(
-            "Les prix sont des relevés datés, selon le volume indiqué. La tenue et la diffusion sont des ressentis, pas des mesures de laboratoire.",
-          )
-        }}
+        Prices are dated observations for the stated volume. Longevity and
+        diffusion reflect impressions, not laboratory measurements.
       </p>
       <ObservationEditor
         :observation="observation"
@@ -125,27 +122,23 @@ export default {
           v-if="perfume.noteStructure === 'undisclosed'"
           class="collection-notice"
         >
-          {{ $t("Notes non dévoilées par la maison.") }}
-          {{
-            $t(
-              "Aucune pyramide n’est reconstituée lorsque la maison garde ses notes confidentielles.",
-            )
-          }}
+          The house has not disclosed the notes. No pyramid is reconstructed
+          when the house keeps its notes confidential.
         </p>
         <section
           v-for="level in perfume.noteStructure === 'undisclosed'
             ? []
             : perfume.noteStructure === 'key'
-              ? [{ key: 'keyNotes', label: 'Notes clés' }]
+              ? [{ key: 'keyNotes', label: 'Key notes' }]
               : [
-                  { key: 'topNotes', label: 'Notes de tête' },
-                  { key: 'heartNotes', label: 'Notes de cœur' },
-                  { key: 'baseNotes', label: 'Notes de fond' },
+                  { key: 'topNotes', label: 'Top notes' },
+                  { key: 'heartNotes', label: 'Heart notes' },
+                  { key: 'baseNotes', label: 'Base notes' },
                 ]"
           :key="level.key"
           class="pyramid-section"
         >
-          <h3>{{ $t(level.label) }}</h3>
+          <h3>{{ level.label }}</h3>
           <div class="filter-chips">
             <button
               v-for="id in perfume[level.key]"
@@ -158,11 +151,7 @@ export default {
           </div>
         </section>
         <p v-if="perfume.noteStructure === 'key'" class="collection-notice">
-          {{
-            $t(
-              "Sélection de notes clés. Consultez la source pour le détail de la composition.",
-            )
-          }}
+          Selected key notes. See the source for details of the composition.
         </p>
       </div>
       <div class="detail-actions">
@@ -172,14 +161,14 @@ export default {
           @click="$emit('favorite', perfume.id)"
         >
           <AppIcon name="heart" />{{
-            $t(favorite ? "Dans mes favoris" : "Favori")
+            favorite ? "In my favourites" : "Favourite"
           }}</button
         ><button class="button secondary" @click="$emit('try', perfume.id)">
-          {{ $t(toTry ? "Retirer de ma liste" : "À tester") }}</button
+          {{ toTry ? "Remove from my list" : "To try" }}</button
         ><button class="button secondary" @click="$emit('owned', perfume.id)">
-          {{ $t(owned ? "Je possède ce parfum ✓" : "Je possède") }}</button
+          {{ owned ? "I own this fragrance ✓" : "I own" }}</button
         ><button class="text-button" @click="$emit('compare', perfume.id)">
-          {{ $t("Ajouter au comparateur") }}
+          Add to comparison
         </button>
       </div>
       <a
@@ -187,7 +176,7 @@ export default {
         :href="perfume.sourceUrl"
         target="_blank"
         rel="noopener noreferrer"
-        >{{ $t("Consulter la fiche source") }}</a
+        >View the source page</a
       >
       <SimilarPerfumes
         :perfume="perfume"

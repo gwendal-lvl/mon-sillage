@@ -47,16 +47,16 @@ export default {
               .filter(Boolean);
       if (search)
         entries = entries.filter((a) =>
-          normaliseText(a.label + " " + a.labelEn).includes(search),
+          normaliseText(a.label).includes(search),
         );
       return entries.map((a) => ({
         id: a.id,
-        label: this.$accordLabel(a),
+        label: a.label,
         color: a.color,
         description:
           this.perfumes.filter((p) => p.accordIds.includes(a.id)).length +
           " " +
-          this.$t("parfums associés"),
+          "related fragrances",
       }));
     },
     noteOptions() {
@@ -68,16 +68,14 @@ export default {
               .map((id) => this.notes.find((n) => n.id === id))
               .filter(Boolean);
       if (search)
-        entries = entries.filter((n) =>
-          normaliseText(n.name + " " + n.nameEn).includes(search),
-        );
+        entries = entries.filter((n) => normaliseText(n.name).includes(search));
       return entries.map((n) => ({
         id: n.id,
-        label: this.$noteLabel(n),
+        label: n.name,
         description:
           this.perfumes.filter((p) => allNotes(p).includes(n.id)).length +
           " " +
-          this.$t("parfums associés"),
+          "related fragrances",
       }));
     },
     selectedAccords() {
@@ -127,10 +125,10 @@ export default {
       );
     },
     accordName(id) {
-      return this.$accordLabel(this.accords.find((a) => a.id === id));
+      return this.accords.find((a) => a.id === id).label;
     },
     noteName(id) {
-      return this.$noteLabel(this.notes.find((n) => n.id === id));
+      return this.notes.find((n) => n.id === id).name;
     },
     submit() {
       if (!this.canSubmit) return;
@@ -148,16 +146,11 @@ export default {
 
 <template>
   <section class="page-intro">
-    <p class="section-kicker">{{ $t("FAISONS CONNAISSANCE") }}</p>
-    <h1 class="hero-title">
-      {{ $t("Votre prochain") }}<br /><em>{{ $t("coup de cœur.") }}</em>
-    </h1>
+    <p class="section-kicker">LET'S GET ACQUAINTED</p>
+    <h1 class="hero-title">Your next<br /><em>great love.</em></h1>
     <p class="hero-description">
-      {{
-        $t(
-          "Choisissez plusieurs accords, plusieurs notes, ou les deux. Votre sélection peut évoluer au fil de vos découvertes.",
-        )
-      }}
+      Choose several accords, several notes, or both. Your selection can evolve
+      as you discover new fragrances.
     </p>
   </section>
   <form class="quiz-panel expanded-quiz" @submit.prevent="submit">
@@ -166,12 +159,12 @@ export default {
         ><input
           v-model="accordSearch"
           type="search"
-          :placeholder="$t('Rechercher un accord…')"
-          :aria-label="$t('Rechercher un accord…')"
+          placeholder="Search for an accord…"
+          aria-label="Search for an accord…"
       /></label>
       <QuizQuestion
         v-model="preferences.accords"
-        :title="$t('Les accords qui vous attirent')"
+        title="The accords that draw you in"
         :options="accordOptions"
         multiple
       />
@@ -180,13 +173,7 @@ export default {
         type="button"
         @click="showAllAccords = !showAllAccords"
       >
-        {{
-          $t(
-            showAllAccords
-              ? "Revenir aux 20 essentiels"
-              : "Voir tous les accords",
-          )
-        }}
+        {{ showAllAccords ? "Back to the 20 essentials" : "Show all accords" }}
         · {{ showAllAccords ? 20 : accords.length }}
       </button>
     </div>
@@ -195,12 +182,12 @@ export default {
         ><input
           v-model="noteSearch"
           type="search"
-          :placeholder="$t('Rechercher une note…')"
-          :aria-label="$t('Rechercher une note…')"
+          placeholder="Search for a note…"
+          aria-label="Search for a note…"
       /></label>
       <QuizQuestion
         v-model="preferences.notes"
-        :title="$t('Les notes que vous aimez')"
+        title="The notes you love"
         :options="noteOptions"
         multiple
       />
@@ -209,30 +196,24 @@ export default {
         type="button"
         @click="showAllNotes = !showAllNotes"
       >
-        {{
-          $t(
-            showAllNotes
-              ? "Revenir aux 20 essentiels"
-              : "Voir toutes les notes",
-          )
-        }}
+        {{ showAllNotes ? "Back to the 20 essentials" : "Show all notes" }}
         · {{ showAllNotes ? 20 : notes.length }}
       </button>
     </div>
     <QuizQuestion
       v-model="preferences.type"
-      :title="$t('Quel univers voulez-vous explorer ?')"
+      title="Which world would you like to explore?"
       :options="[
-        { id: 'all', label: 'Je suis curieux de tout' },
-        { id: 'niche', label: 'Les maisons de niche' },
-        { id: 'designer', label: 'Les parfums designer' },
+        { id: 'all', label: 'I\'m curious about everything' },
+        { id: 'niche', label: 'Niche houses' },
+        { id: 'designer', label: 'Designer fragrances' },
       ]"
     />
     <section v-if="canSubmit" class="quiz-selection-summary">
-      <strong>{{ $t("Vos préférences") }}</strong>
+      <strong>Your preferences</strong>
       <p>
-        {{ preferences.accords.length }} {{ $t("accords sélectionnés") }} ·
-        {{ preferences.notes.length }} {{ $t("notes sélectionnées") }}
+        {{ preferences.accords.length }} selected accords ·
+        {{ preferences.notes.length }} selected notes
       </p>
       <div class="filter-chips">
         <button
@@ -240,80 +221,73 @@ export default {
           :key="accord.id"
           type="button"
           class="chip"
-          :aria-label="$t('Retirer cet accord') + ' ' + $accordLabel(accord)"
+          :aria-label="'Remove this accord' + ' ' + accord.label"
           @click="removeAccord(accord.id)"
         >
-          {{ $accordLabel(accord) }} ×</button
+          {{ accord.label }} ×</button
         ><button
           v-for="note in selectedNotes"
           :key="note.id"
           type="button"
           class="chip"
-          :aria-label="$t('Retirer cette note') + ' ' + $noteLabel(note)"
+          :aria-label="'Remove this note' + ' ' + note.name"
           @click="removeNote(note.id)"
         >
-          {{ $noteLabel(note) }} ×
+          {{ note.name }} ×
         </button>
       </div>
     </section>
     <div class="usage-selectors">
       <label
         v-for="group in [
-          { field: 'season', label: 'Saison', options: seasons },
+          { field: 'season', label: 'Season', options: seasons },
           { field: 'occasion', label: 'Occasion', options: occasions },
         ]"
         :key="group.field"
-        >{{ $t(group.label)
+        >{{ group.label
         }}<select v-model="preferences[group.field]" class="filter-select">
-          <option value="">{{ $t("Toutes les possibilités") }}</option>
+          <option value="">Any option</option>
           <option
             v-for="option in group.options"
             :key="option.id"
             :value="option.id"
           >
-            {{ $t(option.label) }}
+            {{ option.label }}
           </option>
         </select></label
       >
     </div>
     <p class="collection-notice">
-      {{
-        $t(
-          "Suggestions éditoriales selon les accords. Le conseil bureau nécessite un sillage renseigné.",
-        )
-      }}
+      Editorial suggestions based on accords. Office advice requires a
+      documented sillage level.
     </p>
     <div class="quiz-actions">
       <label class="quiz-limit"
-        >{{ $t("Nombre de suggestions")
-        }}<select
+        >Number of suggestions<select
           v-model="resultLimit"
           class="filter-select"
-          :aria-label="$t('Nombre de suggestions')"
+          aria-label="Number of suggestions"
         >
           <option :value="3">3</option>
           <option :value="6">6</option>
           <option :value="12">12</option>
         </select></label
       ><button class="text-button" type="button" @click="reset">
-        {{ $t("Effacer mes choix") }}</button
+        Clear my choices</button
       ><button class="button primary" type="submit" :disabled="!canSubmit">
-        {{ $t("Découvrir ma sélection") }}
+        Discover my selection
       </button>
     </div>
     <p class="collection-notice">
-      {{
-        $t(
-          "Les suggestions peuvent correspondre à une partie de vos choix. Les correspondances sont détaillées sur chaque résultat.",
-        )
-      }}
+      Suggestions may match only some of your choices. Each result shows its
+      exact matches.
     </p>
   </form>
   <section v-if="showResults" ref="results" class="quiz-results">
     <div class="section-heading">
       <div>
-        <p class="section-kicker">{{ $t("À RENCONTRER") }}</p>
-        <h2 class="section-title">{{ $t("Des pistes pour vous") }}</h2>
+        <p class="section-kicker">MEET YOUR MATCHES</p>
+        <h2 class="section-title">Some discoveries for you</h2>
       </div>
     </div>
     <div class="perfume-grid">
@@ -323,7 +297,7 @@ export default {
         class="quiz-result"
       >
         <p class="match-label">
-          {{ result.matchedCount }} {{ $t("préférences retrouvées sur") }}
+          {{ result.matchedCount }} matching preferences out of
           {{ result.requestedCount }}
         </p>
         <PerfumeCard
@@ -338,24 +312,19 @@ export default {
         />
         <div class="match-explanation">
           <p v-if="result.matchedAccords.length">
-            <strong>{{ $t("Accords retrouvés") }}</strong>{{
-              result.matchedAccords.map(accordName).join(" · ")
-            }}
+            <strong>Matching accords</strong
+            >{{ result.matchedAccords.map(accordName).join(" · ") }}
           </p>
           <p v-if="result.matchedNotes.length">
-            <strong>{{ $t("Notes retrouvées") }}</strong>{{
-              result.matchedNotes.map(noteName).join(" · ")
-            }}
+            <strong>Matching notes</strong
+            >{{ result.matchedNotes.map(noteName).join(" · ") }}
           </p>
         </div>
       </div>
     </div>
     <p v-if="!results.length" class="empty-state">
-      {{
-        $t(
-          "Aucune correspondance renseignée pour ces choix. Essayez une autre note ou un autre univers.",
-        )
-      }}
+      No documented matches for these choices. Try another note or fragrance
+      category.
     </p>
   </section>
 </template>

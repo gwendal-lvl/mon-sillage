@@ -45,74 +45,68 @@ export default {
         ["edit", edits],
       ]) {
         const option = options.find((o) => o.id === this.filters[field]);
-        if (option) add(field, this.$t(option.label));
+        if (option) add(field, option.label);
       }
       for (const field of ["search", "family", "brand", "concentration"]) {
-        if (this.filters[field]) add(field, this.$t(this.filters[field]));
+        if (this.filters[field]) add(field, this.filters[field]);
       }
       if (this.filters.type !== "all")
-        add(
-          "type",
-          this.$t(this.filters.type === "niche" ? "Niche" : "Designer"),
-        );
+        add("type", this.filters.type === "niche" ? "Niche" : "Designer");
       if (this.filters.collection !== "all")
         add(
           "collection",
-          this.$t(
-            {
-              favorites: "Mes favoris",
-              toTry: "À tester",
-              owned: "Je possède",
-            }[this.filters.collection],
-          ),
+          {
+            favorites: "My favourites",
+            toTry: "To try",
+            owned: "I own",
+          }[this.filters.collection],
         );
       for (const id of this.filters.accords)
-        add(
-          "accords",
-          this.$accordLabel(this.accords.find((a) => a.id === id)),
-          id,
-        );
+        add("accords", this.accords.find((a) => a.id === id).label, id);
       for (const field of ["notes", "excludedNotes"]) {
         for (const id of this.filters[field])
           add(
             field,
             (field === "excludedNotes" ? "− " : "+ ") +
-              this.$noteLabel(this.notes.find((n) => n.id === id)),
+              this.notes.find((n) => n.id === id).name,
             id,
           );
       }
       for (const [field, label] of [
         ["priceMin", "Minimum"],
         ["priceMax", "Maximum"],
-        ["minimumLongevity", "Tenue minimale"],
-        ["minimumProjection", "Projection minimale"],
+        ["minimumLongevity", "Minimum longevity"],
+        ["minimumProjection", "Minimum projection"],
       ]) {
         if (this.filters[field] !== "") {
           let value = this.filters[field];
           if (field === "minimumLongevity")
-            value = this.$t(
-              ["", "Très courte", "Courte", "Moyenne", "Longue", "Très longue"][
-                Number(value)
-              ],
-            );
+            value = [
+              "",
+              "Very short",
+              "Short",
+              "Moderate",
+              "Long",
+              "Very long",
+            ][Number(value)];
           else if (field === "minimumProjection")
-            value = this.$t(
-              ["", "Intime", "Modérée", "Forte", "Très forte"][Number(value)],
-            );
+            value = ["", "Intimate", "Moderate", "Strong", "Very strong"][
+              Number(value)
+            ];
           else
             value =
-              new Intl.NumberFormat(document.documentElement.lang, {
+              new Intl.NumberFormat("en-GB", {
                 style: "currency",
                 currency: "EUR",
               }).format(Number(value)) + " / 100 ml";
-          add(field, this.$t(label) + ": " + value);
+          add(field, label + ": " + value);
         }
       }
       for (const [field, label] of [
-        ["hasPrice", "Prix connu uniquement"],
-        ["hasPerformance", "Performances renseignées"],
+        ["hasPrice", "Known prices only"],
+        ["hasPerformance", "Known performance only"],
       ])
-        if (this.filters[field]) add(field, this.$t(label));
+        if (this.filters[field]) add(field, label);
       return items;
     },
   },
@@ -145,60 +139,42 @@ export default {
   <section class="hero" aria-labelledby="hero-title">
     <div class="hero-copy">
       <p class="eyebrow">
-        <span class="eyebrow-line"></span
-        >{{ $t("LE CARNET DES DÉCOUVERTES OLFACTIVES") }}
+        <span class="eyebrow-line"></span>A JOURNAL OF FRAGRANCE DISCOVERIES
       </p>
       <h1 id="hero-title" class="hero-title">
-        {{ $t("Le parfum,") }}<br />{{ $t("à votre") }}
-        <em>{{ $t("image.") }}</em>
+        A fragrance,<br />uniquely
+        <em>yours.</em>
       </h1>
       <p class="hero-description">
-        {{ $t("Une note vous attire. Un accord vous intrigue.") }}<br />{{
-          $t(
-            "Explorez, comparez et trouvez les parfums qui racontent votre histoire.",
-          )
-        }}
+        A note draws you in. An accord sparks your curiosity.<br />Explore,
+        compare and find the fragrances that tell your story.
       </p>
       <div class="hero-actions">
         <button class="button primary" @click="explore">
-          {{ $t("Explorer les parfums") }}</button><button
-          class="button secondary"
-          @click="$emit('navigate', 'quiz')"
-        >
-          <AppIcon name="sparkle" />{{ $t("Trouver mon parfum") }}
+          Explore the fragrances</button
+        ><button class="button secondary" @click="$emit('navigate', 'quiz')">
+          <AppIcon name="sparkle" />Find my fragrance
         </button>
       </div>
       <div class="hero-stat">
         <span class="stat-ornament"><AppIcon name="leaf" /></span>
         <p>
-          <strong
-            >{{ totalCount }} {{ $t("parfums,") }} {{ brandCount }}
-            {{ $t("maisons.") }}</strong
-          ><br /><span>{{
-            $t("Et autant de belles rencontres à faire.")
-          }}</span>
+          <strong>{{ totalCount }} fragrances, {{ brandCount }} houses.</strong
+          ><br /><span>And so many beautiful discoveries to make.</span>
         </p>
       </div>
     </div>
     <div class="hero-image">
       <img
         src="/images/editorial.jpg"
-        :alt="
-          $t(
-            'Flacon de parfum ambré posé sur un textile clair, dans une lumière douce',
-          )
-        "
+        :alt="'An amber perfume bottle on pale fabric in soft light'"
         fetchpriority="high"
       />
       <div class="hero-image-caption">
-        <span>{{ $t("LAISSEZ PARLER VOTRE NEZ") }}</span>
-        <p>
-          {{ $t("Une fragrance.") }}<br />{{
-            $t("Une nouvelle facette de vous.")
-          }}
-        </p>
+        <span>LET YOUR NOSE LEAD THE WAY</span>
+        <p>One fragrance.<br />A new side of you.</p>
       </div>
-      <span class="hero-decoration">{{ $t("L'art de se découvrir") }}</span>
+      <span class="hero-decoration">The art of self-discovery</span>
     </div>
   </section>
 
@@ -208,11 +184,7 @@ export default {
     class="catalog-section"
     aria-labelledby="catalogue-title"
   >
-    <div
-      class="thematic-edits"
-      role="group"
-      :aria-label="$t('Sélections à découvrir')"
-    >
+    <div class="thematic-edits" role="group" aria-label="Selections to explore">
       <button
         v-for="edit in edits"
         :key="edit.id"
@@ -223,28 +195,27 @@ export default {
           $emit('change', { edit: filters.edit === edit.id ? '' : edit.id })
         "
       >
-        {{ $t(edit.label) }} <span>↗</span>
+        {{ edit.label }} <span>↗</span>
       </button>
     </div>
     <div class="section-heading">
       <div>
-        <p class="section-kicker">{{ $t("VOTRE PROCHAINE RENCONTRE") }}</p>
+        <p class="section-kicker">YOUR NEXT DISCOVERY</p>
         <h2 id="catalogue-title" class="section-title">
-          {{ $t("Des sillages à explorer") }}
+          Discover a world of scent
         </h2>
       </div>
       <p class="section-subtitle">
-        {{ $t("Les grands classiques. Les maisons singulières.") }}<br />{{
-          $t("Et peut-être votre prochain coup de cœur.")
-        }}
+        The timeless classics. The distinctive houses.<br />And perhaps your
+        next great love.
       </p>
     </div>
     <div class="catalog-toolbar">
       <label class="search-field"
         ><AppIcon name="search" /><input
           type="search"
-          :aria-label="$t('Rechercher un parfum ou une maison')"
-          :placeholder="$t('Un parfum, une maison, une envie…')"
+          aria-label="Search for a fragrance or a house"
+          placeholder="A fragrance, a house, a feeling…"
           :value="filters.search"
           @input="$emit('change', { search: $event.target.value })" /></label
       ><button
@@ -252,32 +223,30 @@ export default {
         :aria-expanded="filtersOpen"
         @click="filtersOpen = !filtersOpen"
       >
-        <AppIcon name="sliders" />{{ $t("Filtres") }}</button
+        <AppIcon name="sliders" />Filters</button
       ><span class="result-count"
         >{{ perfumes.length }}
-        {{ $t(perfumes.length === 1 ? "parfum" : "parfums") }}
-        {{ $t("à découvrir") }}</span
+        {{ perfumes.length === 1 ? "fragrance" : "fragrances" }}
+        to discover</span
       >
     </div>
     <div v-if="activeCriteria.length" class="active-filter-summary">
-      <strong>{{ $t("Critères actifs") }} · {{ activeCriteria.length }}</strong
+      <strong>Active filters · {{ activeCriteria.length }}</strong
       ><button
         v-for="item in activeCriteria"
         :key="item.field + ':' + (item.value || '')"
         class="chip"
-        :aria-label="$t('Retirer le critère') + ' ' + item.label"
+        :aria-label="'Remove filter' + ' ' + item.label"
         @click="removeCriterion(item)"
       >
         {{ item.label }} ×</button
-      ><button class="text-button" @click="$emit('reset')">
-        {{ $t("Réinitialiser") }}
-      </button>
+      ><button class="text-button" @click="$emit('reset')">Reset</button>
     </div>
     <div class="catalog-layout">
       <aside
         class="filter-panel"
         :class="{ 'is-open': filtersOpen }"
-        :aria-label="$t('Filtres du catalogue')"
+        aria-label="Catalogue filters"
       >
         <PerfumeFilters
           :filters="filters"
@@ -291,7 +260,7 @@ export default {
           @reset="$emit('reset')"
         />
         <button class="filter-apply button primary" @click="applyMobileFilters">
-          {{ $t("Voir les résultats") }} · {{ perfumes.length }}
+          Show results · {{ perfumes.length }}
         </button>
       </aside>
       <div ref="results" class="catalog-main">
@@ -299,11 +268,11 @@ export default {
           <div
             class="catalog-tab-list"
             role="group"
-            :aria-label="$t('Univers du catalogue')"
+            aria-label="Fragrance categories"
           >
             <button
               v-for="tab in [
-                { id: 'all', label: 'Tout explorer' },
+                { id: 'all', label: 'Explore all' },
                 { id: 'niche', label: 'Niche' },
                 { id: 'designer', label: 'Designer' },
               ]"
@@ -313,60 +282,43 @@ export default {
               :aria-pressed="filters.type === tab.id"
               @click="$emit('change', { type: tab.id })"
             >
-              {{ $t(tab.label) }}
+              {{ tab.label }}
             </button>
           </div>
           <select
             class="sort-select"
-            :aria-label="$t('Trier les parfums')"
+            aria-label="Sort fragrances"
             :value="filters.sort"
             @change="$emit('change', { sort: $event.target.value })"
           >
-            <option value="selection">{{ $t("Notre sélection") }}</option>
-            <option value="name">{{ $t("Nom : A à Z") }}</option>
-            <option value="name-desc">{{ $t("Nom : Z à A") }}</option>
-            <option value="brand-desc">{{ $t("Maison : Z à A") }}</option>
-            <option value="price-asc">
-              {{ $t("Prix du flacon croissant") }}
-            </option>
-            <option value="price-desc">
-              {{ $t("Prix du flacon décroissant") }}
-            </option>
-            <option value="price100-asc">
-              {{ $t("Prix / 100 ml croissant") }}
-            </option>
-            <option value="price100-desc">
-              {{ $t("Prix / 100 ml décroissant") }}
-            </option>
-            <option value="longevity-desc">
-              {{ $t("Tenue : plus longue d’abord") }}
-            </option>
-            <option value="longevity-asc">
-              {{ $t("Tenue : plus courte d’abord") }}
-            </option>
-            <option value="projection-desc">
-              {{ $t("Projection : plus forte d’abord") }}
-            </option>
+            <option value="selection">Our selection</option>
+            <option value="name">Name: A to Z</option>
+            <option value="name-desc">Name: Z to A</option>
+            <option value="brand-desc">House: Z to A</option>
+            <option value="price-asc">Bottle price: low to high</option>
+            <option value="price-desc">Bottle price: high to low</option>
+            <option value="price100-asc">Price / 100 ml: low to high</option>
+            <option value="price100-desc">Price / 100 ml: high to low</option>
+            <option value="longevity-desc">Longevity: longest first</option>
+            <option value="longevity-asc">Longevity: shortest first</option>
+            <option value="projection-desc">Projection: strongest first</option>
             <option value="projection-asc">
-              {{ $t("Projection : plus discrète d’abord") }}
+              Projection: most discreet first
             </option>
-            <option value="brand">{{ $t("Maison : A à Z") }}</option>
+            <option value="brand">House: A to Z</option>
           </select>
         </div>
         <p class="catalogue-data-note">
-          {{ $t("Relevés disponibles") }} :
+          Available records :
           {{ catalogue.filter((p) => p.metrics.price).length }}
-          {{ $t("prix") }} ·
+          prices ·
           {{
             catalogue.filter((p) => p.metrics.longevity && p.metrics.projection)
               .length
           }}
-          {{ $t("profils de tenue et sillage") }} / {{ catalogue.length }}.
-          {{
-            $t(
-              "Prix, tenue et diffusion : seules les valeurs renseignées sont triées. Les données absentes restent à la fin.",
-            )
-          }}
+          longevity and sillage profiles / {{ catalogue.length }}. Price,
+          longevity and diffusion: only available values are ranked. Missing
+          information stays at the end.
         </p>
         <div v-if="perfumes.length" class="perfume-grid">
           <PerfumeCard
@@ -385,7 +337,7 @@ export default {
         <div v-if="perfumes.length" class="catalog-pagination">
           <p role="status">
             {{
-              $t("{shown} sur {total} parfums affichés", {
+              $format("Showing {shown} of {total} fragrances", {
                 shown: Math.min(visibleLimit, perfumes.length),
                 total: perfumes.length,
               })
@@ -396,29 +348,27 @@ export default {
             class="button secondary"
             @click="visibleLimit += Number(pageSize)"
           >
-            {{ $t("Voir plus de parfums") }}
+            Show more fragrances
           </button>
           <label
-            >{{ $t("Par lot") }}
+            >Per batch
             <select
               v-model="pageSize"
               class="filter-select"
-              :aria-label="$t('Parfums par lot')"
+              aria-label="Fragrances per batch"
             >
               <option :value="24">24</option>
               <option :value="48">48</option>
-              <option :value="10000">{{ $t("Tout afficher") }}</option>
+              <option :value="10000">Show all</option>
             </select></label
           >
         </div>
         <div v-else class="empty-state">
           <AppIcon name="search" />
-          <h3>{{ $t("Aucun sillage pour ces critères") }}</h3>
-          <p>
-            {{ $t("Essayez une autre note ou élargissez votre sélection.") }}
-          </p>
+          <h3>No fragrances match these filters</h3>
+          <p>Try another note or broaden your selection.</p>
           <button class="button primary" @click="$emit('reset')">
-            {{ $t("Réinitialiser les filtres") }}
+            Reset filters
           </button>
         </div>
       </div>
@@ -426,18 +376,15 @@ export default {
   </section>
   <section class="discovery-banner">
     <div>
-      <p class="section-kicker">{{ $t("SUIVEZ VOTRE CURIOSITÉ") }}</p>
-      <h2>{{ $t("Tout commence par une note.") }}</h2>
+      <p class="section-kicker">FOLLOW YOUR CURIOSITY</p>
+      <h2>It all begins with a note.</h2>
       <p>
-        {{
-          $t(
-            "De la fraîcheur d'une bergamote à la douceur d'une vanille : apprenez à mettre des mots sur ce que vous aimez.",
-          )
-        }}
+        From bright bergamot to soft vanilla: learn to put what you love into
+        words.
       </p>
     </div>
     <button class="button secondary" @click="$emit('navigate', 'notes')">
-      <AppIcon name="leaf" />{{ $t("Explorer les notes") }}
+      <AppIcon name="leaf" />Explore fragrance notes
     </button>
   </section>
 </template>

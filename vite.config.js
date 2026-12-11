@@ -3,6 +3,6 @@ import vue from "@vitejs/plugin-vue";
 
 export default defineConfig({
   plugins: [vue()],
-  // Le projet utilise du CSS simple, sans configuration PostCSS externe.
+  // Plain CSS does not need an external PostCSS configuration.
   css: { postcss: { plugins: [] } },
 });

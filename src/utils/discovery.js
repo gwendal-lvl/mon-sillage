@@ -1,34 +1,34 @@
 import { allNotes } from "./catalogue.js";
 
 export const seasons = [
-  { id: "spring", label: "Printemps" },
-  { id: "summer", label: "Été" },
-  { id: "autumn", label: "Automne" },
-  { id: "winter", label: "Hiver" },
+  { id: "spring", label: "Spring" },
+  { id: "summer", label: "Summer" },
+  { id: "autumn", label: "Autumn" },
+  { id: "winter", label: "Winter" },
 ];
 export const occasions = [
-  { id: "daily", label: "Quotidien" },
-  { id: "office", label: "Bureau" },
-  { id: "evening", label: "Soirée" },
-  { id: "date", label: "Rendez-vous" },
+  { id: "daily", label: "Everyday" },
+  { id: "office", label: "Office" },
+  { id: "evening", label: "Evening" },
+  { id: "date", label: "Date night" },
 ];
 export const edits = [
   {
     id: "ginger",
-    label: "Autour du gingembre",
+    label: "Around ginger",
     notes: ["gingembre", "fleur-gingembre"],
   },
   {
     id: "vanilla",
-    label: "Vanilles gourmandes",
+    label: "Gourmand vanillas",
     accords: ["vanilla", "sweet"],
   },
-  { id: "marine", label: "Fraîcheur marine", accords: ["marine", "aquatic"] },
-  { id: "niche", label: "Découvrir la niche", type: "niche" },
+  { id: "marine", label: "Marine freshness", accords: ["marine", "aquatic"] },
+  { id: "niche", label: "Discover niche perfumery", type: "niche" },
 ];
 
-// Suggestions éditoriales fondées sur les facettes documentées. Aucune mesure
-// de tenue ou de sillage n'est déduite de la composition ou de la concentration.
+// Editorial suggestions use documented facets. Composition and concentration
+// are not used to infer measured longevity or sillage.
 export function usageProfile(perfume) {
   const ids = perfume.accordIds || [];
   const fresh = ids.filter((id) =>
@@ -61,8 +61,8 @@ export function usageProfile(perfume) {
     evening: w + b,
     date: w + b,
   };
-  // Le bureau implique la diffusion réelle : sans renseignement, pas de conseil
-  // affirmant qu'un parfum est discret.
+  // Office advice requires recorded sillage; missing data cannot support
+  // a claim that a fragrance is discreet.
   const projection = perfume.metrics?.projection?.value;
   scores.office = projection ? (projection <= 2 ? 4 + f : -3) : null;
   return {
@@ -92,8 +92,8 @@ export function matchesEdit(perfume, id) {
   );
 }
 
-// Jaccard compare la part de notes/accords en commun ; il évite de favoriser
-// automatiquement les fiches dont la liste de notes est très longue.
+// Jaccard compares shared notes and accords without automatically favoring
+// fragrances with longer lists of notes.
 export function similarPerfumes(reference, catalogue, limit = 5) {
   const notes = allNotes(reference),
     accords = reference.accordIds || [];
@@ -122,7 +122,7 @@ export function similarPerfumes(reference, catalogue, limit = 5) {
     )
     .sort(
       (a, b) =>
-        b.score - a.score || a.perfume.name.localeCompare(b.perfume.name, "fr"),
+        b.score - a.score || a.perfume.name.localeCompare(b.perfume.name, "en"),
     )
     .slice(0, limit);
 }

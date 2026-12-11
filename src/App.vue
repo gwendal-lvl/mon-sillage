@@ -25,7 +25,6 @@ import {
   filterCatalogue,
   sortCatalogue,
 } from "./utils/catalogue.js";
-import { language, setLanguage } from "./utils/i18n.js";
 import { usageProfile, matchesEdit } from "./utils/discovery.js";
 
 function emptyFilters() {
@@ -67,19 +66,18 @@ export default {
     PerfumeDetails,
   },
 
-  // data contient les valeurs qui changent et que Vue affiche automatiquement.
+  // data holds the reactive values displayed by Vue.
   data() {
     return {
       perfumes,
       notes,
-      language,
       accords,
       observations: loadObservations(),
       activePage: "catalog",
       collectionTab: "favorites",
       filters: emptyFilters(),
       collection: loadCollection(),
-      // Deux emplacements fixes : retirer le premier ne déplace pas le second.
+      // Keep two fixed slots so removing the first does not move the second.
       compareIds: ["", ""],
       currentPerfume: null,
       toast: "",
@@ -88,11 +86,11 @@ export default {
     };
   },
 
-  // computed recalcule la sélection quand une recherche ou un filtre change.
+  // computed updates the selection when the search or filters change.
   computed: {
     brands() {
       return [...new Set(this.perfumes.map((p) => p.brand))].sort((a, b) =>
-        a.localeCompare(b, "fr"),
+        a.localeCompare(b, "en"),
       );
     },
     filterNotes() {
@@ -102,7 +100,7 @@ export default {
       return this.perfumes.map((perfume) => {
         const enriched = {
           ...perfume,
-          accordIds: accordIdsFor(perfume, this.accords, this.notes),
+          accordIds: accordIdsFor(perfume, this.accords),
           metrics: metricsFor(perfume.id, marketData, this.observations),
           info: fragranceInfo[perfume.id] || {},
         };
@@ -129,7 +127,6 @@ export default {
       return sortCatalogue(
         filtered.filter((p) => matchesEdit(p, this.filters.edit)),
         this.filters.sort,
-        this.language.locale,
       );
     },
   },
@@ -141,11 +138,9 @@ export default {
       const collectionSaved = saveCollection(this.collection);
       const observationsSaved = saveObservations(this.observations);
       this.notify(
-        this.$t(
-          collectionSaved && observationsSaved
-            ? "Sauvegarde restaurée."
-            : "Restauration effectuée pour cette visite uniquement.",
-        ),
+        collectionSaved && observationsSaved
+          ? "Backup restored."
+          : "Backup restored for this visit only.",
       );
     },
     saveObservation(observation) {
@@ -155,11 +150,9 @@ export default {
         (p) => p.id === this.currentPerfume.id,
       );
       this.notify(
-        this.$t(
-          saved
-            ? "Observations enregistrées."
-            : "Observations conservées pour cette visite uniquement.",
-        ),
+        saved
+          ? "Observations saved."
+          : "Observations saved for this visit only.",
       );
     },
     exploreAccord(id) {
@@ -171,11 +164,7 @@ export default {
         document.getElementById("catalogue")?.scrollIntoView(),
       );
     },
-    changeLanguage(locale) {
-      setLanguage(locale);
-      this.toast = "";
-    },
-    // Ces méthodes sont déclenchées par les clics et les événements des composants.
+    // Methods handle clicks and events emitted by child components.
     navigate(page) {
       if (page === "favorites") {
         this.collectionTab = "favorites";
@@ -211,24 +200,20 @@ export default {
         this.collection[list] = this.collection[list].filter(
           (savedId) => savedId !== id,
         );
-        this.notify(this.$t("Votre sélection a été mise à jour."));
+        this.notify("Your selection has been updated.");
       } else {
         this.collection[list].push(id);
         this.notify(
-          this.$t(
-            {
-              favorites: "Ajouté à vos favoris.",
-              toTry: "Ajouté à vos parfums à tester.",
-              owned: "Ajouté à votre collection.",
-            }[list],
-          ),
+          {
+            favorites: "Added to your favourites.",
+            toTry: "Added to your perfumes to try.",
+            owned: "Added to your collection.",
+          }[list],
         );
       }
       if (!saveCollection(this.collection))
         this.notify(
-          this.$t(
-            "Sélection conservée pour cette visite. Le stockage du navigateur est indisponible.",
-          ),
+          "Your selection is saved for this visit. Browser storage is unavailable.",
         );
     },
     toggleCompare(id) {
@@ -237,12 +222,10 @@ export default {
       if (selectedSlot !== -1) this.compareIds[selectedSlot] = "";
       else if (emptySlot !== -1) {
         this.compareIds[emptySlot] = id;
-        this.notify(this.$t("Ajouté au comparateur."));
+        this.notify("Added to the comparison.");
       } else
         this.notify(
-          this.$t(
-            "Deux parfums sont déjà sélectionnés. Retirez-en un pour changer.",
-          ),
+          "Two perfumes are already selected. Remove one to choose another.",
         );
     },
     selectCompare(index, id) {
@@ -276,7 +259,7 @@ export default {
     },
     handleDialogKey(event) {
       if (event.key === "Escape") this.closePerfume();
-      // Garder le clavier à l'intérieur de la fiche tant qu'elle est ouverte.
+      // Keep keyboard focus inside the open details dialog.
       if (event.key === "Tab") {
         const buttons = this.$refs.dialog.querySelectorAll(
           "button, a[href], input, select, textarea, summary",
@@ -304,12 +287,10 @@ export default {
 </script>
 
 <template>
-  <a class="skip-link" href="#main-content">{{ $t("Aller au contenu") }}</a>
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <AppHeader
     :active-page="activePage"
     :favorite-count="collection.favorites.length"
-    :locale="language.locale"
-    @language="changeLanguage"
     @navigate="navigate"
   />
   <main id="main-content" class="page-shell">
@@ -383,7 +364,7 @@ export default {
   <div
     v-if="selectedForComparison.length && activePage !== 'compare'"
     class="compare-tray"
-    :aria-label="$t('Parfums sélectionnés pour comparer')"
+    aria-label="Perfumes selected for comparison"
   >
     <span class="tray-count"
       ><AppIcon name="compare" />{{ selectedForComparison.length }}/2</span
@@ -396,7 +377,7 @@ export default {
         >{{ perfume.name
         }}<button
           :aria-label="
-            $t('Retirer {name} du comparateur', { name: perfume.name })
+            $format('Remove {name} from comparison', { name: perfume.name })
           "
           @click="toggleCompare(perfume.id)"
         >
@@ -404,11 +385,7 @@ export default {
       ></span>
     </div>
     <button class="button primary small" @click="navigate('compare')">
-      {{
-        $t(
-          selectedForComparison.length === 2 ? "Comparer les deux" : "Comparer",
-        )
-      }}
+      {{ selectedForComparison.length === 2 ? "Compare both" : "Compare" }}
     </button>
   </div>
   <div v-if="currentPerfume" class="modal-overlay" @click.self="closePerfume">
@@ -423,7 +400,7 @@ export default {
       <button
         ref="closeDialog"
         class="modal-close icon-button"
-        :aria-label="$t('Fermer la fiche')"
+        aria-label="Close perfume details"
         @click="closePerfume"
       >
         <AppIcon name="close" /></button

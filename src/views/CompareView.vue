@@ -38,12 +38,12 @@ export default {
     },
     noteName(id) {
       const note = this.notes.find((entry) => entry.id === id);
-      return note ? this.$noteLabel(note) : id.replaceAll("-", " ");
+      return note ? note.name : id.replaceAll("-", " ");
     },
     noteList(perfume, level) {
       return perfume[level]?.length
         ? perfume[level].map(this.noteName).join(", ")
-        : this.$t("Non détaillées par la source");
+        : "Not detailed by the source";
     },
   },
 };
@@ -51,16 +51,11 @@ export default {
 
 <template>
   <section class="page-intro">
-    <p class="section-kicker">{{ $t("DEUX SILLAGES, VOTRE REGARD") }}</p>
-    <h1 class="hero-title">
-      {{ $t("L'art de") }} <em>{{ $t("comparer.") }}</em>
-    </h1>
+    <p class="section-kicker">TWO FRAGRANCES, YOUR PERSPECTIVE</p>
+    <h1 class="hero-title">The art of <em>comparison.</em></h1>
     <p class="hero-description">
-      {{
-        $t(
-          "Rapprochez deux parfums. Découvrez leurs points communs et ce qui les distingue.",
-        )
-      }}
+      Bring two fragrances together. Explore what they share and what sets them
+      apart.
     </p>
   </section>
   <ComparisonAdvice :selected="selected" />
@@ -71,14 +66,14 @@ export default {
       class="compare-column"
     >
       <label class="filter-label" :for="'compare-' + index">{{
-        $t(index === 0 ? "Premier parfum" : "Second parfum")
+        index === 0 ? "First fragrance" : "Second fragrance"
       }}</label><select
         :id="'compare-' + index"
         class="filter-select"
         :value="compareIds[index] || ''"
         @change="$emit('select', index, $event.target.value)"
       >
-        <option value="">{{ $t("Choisir un parfum") }}</option>
+        <option value="">Choose a fragrance</option>
         <option
           v-for="option in perfumes"
           :key="option.id"
@@ -90,22 +85,21 @@ export default {
       ><template v-if="perfume"
         ><button
           class="compare-photo"
-          :aria-label="$t('Ouvrir') + ' ' + perfume.name"
+          :aria-label="'Open' + ' ' + perfume.name"
           @click="$emit('open', perfume)"
         >
           <img :src="perfume.image" :alt="perfume.name" />
         </button>
         <p class="perfume-brand">{{ perfume.brand }}</p>
         <h2 class="section-title">{{ perfume.name }}</h2>
-        <p class="perfume-concentration">{{ $t(perfume.concentration) }}</p>
+        <p class="perfume-concentration">{{ perfume.concentration }}</p>
         <div class="compare-row">
-          <strong>{{ $t("Famille") }}</strong><span>{{
-            $t(perfume.family)
-          }}</span>
+          <strong>Family</strong><span>{{ perfume.family }}</span>
         </div>
         <div class="compare-row">
-          <strong>{{ $t("Accords") }}</strong><span>{{
-            perfume.accords.map((accord) => $t(accord)).join(" · ")
+          <strong>Accords</strong
+          ><span>{{
+            perfume.accords.map((accord) => accord).join(" · ")
           }}</span>
         </div>
         <PerfumeMetrics :metrics="perfume.metrics" />
@@ -115,34 +109,28 @@ export default {
           @select="$emit('accord', $event)"
         />
         <div v-if="perfume.noteStructure === 'undisclosed'" class="compare-row">
-          <strong>{{ $t("Notes clés") }}</strong><span>{{
-            $t("Notes non dévoilées par la maison.")
-          }}</span>
+          <strong>Key notes</strong
+          ><span>The house has not disclosed the notes.</span>
         </div>
         <template v-else-if="perfume.noteStructure === 'key'"
           ><div class="compare-row">
-            <strong>{{ $t("Notes clés") }}</strong><span>{{
-              noteList(perfume, "keyNotes")
-            }}</span>
+            <strong>Key notes</strong
+            ><span>{{ noteList(perfume, "keyNotes") }}</span>
           </div>
           <p class="collection-notice">
-            {{
-              $t(
-                "Sélection de notes clés. Consultez la source pour le détail de la composition.",
-              )
-            }}
+            Selected key notes. See the source for details of the composition.
           </p></template
         ><template v-else
           ><div
             v-for="level in [
-              { key: 'topNotes', name: 'Tête' },
-              { key: 'heartNotes', name: 'Cœur' },
-              { key: 'baseNotes', name: 'Fond' },
+              { key: 'topNotes', name: 'Top' },
+              { key: 'heartNotes', name: 'Heart' },
+              { key: 'baseNotes', name: 'Base' },
             ]"
             :key="level.key"
             class="compare-row"
           >
-            <strong>{{ $t(level.name) }}</strong><span>{{
+            <strong>{{ level.name }}</strong><span>{{
               noteList(perfume, level.key)
             }}</span>
           </div></template
@@ -150,38 +138,32 @@ export default {
       >
       <div v-else class="empty-state">
         <AppIcon name="bottle" />
-        <p>
-          {{ $t("Choisissez un parfum dans la liste ou depuis le catalogue.") }}
-        </p>
+        <p>Choose a fragrance from the list or the catalogue.</p>
       </div>
     </section>
   </div>
   <section v-if="selected[0] && selected[1]" class="shared-notes-panel">
-    <p class="section-kicker">{{ $t("LEUR POINT DE RENCONTRE") }}</p>
-    <h2 class="section-title">{{ $t("Les notes en commun") }}</h2>
+    <p class="section-kicker">WHERE THEY MEET</p>
+    <h2 class="section-title">The notes they share</h2>
     <div v-if="sharedNotes.length" class="filter-chips">
       <span v-for="id in sharedNotes" :key="id" class="chip shared-note">{{
         noteName(id)
       }}</span>
     </div>
-    <p v-else>{{ $t("Aucune note commune parmi les notes renseignées.") }}</p>
+    <p v-else>No shared notes among those listed.</p>
     <p class="collection-notice">
-      {{
-        $t(
-          "Des notes communes ne signifient pas que les parfums sentent identiquement. Le dosage et les accords font toute la différence.",
-        )
-      }}
+      Shared notes do not mean two fragrances smell alike. Their balance and
+      accords make all the difference.
     </p>
     <div class="distinct-notes-grid">
       <div v-for="perfume in selected" :key="perfume.id">
-        <h3>{{ $t("Ce qui distingue") }} {{ perfume.name }}</h3>
+        <h3>What distinguishes {{ perfume.name }}</h3>
         <p>
           {{
             getNotes(perfume)
               .filter((id) => !sharedNotes.includes(id))
               .map(noteName)
-              .join(" · ") ||
-            $t("Aucune note distinctive parmi les notes renseignées.")
+              .join(" · ") || "No distinctive note among the documented notes."
           }}
         </p>
       </div>

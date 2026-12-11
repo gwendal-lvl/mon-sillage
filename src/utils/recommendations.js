@@ -1,7 +1,7 @@
 import { allNotes } from "./catalogue.js";
 
-// Le score compte les préférences documentées retrouvées, sans IA ni pourcentage
-// de compatibilité. Les notes choisies pèsent un peu plus que les accords.
+// Count documented preference matches. Selected notes weigh slightly more
+// than accords. This is a deterministic score, not an AI recommendation.
 export function recommendPerfumes(perfumes, preferences, limit = 6) {
   const selectedAccords = [...new Set(preferences.accords || [])];
   const selectedNotes = [...new Set(preferences.notes || [])];
@@ -42,7 +42,7 @@ export function recommendPerfumes(perfumes, preferences, limit = 6) {
       (a, b) =>
         b.score - a.score ||
         b.matchedNotes.length - a.matchedNotes.length ||
-        a.perfume.name.localeCompare(b.perfume.name, "fr"),
+        a.perfume.name.localeCompare(b.perfume.name, "en"),
     )
     .slice(0, Math.min(12, Math.max(1, Number(limit) || 6)));
 }

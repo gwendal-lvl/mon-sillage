@@ -2,7 +2,21 @@
   "name": "mon-sillage",
   "version": "0.1.0",
   "private": true,
-  "description": "Projet étudiant Vue : découverte et collection de parfums.",
+  "description": "A Vue student project for discovering perfumes and keeping a personal fragrance collection.",
+  "contributors": [
+    "Karl-Anthony Garozzo",
+    "Gwendal Lavolée"
+  ],
+  "keywords": [
+    "vue3",
+    "javascript",
+    "vite",
+    "perfume",
+    "fragrance",
+    "student-project",
+    "options-api",
+    "localstorage"
+  ],
   "type": "module",
   "scripts": {
     "dev": "vite --host 127.0.0.1",

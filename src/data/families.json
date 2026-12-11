@@ -1,8 +1,7 @@
 [
   {
     "id": "aromatic",
-    "label": "Aromatique",
-    "labelEn": "Aromatic",
+    "label": "Aromatic",
     "parentId": null,
     "sourceLabel": "Aromatic",
     "sourceUrl": "https://beta.fragrantica.com/groups/",
@@ -10,8 +9,7 @@
   },
   {
     "id": "aromatic-aquatic",
-    "label": "Aromatique aquatique",
-    "labelEn": "Aromatic Aquatic",
+    "label": "Aromatic Aquatic",
     "parentId": "aromatic",
     "sourceLabel": "Aromatic Aquatic",
     "sourceUrl": "https://beta.fragrantica.com/groups/",
@@ -19,8 +17,7 @@
   },
   {
     "id": "aromatic-fougere",
-    "label": "Aromatique fougère",
-    "labelEn": "Aromatic Fougere",
+    "label": "Aromatic Fougere",
     "parentId": "aromatic",
     "sourceLabel": "Aromatic Fougere",
     "sourceUrl": "https://beta.fragrantica.com/groups/",
@@ -28,8 +25,7 @@
   },
   {
     "id": "aromatic-fruity",
-    "label": "Aromatique fruité",
-    "labelEn": "Aromatic Fruity",
+    "label": "Aromatic Fruity",
     "parentId": "aromatic",
     "sourceLabel": "Aromatic Fruity",
     "sourceUrl": "https://beta.fragrantica.com/groups/",
@@ -37,8 +33,7 @@
   },
   {
     "id": "aromatic-green",
-    "label": "Aromatique vert",
-    "labelEn": "Aromatic Green",
+    "label": "Aromatic Green",
     "parentId": "aromatic",
     "sourceLabel": "Aromatic Green",
     "sourceUrl": "https://beta.fragrantica.com/groups/",
@@ -46,8 +41,7 @@
   },
   {
     "id": "aromatic-spicy",
-    "label": "Aromatique épicé",
-    "labelEn": "Aromatic Spicy",
+    "label": "Aromatic Spicy",
     "parentId": "aromatic",
     "sourceLabel": "Aromatic Spicy",
     "sourceUrl": "https://beta.fragrantica.com/groups/",
@@ -55,8 +49,7 @@
   },
   {
     "id": "chypre",
-    "label": "Chypré",
-    "labelEn": "Chypre",
+    "label": "Chypre",
     "parentId": null,
     "sourceLabel": "Chypre",
     "sourceUrl": "https://beta.fragrantica.com/groups/",
@@ -64,8 +57,7 @@
   },
   {
     "id": "chypre-floral",
-    "label": "Chypré floral",
-    "labelEn": "Chypre Floral",
+    "label": "Chypre Floral",
     "parentId": "chypre",
     "sourceLabel": "Chypre Floral",
     "sourceUrl": "https://beta.fragrantica.com/groups/",
@@ -73,8 +65,7 @@
   },
   {
     "id": "chypre-fruity",
-    "label": "Chypré fruité",
-    "labelEn": "Chypre Fruity",
+    "label": "Chypre Fruity",
     "parentId": "chypre",
     "sourceLabel": "Chypre Fruity",
     "sourceUrl": "https://beta.fragrantica.com/groups/",
@@ -82,8 +73,7 @@
   },
   {
     "id": "citrus",
-    "label": "Hespéridé",
-    "labelEn": "Citrus",
+    "label": "Citrus",
     "parentId": null,
     "sourceLabel": "Citrus",
     "sourceUrl": "https://beta.fragrantica.com/groups/",
@@ -91,8 +81,7 @@
   },
   {
     "id": "citrus-aromatic",
-    "label": "Hespéridé aromatique",
-    "labelEn": "Citrus Aromatic",
+    "label": "Citrus Aromatic",
     "parentId": "citrus",
     "sourceLabel": "Citrus Aromatic",
     "sourceUrl": "https://beta.fragrantica.com/groups/",
@@ -100,8 +89,7 @@
   },
   {
     "id": "citrus-gourmand",
-    "label": "Hespéridé gourmand",
-    "labelEn": "Citrus Gourmand",
+    "label": "Citrus Gourmand",
     "parentId": "citrus",
     "sourceLabel": "Citrus Gourmand",
     "sourceUrl": "https://beta.fragrantica.com/groups/",
@@ -110,7 +98,6 @@
   {
     "id": "floral",
     "label": "Floral",
-    "labelEn": "Floral",
     "parentId": null,
     "sourceLabel": "Floral",
     "sourceUrl": "https://beta.fragrantica.com/groups/",
@@ -118,8 +105,7 @@
   },
   {
     "id": "floral-aldehyde",
-    "label": "Floral aldéhydé",
-    "labelEn": "Floral Aldehyde",
+    "label": "Floral Aldehyde",
     "parentId": "floral",
     "sourceLabel": "Floral Aldehyde",
     "sourceUrl": "https://beta.fragrantica.com/groups/",
@@ -127,8 +113,7 @@
   },
   {
     "id": "floral-aquatic",
-    "label": "Floral aquatique",
-    "labelEn": "Floral Aquatic",
+    "label": "Floral Aquatic",
     "parentId": "floral",
     "sourceLabel": "Floral Aquatic",
     "sourceUrl": "https://beta.fragrantica.com/groups/",
@@ -136,8 +121,7 @@
   },
   {
     "id": "floral-fruity",
-    "label": "Floral fruité",
-    "labelEn": "Floral Fruity",
+    "label": "Floral Fruity",
     "parentId": "floral",
     "sourceLabel": "Floral Fruity",
     "sourceUrl": "https://beta.fragrantica.com/groups/",
@@ -145,8 +129,7 @@
   },
   {
     "id": "floral-fruity-gourmand",
-    "label": "Floral fruité gourmand",
-    "labelEn": "Floral Fruity Gourmand",
+    "label": "Floral Fruity Gourmand",
     "parentId": "floral",
     "sourceLabel": "Floral Fruity Gourmand",
     "sourceUrl": "https://beta.fragrantica.com/groups/",
@@ -154,8 +137,7 @@
   },
   {
     "id": "floral-green",
-    "label": "Floral vert",
-    "labelEn": "Floral Green",
+    "label": "Floral Green",
     "parentId": "floral",
     "sourceLabel": "Floral Green",
     "sourceUrl": "https://beta.fragrantica.com/groups/",
@@ -163,8 +145,7 @@
   },
   {
     "id": "floral-woody-musk",
-    "label": "Floral boisé musqué",
-    "labelEn": "Floral Woody Musk",
+    "label": "Floral Woody Musk",
     "parentId": "floral",
     "sourceLabel": "Floral Woody Musk",
     "sourceUrl": "https://beta.fragrantica.com/groups/",
@@ -172,8 +153,7 @@
   },
   {
     "id": "leather",
-    "label": "Cuiré",
-    "labelEn": "Leather",
+    "label": "Leather",
     "parentId": null,
     "sourceLabel": "Leather",
     "sourceUrl": "https://beta.fragrantica.com/groups/",
@@ -181,8 +161,7 @@
   },
   {
     "id": "amber",
-    "label": "Ambré",
-    "labelEn": "Amber",
+    "label": "Amber",
     "parentId": null,
     "sourceLabel": "Oriental",
     "sourceUrl": "https://beta.fragrantica.com/groups/",
@@ -190,8 +169,7 @@
   },
   {
     "id": "amber-floral",
-    "label": "Ambré floral",
-    "labelEn": "Amber Floral",
+    "label": "Amber Floral",
     "parentId": "amber",
     "sourceLabel": "Oriental Floral",
     "sourceUrl": "https://beta.fragrantica.com/groups/",
@@ -199,8 +177,7 @@
   },
   {
     "id": "amber-fougere",
-    "label": "Ambré fougère",
-    "labelEn": "Amber Fougere",
+    "label": "Amber Fougere",
     "parentId": "amber",
     "sourceLabel": "Oriental Fougere",
     "sourceUrl": "https://beta.fragrantica.com/groups/",
@@ -208,8 +185,7 @@
   },
   {
     "id": "amber-spicy",
-    "label": "Ambré épicé",
-    "labelEn": "Amber Spicy",
+    "label": "Amber Spicy",
     "parentId": "amber",
     "sourceLabel": "Oriental Spicy",
     "sourceUrl": "https://beta.fragrantica.com/groups/",
@@ -217,8 +193,7 @@
   },
   {
     "id": "amber-vanilla",
-    "label": "Ambré vanillé",
-    "labelEn": "Amber Vanilla",
+    "label": "Amber Vanilla",
     "parentId": "amber",
     "sourceLabel": "Oriental Vanilla",
     "sourceUrl": "https://beta.fragrantica.com/groups/",
@@ -226,8 +201,7 @@
   },
   {
     "id": "amber-woody",
-    "label": "Ambré boisé",
-    "labelEn": "Amber Woody",
+    "label": "Amber Woody",
     "parentId": "amber",
     "sourceLabel": "Oriental Woody",
     "sourceUrl": "https://beta.fragrantica.com/groups/",
@@ -235,8 +209,7 @@
   },
   {
     "id": "woody",
-    "label": "Boisé",
-    "labelEn": "Woody",
+    "label": "Woody",
     "parentId": null,
     "sourceLabel": "Woody",
     "sourceUrl": "https://beta.fragrantica.com/groups/",
@@ -244,8 +217,7 @@
   },
   {
     "id": "woody-aquatic",
-    "label": "Boisé aquatique",
-    "labelEn": "Woody Aquatic",
+    "label": "Woody Aquatic",
     "parentId": "woody",
     "sourceLabel": "Woody Aquatic",
     "sourceUrl": "https://beta.fragrantica.com/groups/",
@@ -253,8 +225,7 @@
   },
   {
     "id": "woody-aromatic",
-    "label": "Boisé aromatique",
-    "labelEn": "Woody Aromatic",
+    "label": "Woody Aromatic",
     "parentId": "woody",
     "sourceLabel": "Woody Aromatic",
     "sourceUrl": "https://beta.fragrantica.com/groups/",
@@ -262,8 +233,7 @@
   },
   {
     "id": "woody-chypre",
-    "label": "Boisé chypré",
-    "labelEn": "Woody Chypre",
+    "label": "Woody Chypre",
     "parentId": "woody",
     "sourceLabel": "Woody Chypre",
     "sourceUrl": "https://beta.fragrantica.com/groups/",
@@ -271,8 +241,7 @@
   },
   {
     "id": "woody-floral-musk",
-    "label": "Boisé floral musqué",
-    "labelEn": "Woody Floral Musk",
+    "label": "Woody Floral Musk",
     "parentId": "woody",
     "sourceLabel": "Woody Floral Musk",
     "sourceUrl": "https://beta.fragrantica.com/groups/",
@@ -280,8 +249,7 @@
   },
   {
     "id": "woody-spicy",
-    "label": "Boisé épicé",
-    "labelEn": "Woody Spicy",
+    "label": "Woody Spicy",
     "parentId": "woody",
     "sourceLabel": "Woody Spicy",
     "sourceUrl": "https://beta.fragrantica.com/groups/",

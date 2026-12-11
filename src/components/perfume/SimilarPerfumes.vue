@@ -11,23 +11,19 @@ export default {
   },
   methods: {
     noteName(id) {
-      return this.$noteLabel(this.notes.find((n) => n.id === id));
+      return this.notes.find((n) => n.id === id).name;
     },
     accordName(id) {
-      return this.$accordLabel(accords.find((a) => a.id === id));
+      return accords.find((a) => a.id === id).label;
     },
   },
 };
 </script>
 <template>
   <section v-if="results.length" class="similar-section">
-    <h3>{{ $t("Découvrir des parfums similaires") }}</h3>
+    <h3>Discover similar fragrances</h3>
     <p class="collection-notice">
-      {{
-        $t(
-          "Des pistes selon les notes et accords communs, sans garantie de sentir la même chose.",
-        )
-      }}
+      Suggestions based on shared notes and accords; they may smell different.
     </p>
     <div class="similar-list">
       <button
@@ -41,11 +37,11 @@ export default {
           ><small>{{ result.perfume.brand }}</small
           ><strong>{{ result.perfume.name }}</strong>
           <span v-if="result.sharedNotes.length"
-            >{{ $t("Notes communes") }} :
+            >Shared notes :
             {{ result.sharedNotes.slice(0, 4).map(noteName).join(", ") }}</span
           >
           <span v-else
-            >{{ $t("Accords communs") }} :
+            >Shared accords :
             {{
               result.sharedAccords.slice(0, 4).map(accordName).join(", ")
             }}</span

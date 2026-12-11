@@ -1,4 +1,4 @@
-/* Les couleurs et les polices communes sont dans variables.css. */
+/* Shared colors and fonts are defined in variables.css. */
 * {
   box-sizing: border-box;
 }
@@ -86,7 +86,7 @@ h3 {
   border: 0;
 }
 
-/* En-tête et navigation. */
+/* Header and navigation. */
 .site-header {
   min-height: 88px;
   padding: 0 clamp(24px, 4.5vw, 72px);
@@ -209,7 +209,7 @@ h3 {
   display: none;
 }
 
-/* Composition générale et introduction éditoriale. */
+/* Page layout and editorial introduction. */
 .page-shell {
   max-width: 1440px;
   margin: 0 auto;
@@ -425,7 +425,7 @@ h3 {
   color: #627d4f;
 }
 
-/* Catalogue et filtres : une colonne pour les filtres, trois pour les cartes. */
+/* Catalogue: one filter column and three card columns. */
 .catalog-toolbar {
   display: flex;
   align-items: center;
@@ -798,7 +798,7 @@ select {
   margin: 0 auto 22px;
 }
 
-/* Les sélections sont conservées dans une barre toujours accessible. */
+/* Keep comparison selections in an accessible floating bar. */
 .compare-tray {
   position: fixed;
   bottom: 22px;
@@ -884,8 +884,24 @@ select {
 .site-footer p {
   margin: 0;
 }
+.project-credits {
+  flex-basis: 100%;
+  max-width: 80ch;
+  line-height: 20px;
+  text-wrap: pretty;
+}
+.project-credits details {
+  margin-top: 8px;
+}
+.project-credits summary {
+  cursor: pointer;
+  color: var(--forest);
+}
+.project-credits details p {
+  margin-top: 8px;
+}
 
-/* Collection personnelle, comparaison, guide et questionnaire. */
+/* Personal collection, comparison, guide and quiz. */
 .page-intro {
   margin: 30px 0 34px;
   max-width: 800px;
@@ -1123,7 +1139,7 @@ select {
   border-bottom: 1px solid #d4dc98;
 }
 
-/* Fiche détaillée et messages de confirmation. */
+/* Details dialog and confirmation messages. */
 .modal-overlay {
   position: fixed;
   inset: 0;
@@ -1239,7 +1255,7 @@ select {
   text-align: center;
 }
 
-/* Les composants Vue partagent ces petits éléments de présentation. */
+/* Small presentation elements shared by Vue components. */
 .skip-link {
   position: fixed;
   top: 10px;
@@ -1633,7 +1649,7 @@ select {
   }
 }
 
-/* Ajustements pour les écrans plus petits. */
+/* Adjustments for smaller screens. */
 @media (min-width: 1441px) {
   .site-header,
   .site-footer {
@@ -2182,29 +2198,7 @@ select {
   }
 }
 
-/* Le choix de langue ne change pas les données de la collection. */
-.language-switch {
-  display: inline-flex;
-  align-items: center;
-  border: 1px solid var(--line);
-  border-radius: 5px;
-  padding: 3px;
-  gap: 2px;
-  flex-shrink: 0;
-}
-.language-button {
-  min-width: 34px;
-  min-height: 34px;
-  padding: 3px 7px;
-  background: transparent;
-  color: var(--muted);
-  font-size: 14px;
-  border-radius: 3px;
-}
-.language-button.active {
-  background: var(--forest);
-  color: white;
-}
+/* Header tools and responsive navigation. */
 .header-tools {
   gap: 12px;
 }
@@ -2234,14 +2228,11 @@ select {
   .header-tools {
     gap: 5px;
   }
-  .language-button {
-    min-width: 30px;
-  }
   .mobile-nav {
     gap: 3px 18px;
   }
 }
-/* Le cartouche garde ses proportions avec les deux langues. */
+/* Keep the editorial badge proportions consistent. */
 .hero-decoration {
   width: 110px;
   height: 110px;
@@ -2256,7 +2247,7 @@ select {
     font-size: 14px;
   }
 }
-/* Recherche détaillée, sans assimiler un accord à un pourcentage mesuré. */
+/* Advanced search; accords are not measured percentages. */
 .filter-disclosure summary {
   cursor: pointer;
 }
@@ -2610,7 +2601,7 @@ select {
     scroll-margin-top: 20px;
   }
 }
-/* Questionnaire : choix multiples et correspondances lisibles. */
+/* Quiz: multiple selections and readable matches. */
 .expanded-quiz {
   max-width: 1040px;
 }

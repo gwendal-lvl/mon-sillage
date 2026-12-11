@@ -48,17 +48,14 @@ export default {
 </script>
 <template>
   <details class="observations-panel">
-    <summary>{{ $t("Mon essai et mes observations") }}</summary>
+    <summary>My test and observations</summary>
     <p>
-      {{
-        $t(
-          "Votre prix et votre ressenti personnel complètent les données absentes. Ils sont enregistrés uniquement dans ce navigateur et utilisés pour les filtres et les tris.",
-        )
-      }}
+      Your price and personal impressions can fill missing information. They are
+      saved only in this browser and used for filtering and sorting.
     </p>
     <form class="observations-form" @submit.prevent="submit">
       <div>
-        <label for="observation-rating">{{ $t("Ma note sur 10") }}</label>
+        <label for="observation-rating">My rating out of 10</label>
         <input
           id="observation-rating"
           v-model="draft.rating"
@@ -67,42 +64,33 @@ export default {
           max="10"
           step="any"
           inputmode="decimal"
-          :placeholder="$t('Sans note')"
+          placeholder="No rating"
         />
       </div>
       <div>
-        <label for="observation-date">{{ $t("Date de mon essai") }}</label>
+        <label for="observation-date">Test date</label>
         <input id="observation-date" v-model="draft.testedAt" type="date" />
       </div>
       <div class="observation-comment-field">
-        <label for="observation-comment">{{
-          $t("Mon ressenti en quelques mots")
-        }}</label>
+        <label for="observation-comment">My impressions in a few words</label>
         <textarea
           id="observation-comment"
           v-model="draft.comment"
           rows="3"
           :maxlength="commentMaxLength"
-          :placeholder="
-            $t('Sur ma peau, les notes qui ressortent, mon envie de le porter…')
-          "
+          :placeholder="'On my skin, the notes that stand out, when I would wear it…'"
           aria-describedby="observation-comment-count"
         ></textarea>
         <small id="observation-comment-count">{{
-          $t("{count} / 500 caractères", { count: draft.comment.length })
+          $format("{count} / 500 characters", { count: draft.comment.length })
         }}</small>
       </div>
       <p class="observation-journal-hint">
-        {{
-          $t(
-            "Votre dernier essai pour ce parfum apparaîtra dans le journal de votre collection.",
-          )
-        }}
+        Your latest test of this perfume will appear in your collection journal.
       </p>
       <div>
-        <label for="observation-price">{{
-          $t("Prix du flacon (€)")
-        }}</label><input
+        <label for="observation-price">Bottle price (€)</label
+        ><input
           id="observation-price"
           v-model="draft.priceAmount"
           type="number"
@@ -113,7 +101,8 @@ export default {
         />
       </div>
       <div>
-        <label for="observation-volume">{{ $t("Volume (ml)") }}</label><input
+        <label for="observation-volume">Volume (ml)</label
+        ><input
           id="observation-volume"
           v-model="draft.volumeMl"
           type="number"
@@ -124,50 +113,45 @@ export default {
         />
       </div>
       <div>
-        <label for="observation-longevity">{{
-          $t("Tenue ressentie")
-        }}</label><select id="observation-longevity" v-model="draft.longevity">
-          <option value="">{{ $t("Non renseignée") }}</option>
+        <label for="observation-longevity">My experience of longevity</label
+        ><select id="observation-longevity" v-model="draft.longevity">
+          <option value="">Not available</option>
           <option
             v-for="(label, index) in [
-              'Très courte',
-              'Courte',
-              'Moyenne',
-              'Longue',
-              'Très longue',
+              'Very short',
+              'Short',
+              'Moderate',
+              'Long',
+              'Very long',
             ]"
             :key="label"
             :value="index + 1"
           >
-            {{ $t(label) }}
+            {{ label }}
           </option>
         </select>
       </div>
       <div>
-        <label for="observation-projection">{{
-          $t("Projection ressentie")
-        }}</label><select
-          id="observation-projection"
-          v-model="draft.projection"
-        >
-          <option value="">{{ $t("Non renseignée") }}</option>
+        <label for="observation-projection">My experience of projection</label
+        ><select id="observation-projection" v-model="draft.projection">
+          <option value="">Not available</option>
           <option
             v-for="(label, index) in [
-              'Intime',
-              'Modérée',
-              'Forte',
-              'Très forte',
+              'Intimate',
+              'Moderate',
+              'Strong',
+              'Very strong',
             ]"
             :key="label"
             :value="index + 1"
           >
-            {{ $t(label) }}
+            {{ label }}
           </option>
         </select>
       </div>
-      <p v-if="error" class="journal-error" role="alert">{{ $t(error) }}</p>
+      <p v-if="error" class="journal-error" role="alert">{{ error }}</p>
       <button class="button primary small" type="submit">
-        {{ $t("Enregistrer mes observations") }}
+        Save my observations
       </button>
     </form>
   </details>

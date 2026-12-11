@@ -12,7 +12,7 @@ export default {
     <img
       v-if="['vanille', 'rose', 'bergamote', 'santal'].includes(note.id)"
       :src="'/images/notes/' + note.id + '.jpg'"
-      :alt="$noteLabel(note)"
+      :alt="note.name"
       loading="lazy"
     />
     <span
@@ -21,12 +21,11 @@ export default {
       :class="'note-' + note.family.toLowerCase()"
       ><AppIcon name="leaf"
     /></span>
-    <span class="note-family">{{ $t(note.family) }}</span>
-    <h3>{{ $noteLabel(note) }}</h3>
-    <p>{{ $noteDescription(note) }}</p>
+    <span class="note-family">{{ note.family }}</span>
+    <h3>{{ note.name }}</h3>
+    <p>{{ note.description }}</p>
     <span class="text-button"
-      >{{ $t("Explorer") }} {{ count }}
-      {{ $t(count === 1 ? "parfum" : "parfums") }}</span
+      >Explore {{ count }} {{ count === 1 ? "fragrance" : "fragrances" }}</span
     >
   </button>
 </template>

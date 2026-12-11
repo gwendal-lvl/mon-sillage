@@ -50,9 +50,9 @@ export default {
         document.body.appendChild(link);
         link.click();
         link.remove();
-        this.status = "Sauvegarde JSON préparée.";
+        this.status = "JSON backup prepared.";
       } catch {
-        this.error = "Impossible de préparer la sauvegarde.";
+        this.error = "Unable to prepare the backup.";
       } finally {
         if (url) setTimeout(() => URL.revokeObjectURL(url), 1000);
       }
@@ -67,7 +67,7 @@ export default {
       this.reading = false;
       if (!file) return;
       if (file.size > backupMaxBytes) {
-        this.error = "Le fichier dépasse la limite de 2 Mo.";
+        this.error = "The file exceeds the 2 MB limit.";
         return;
       }
       this.reading = true;
@@ -81,8 +81,7 @@ export default {
         }
         this.pending = checked.payload;
       } catch {
-        if (token === this.readToken)
-          this.error = "Impossible de lire ce fichier.";
+        if (token === this.readToken) this.error = "Unable to read this file.";
       } finally {
         if (token === this.readToken) this.reading = false;
       }
@@ -100,7 +99,7 @@ export default {
       if (!this.pending) return;
       this.$emit("restore", this.pending);
       this.cancelImport();
-      this.status = "Collection et observations remplacées.";
+      this.status = "Collection and observations replaced.";
     },
   },
 };
@@ -108,32 +107,24 @@ export default {
 
 <template>
   <details class="collection-backup-panel">
-    <summary>{{ $t("Sauvegarder ou restaurer ma collection") }}</summary>
+    <summary>Back up or restore my collection</summary>
     <div class="collection-backup-content">
       <p>
-        {{
-          $t(
-            "Exportez vos favoris, vos listes et vos observations dans un fichier JSON pour les retrouver sur un autre appareil.",
-          )
-        }}
+        Export your favourites, lists and observations to a JSON file to use
+        them on another device.
       </p>
       <button
         class="button secondary small"
         type="button"
         @click="exportBackup"
       >
-        {{ $t("Télécharger ma sauvegarde") }}
+        Download my backup
       </button>
       <div class="backup-import">
-        <label for="collection-backup-file">{{
-          $t("Choisir une sauvegarde JSON")
-        }}</label>
+        <label for="collection-backup-file">Choose a JSON backup</label>
         <p id="collection-backup-warning" class="backup-warning">
-          {{
-            $t(
-              "La restauration remplacera vos favoris, vos listes et toutes vos observations actuelles. Téléchargez votre sauvegarde avant de continuer.",
-            )
-          }}
+          Restoring will replace your current favourites, lists and all
+          observations. Download a backup before continuing.
         </p>
         <input
           id="collection-backup-file"
@@ -144,14 +135,14 @@ export default {
           @change="chooseFile"
         />
       </div>
-      <p v-if="reading" role="status">{{ $t("Lecture du fichier…") }}</p>
+      <p v-if="reading" role="status">Reading file…</p>
       <div v-if="pending" class="backup-preview">
-        <h3>{{ $t("Sauvegarde vérifiée") }}</h3>
+        <h3>Backup checked</h3>
         <p class="backup-filename">{{ filename }}</p>
         <p>
           {{
-            $t(
-              "Parfums dans les listes : {count} · Observations : {observations}",
+            $format(
+              "Perfumes in lists: {count} · Observations: {observations}",
               {
                 count: pendingCount,
                 observations: Object.keys(pending.observations).length,
@@ -161,36 +152,30 @@ export default {
         </p>
         <p>
           {{
-            $t("Identifiants inconnus ignorés : {count}.", {
+            $format("Unknown identifiers ignored: {count}.", {
               count: pending.ignoredUnknownCount,
             })
           }}
         </p>
-        <p>
-          {{
-            $t(
-              "Seules les références présentes dans le catalogue seront restaurées.",
-            )
-          }}
-        </p>
+        <p>Only perfumes present in the catalogue will be restored.</p>
         <div class="backup-actions">
           <button class="button primary small" type="button" @click="restore">
-            {{ $t("Remplacer ma collection et mes observations") }}
+            Replace my collection and observations
           </button>
           <button
             class="button secondary small"
             type="button"
             @click="cancelImport"
           >
-            {{ $t("Annuler") }}
+            Cancel
           </button>
         </div>
       </div>
       <p v-if="error" class="journal-error" role="alert">
-        {{ $t(error) }}
-        {{ $t("Votre collection actuelle n’a pas été modifiée.") }}
+        {{ error }}
+        Your current collection has not been changed.
       </p>
-      <p v-if="status" class="backup-status" role="status">{{ $t(status) }}</p>
+      <p v-if="status" class="backup-status" role="status">{{ status }}</p>
     </div>
   </details>
 </template>

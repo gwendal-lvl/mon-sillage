@@ -1,20 +1,18 @@
-# Sources du catalogue
+# Catalogue sources
 
-Version enrichie : **420 parfums de 32 maisons**, dont **175 designer** et **245 niche**. Les 366 fiches précédentes sont conservées. Les 54 parfums Goldfield & Banks et Frédéric Malle sont documentés dans [CATALOGUE-AJOUTS-420.md](CATALOGUE-AJOUTS-420.md), sources consultées le 10 décembre 2026. Les 150 ajouts du 9 décembre restent documentés dans [CATALOGUE-AJOUTS-366.md](CATALOGUE-AJOUTS-366.md).
+Current catalogue: **420 perfumes from 32 houses**, including **175 designer** and **245 niche** fragrances. The original source list below covers the first 216 records. The next [150 additions](CATALOG-ADDITIONS-366.md) were documented on 9 December 2026; the final [54 additions](CATALOG-ADDITIONS-420.md) were documented on 10 December 2026.
 
-## Méthode et limites
+## Method and limitations
 
-- Les descriptions françaises et anglaises sont des textes courts originaux rédigés pour ce projet, à partir des notes sélectionnées.
-- Les notes forment une sélection documentée ; elles ne constituent ni la formule ni une liste exhaustive des matières.
-- La première sélection contient des pyramides partielles publiées par les sources. Les ajouts utilisent volontairement des **notes clés**, sans attribuer un étage non vérifié. Les tableaux de tête, de cœur et de fond restent alors vides.
-- Les familles et accords sont des catégories éditoriales simplifiées pour les filtres. Les classifications varient selon les sources. Les facettes comme Tabac, Rhum et Cannelle se réfèrent aux notes documentées ; elles ne sont pas des mesures de leur intensité.
-- Le booléen `popular` compose une sélection de démonstration ; il ne représente ni statistiques de vente ni classement objectif.
-- Aucune tenue, note client ou valeur de prix n'est inventée. Chaque concentration correspond à la version sélectionnée.
-- Les notes peuvent varier selon les reformulations, les marchés et les sources. Les ajouts suivent les pages consultées, notamment la nouvelle composition de Miss Dior. Les données des 108 fiches précédentes sont conservées.
-- Les pages officielles sont privilégiées ; certaines références sont documentées par des revendeurs (Nose Paris, Nocibé, Sephora, Nordstrom, Harrods, John Lewis). Les deux références Mancera du premier enrichissement utilisant le catalogue officiel se trouvent pages 9 (Instant Crush) et 12 (Roses Vanille) du PDF.
-- Les images des flacons et leur provenance sont documentées séparément dans `public/images/ASSET-SOURCES.json`.
+- Descriptions are short original texts prepared for this project from selected documented notes. AI assistance is disclosed in [AI usage and authorship](docs/AI-USAGE.md).
+- Notes are a documented selection, rather than a formula or an exhaustive ingredient list. Early records include partial pyramids published by their sources. Later additions deliberately use key notes, leaving top, heart and base arrays empty when their positions are unverified.
+- Families, accords and the `popular` flag are editorial choices for filtering and a demonstration selection, rather than sales rankings or measured ingredient intensities.
+- Concentrations refer to the selected versions. Notes can differ between reformulations, markets and sources. The additions follow the pages consulted, including the newer Miss Dior composition; earlier records were retained during each expansion.
+- Official pages are preferred. Some entries use retailers including Nose Paris, Nocibé, Sephora, Nordstrom, Harrods and John Lewis. In the official Mancera PDF, Instant Crush appears on page 9 and Roses Vanille on page 12.
+- Missing prices, community ratings and performance values are not invented. Later sourced metrics are documented in [Data research](DATA-RESEARCH.md).
+- Bottle images and their origins are documented in `public/images/ASSET-SOURCES.json`.
 
-## Références par parfum
+## Original sources by perfume
 
 - **Dior — Sauvage (Eau de parfum)** : [Source](https://www.dior.com/fr_fr/beauty/products/sauvage-eau-de-parfum-C099700027.html)
 - **Chanel — Bleu de Chanel (Eau de parfum)** : [Source](https://www.chanel.com/fr/parfums/p/107360/bleu-de-chanel-eau-de-parfum-vaporisateur/)
@@ -233,13 +231,13 @@ Version enrichie : **420 parfums de 32 maisons**, dont **175 designer** et **245
 - **Byredo — Rose of No Man's Land (Eau de parfum)** : [Source](https://noseparis.com/fr/rose-of-no-man-s-land)
 - **Byredo — Super Cedar (Eau de parfum)** : [Source](https://noseparis.com/fr/super-cedar)
 
-## Guide des notes
+## Note guide
 
-Les définitions françaises et anglaises du guide sont des descriptions olfactives générales rédigées pour le prototype. Un accord est une évocation construite ; son nom ne signifie pas que le parfum contient la matière naturelle correspondante. Les notes `id` servent de liens stables entre le catalogue, le guide et les filtres ; `nameEn` et `descriptionEn` fournissent leur traduction.
+The guide contains general scent descriptions. An accord evokes a smell; its name does not prove that a perfume contains the corresponding natural material. Note IDs are stable links between the catalogue, guide and filters. English names and descriptions are stored directly in `name` and `description`.
 
-## Précisions sur les sources
+## Source-specific details
 
-- La maison Xerjoff conserve secrètes les notes de More Than Words ; sa fiche utilise la sélection olfactive publiée par Notino et ne prétend pas reproduire une pyramide officielle.
-- Pour Nanshe, la pyramide de la page officielle de Nishane reste indexée dans la recherche, même si l'URL peut désormais rediriger vers la collection.
-- Les notes salines, le cuir, la guimauve, le cola et les notes de truffe sont des accords olfactifs, sans affirmation sur la présence d'une matière naturelle.
-- Les nouvelles facettes plus précises sont dérivées directement de notes sélectionnées (par exemple tabac → Tabac, rhum → Rhum, cannelle → Cannelle). Sucré est une catégorie éditoriale associée aux accords vanillés, caramélisés et autres notes gourmandes ; aucune proportion ni intensité n'est attribuée.
+- Xerjoff keeps the notes of More Than Words confidential. Its record uses Notino's published scent selection and does not claim an official pyramid.
+- Nishane's official Nanshe pyramid remained indexed when checked, although the URL may redirect to a collection.
+- Salty, leather, marshmallow, cola and truffle notes describe accords without asserting the presence of natural ingredients.
+- Tobacco, rum and cinnamon facets follow documented notes. Sweet is an editorial category for vanilla, caramel and other gourmand notes, without assigned proportions or intensities.

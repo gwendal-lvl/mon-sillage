@@ -13,9 +13,7 @@ export default {
     },
     visibleAccords() {
       return this.accords.filter((accord) =>
-        this.$accordLabel(accord)
-          .toLowerCase()
-          .includes(this.search.toLowerCase()),
+        accord.label.toLowerCase().includes(this.search.toLowerCase()),
       );
     },
   },
@@ -32,24 +30,18 @@ export default {
 </script>
 <template>
   <section class="page-intro">
-    <p class="section-kicker">{{ $t("Accords & familles") }}</p>
-    <h1 class="hero-title">{{ $t("Les accords à explorer") }}</h1>
+    <p class="section-kicker">Accords &amp; families</p>
+    <h1 class="hero-title">Accords to explore</h1>
     <p class="hero-description">
-      {{
-        $t(
-          "Une famille décrit un univers olfactif. Un accord décrit une facette. Une note nomme une senteur : ces trois niveaux ne sont pas interchangeables.",
-        )
-      }}
+      A family describes a fragrance world. An accord describes a facet. A note
+      names a scent: these three levels are not interchangeable.
     </p>
   </section>
   <section>
-    <h2 class="section-title">{{ $t("Les familles olfactives") }}</h2>
+    <h2 class="section-title">Fragrance families</h2>
     <p class="collection-notice">
-      {{
-        $t(
-          "Familles et sous-familles recensées sur Fragrantica. Les filtres du catalogue utilisent les classifications éditoriales de ses fiches.",
-        )
-      }}
+      Families and subfamilies listed on Fragrantica. Catalogue filters use the
+      editorial classifications of its perfume profiles.
     </p>
     <div class="family-guide-grid">
       <article
@@ -57,35 +49,31 @@ export default {
         :key="family.id"
         class="family-guide-card"
       >
-        <h3>{{ $accordLabel(family) }}</h3>
+        <h3>{{ family.label }}</h3>
         <ul>
           <li v-for="child in children(family.id)" :key="child.id">
-            {{ $accordLabel(child) }}
+            {{ child.label }}
           </li>
         </ul>
-        <a :href="family.sourceUrl" target="_blank" rel="noopener noreferrer">{{
-          $t("Voir la source")
-        }}</a>
+        <a :href="family.sourceUrl" target="_blank" rel="noopener noreferrer"
+          >View source</a
+        >
       </article>
     </div>
   </section>
   <section class="accord-guide">
-    <h2 class="section-title">
-      {{ $t("Accords et facettes") }} · {{ accords.length }}
-    </h2>
+    <h2 class="section-title">Accords and facets · {{ accords.length }}</h2>
     <p class="collection-notice">
-      {{
-        $t(
-          "Inventaire large d’accords, complété à partir de sources communautaires. Certaines pages officielles sont inaccessibles ; une exhaustivité universelle ne peut pas être garantie.",
-        )
-      }}
+      A broad inventory of accords, supplemented by community sources. Some
+      official pages are inaccessible; universal completeness cannot be
+      guaranteed.
     </p>
     <input
       v-model="search"
       class="filter-search"
       type="search"
-      :placeholder="$t('Rechercher un accord…')"
-      :aria-label="$t('Rechercher un accord…')"
+      placeholder="Search for an accord…"
+      aria-label="Search for an accord…"
     />
     <div class="accord-guide-grid">
       <article
@@ -95,20 +83,14 @@ export default {
         :style="{ borderTopColor: accord.color }"
       >
         <button @click="$emit('select', accord.id)">
-          <strong>{{ $accordLabel(accord) }}</strong
-          ><span
-            >{{ count(accord.id) }} {{ $t("parfums associés") }}</span
+          <strong>{{ accord.label }}</strong><span
+            >{{ count(accord.id) }} related fragrances</span
           ></button
-        ><a
-          :href="accord.sourceUrl"
-          target="_blank"
-          rel="noopener noreferrer"
-          >{{ $t("Voir la source") }}</a
+        ><a :href="accord.sourceUrl" target="_blank" rel="noopener noreferrer"
+          >View source</a
         >
       </article>
     </div>
-    <p v-if="!visibleAccords.length">
-      {{ $t("Aucun accord ne correspond à cette recherche.") }}
-    </p>
+    <p v-if="!visibleAccords.length">No accords match your search.</p>
   </section>
 </template>

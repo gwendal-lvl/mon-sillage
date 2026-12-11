@@ -14,34 +14,34 @@ export default {
         right = b.usage.scores[this.context];
       if (left === null || right === null)
         return {
-          title: "Sillage à compléter",
-          text: "Pour le bureau, il faut connaître la diffusion des deux parfums avant de conseiller le plus discret.",
+          title: "Sillage information needed",
+          text: "For office advice, both fragrances need documented sillage levels before recommending the more discreet option.",
         };
       if (Math.abs(left - right) < 2 || Math.max(left, right) < 2)
         return {
-          title: "Pas de préférence nette",
-          text: "Les facettes renseignées ne permettent pas de départager clairement ces parfums pour cet usage.",
+          title: "No clear preference",
+          text: "The documented facets do not clearly favour either fragrance for this use.",
         };
       const explanations = {
         summer:
-          "Le contraste entre fraîcheur et chaleur de ses accords l’oriente davantage vers les jours chauds.",
+          "The balance of fresh and warm accords makes this our suggestion for hot days.",
         winter:
-          "Ses facettes chaleureuses ressortent davantage face à l’autre composition : notre piste pour les jours froids.",
+          "Its warm facets stand out more than in the other composition: our suggestion for cold days.",
         spring:
-          "Ses facettes fraîches et florales orientent ce conseil pour les journées douces.",
+          "Its fresh and floral facets guide this suggestion for mild days.",
         autumn:
-          "Ses facettes florales et chaleureuses orientent ce conseil pour les journées fraîches.",
+          "Its floral and warm facets guide this suggestion for cooler days.",
         daily:
-          "Son équilibre de facettes fraîches et florales oriente ce choix pour le quotidien.",
+          "Its balance of fresh and floral facets guides this everyday suggestion.",
         office:
-          "Le sillage renseigné est plus compatible avec un espace partagé. Ajustez le nombre de pulvérisations.",
+          "The documented sillage is more compatible with a shared space. Adjust the number of sprays.",
         evening:
-          "Son profil plus enveloppant oriente ce choix pour une sortie en soirée.",
-        date: "Son profil floral et chaleureux oriente ce choix pour un rendez-vous, selon vos goûts.",
+          "Its more enveloping profile guides this suggestion for an evening out.",
+        date: "Its floral and warm profile guides this date-night suggestion, depending on your taste.",
       };
       return {
         name: left > right ? a.name : b.name,
-        title: "Notre piste pour cet usage",
+        title: "Our suggestion for this use",
         text: explanations[this.context],
       };
     },
@@ -52,7 +52,7 @@ export default {
       if (a.metrics.price100 !== null && b.metrics.price100 !== null) {
         const delta = Math.abs(a.metrics.price100 - b.metrics.price100);
         rows.push({
-          title: "Le coût pour 100 ml",
+          title: "Cost per 100 ml",
           name:
             delta < 0.01
               ? ""
@@ -61,32 +61,30 @@ export default {
                 : b.name,
           text:
             delta < 0.01
-              ? this.$t("Même prix pour 100 ml.")
-              : this.$t("{amount} de moins pour 100 ml.", {
+              ? "Same price per 100 ml."
+              : this.$format("{amount} less per 100 ml.", {
                   amount: this.money(delta),
                 }),
         });
       } else
         rows.push({
-          title: "Le coût pour 100 ml",
-          text: this.$t(
-            "Il manque un prix et son volume pour comparer les coûts.",
-          ),
+          title: "Cost per 100 ml",
+          text: "A price and its bottle size are missing, so costs cannot be compared.",
         });
       for (const [field, title] of [
-        ["longevity", "La tenue renseignée"],
-        ["projection", "Le sillage renseigné"],
+        ["longevity", "Documented longevity"],
+        ["projection", "Documented sillage"],
       ]) {
         const x = a.metrics[field],
           y = b.metrics[field];
         if (!x || !y)
           rows.push({
             title,
-            text: this.$t("Données insuffisantes pour les deux parfums."),
+            text: "There is not enough data for both fragrances.",
           });
         else {
-          // Des valeurs personnelles et communautaires ne forment pas le même
-          // panel. On affiche les deux fiches sans en tirer un vainqueur.
+          // Personal observations and community scores are different samples.
+          // Show both without declaring a winner.
           const comparable =
             x.kind === y.kind &&
             x.method === y.method &&
@@ -108,13 +106,11 @@ export default {
                   ? a.name
                   : b.name
                 : "",
-            text: this.$t(
-              !comparable
-                ? "Sources différentes : consultez les valeurs et leurs origines ci-dessous."
-                : first === second
-                  ? "Même niveau dans les données renseignées."
-                  : "Niveau plus élevé dans les données renseignées ; le ressenti varie selon la peau et le dosage.",
-            ),
+            text: !comparable
+              ? "Different sources: see the values and their origins below."
+              : first === second
+                ? "Same level in the available data."
+                : "Higher level in the available data; perception varies with skin and application.",
           });
         }
       }
@@ -123,7 +119,7 @@ export default {
   },
   methods: {
     money(value) {
-      return new Intl.NumberFormat(document.documentElement.lang, {
+      return new Intl.NumberFormat("en-GB", {
         style: "currency",
         currency: "EUR",
         maximumFractionDigits: 2,
@@ -139,8 +135,8 @@ export default {
           ]),
         ]
           .slice(0, 8)
-          .map((id) => this.$accordLabel(accords.find((a) => a.id === id)))
-          .join(" · ") || this.$t("Facettes insuffisamment renseignées")
+          .map((id) => accords.find((a) => a.id === id).label)
+          .join(" · ") || "Insufficient documented facets"
       );
     },
   },
@@ -150,38 +146,36 @@ export default {
   <section v-if="advice" class="comparison-advice">
     <div class="comparison-advice-heading">
       <div>
-        <p class="section-kicker">{{ $t("POUR VOUS AIDER À CHOISIR") }}</p>
-        <h2 class="section-title">{{ $t("Lequel pour quel usage ?") }}</h2>
+        <p class="section-kicker">TO HELP YOU CHOOSE</p>
+        <h2 class="section-title">Which fragrance for which occasion?</h2>
       </div>
       <label
-        >{{ $t("Je cherche un parfum pour…")
-        }}<select
+        >I want a fragrance for…<select
           v-model="context"
           class="filter-select"
-          :aria-label="$t('Usage à comparer')"
+          aria-label="Compare for this use"
         >
           <option v-for="option in options" :key="option.id" :value="option.id">
-            {{ $t(option.label) }}
+            {{ option.label }}
           </option>
         </select></label
       >
     </div>
     <div class="advice-lead">
-      <p class="eyebrow">{{ $t(advice.title) }}</p>
+      <p class="eyebrow">{{ advice.title }}</p>
       <h3 v-if="advice.name">{{ advice.name }}</h3>
-      <p>{{ $t(advice.text) }}</p>
+      <p>{{ advice.text }}</p>
       <p v-for="perfume in selected" :key="perfume.id" class="advice-facets">
         <strong>{{ perfume.name }}</strong> — {{ facets(perfume) }}
       </p>
-      <small>{{
-        $t(
-          "Le conseil de saison est éditorial, pas un vote communautaire ni une mesure de performance.",
-        )
-      }}</small>
+      <small
+        >Seasonal advice is editorial, not a community vote or a performance
+        measurement.</small
+      >
     </div>
     <div class="advice-grid">
       <article v-for="row in comparisons" :key="row.title">
-        <h3>{{ $t(row.title) }}</h3>
+        <h3>{{ row.title }}</h3>
         <strong v-if="row.name">{{ row.name }}</strong>
         <p>{{ row.text }}</p>
       </article>

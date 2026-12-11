@@ -12,9 +12,7 @@ export default {
   computed: {
     visibleNotes() {
       return this.notes.filter((note) =>
-        [note.name, note.nameEn || "", this.$noteLabel(note)].some((name) =>
-          name.toLocaleLowerCase().includes(this.search.toLocaleLowerCase()),
-        ),
+        note.name.toLowerCase().includes(this.search.toLowerCase()),
       );
     },
   },
@@ -40,12 +38,13 @@ export default {
       :class="{ active: guide === 'notes' }"
       @click="guide = 'notes'"
     >
-      {{ $t("Les notes") }}</button><button
+      Fragrance notes</button
+    ><button
       class="tab-button"
       :class="{ active: guide === 'accords' }"
       @click="guide = 'accords'"
     >
-      {{ $t("Accords & familles") }}
+      Accords &amp; families
     </button>
   </div>
   <TaxonomyGuide
@@ -55,42 +54,27 @@ export default {
   />
   <template v-else>
     <section class="page-intro">
-      <p class="section-kicker">{{ $t("LES MOTS DERRIÈRE LES ÉMOTIONS") }}</p>
+      <p class="section-kicker">THE WORDS BEHIND THE FEELINGS</p>
       <h1 class="hero-title">
-        {{ $t("À chaque note,") }}<br />{{ $t("un") }}
-        <em>{{ $t("univers.") }}</em>
+        With every note,<br />a new
+        <em>world.</em>
       </h1>
       <p class="hero-description">
-        {{
-          $t(
-            "Apprenez à reconnaître les senteurs qui vous attirent, puis suivez-les à travers le catalogue.",
-          )
-        }}
+        Learn to recognise the scents that draw you in, then follow them through
+        the catalogue.
       </p>
     </section>
     <div class="notes-explainer">
-      <p>
-        <strong>{{ $t("La tête") }}</strong><br />{{
-          $t("La première impression.")
-        }}
-      </p>
-      <p>
-        <strong>{{ $t("Le cœur") }}</strong><br />{{
-          $t("Le caractère qui se révèle.")
-        }}
-      </p>
-      <p>
-        <strong>{{ $t("Le fond") }}</strong><br />{{
-          $t("La trace qui vous accompagne.")
-        }}
-      </p>
+      <p><strong>Top notes</strong><br />The first impression.</p>
+      <p><strong>Heart notes</strong><br />The character that unfolds.</p>
+      <p><strong>Base notes</strong><br />The trail that stays with you.</p>
     </div>
     <label class="search-field notes-search"
       ><AppIcon name="search" /><input
         v-model="search"
         type="search"
-        :placeholder="$t('Rechercher une note…')"
-        :aria-label="$t('Rechercher une note olfactive')"
+        placeholder="Search for a note…"
+        aria-label="Search for a fragrance note"
     /></label>
     <div class="notes-grid">
       <NoteCard
@@ -102,7 +86,7 @@ export default {
       />
     </div>
     <p v-if="!visibleNotes.length" class="empty-state">
-      {{ $t("Aucune note ne correspond à cette recherche.") }}
+      No notes match your search.
     </p>
   </template>
 </template>

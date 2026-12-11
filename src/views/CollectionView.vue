@@ -3,7 +3,6 @@ import PerfumeCard from "../components/perfume/PerfumeCard.vue";
 import AppIcon from "../components/AppIcon.vue";
 import CollectionBackupPanel from "../components/perfume/CollectionBackupPanel.vue";
 import { normalizeObservation } from "../utils/storage.js";
-import { language } from "../utils/i18n.js";
 export default {
   components: { PerfumeCard, AppIcon, CollectionBackupPanel },
   props: {
@@ -17,12 +16,11 @@ export default {
   data() {
     return {
       tabs: [
-        { id: "favorites", label: "Mes favoris" },
-        { id: "toTry", label: "À tester" },
-        { id: "owned", label: "Je possède" },
-        { id: "journal", label: "Journal de tests" },
+        { id: "favorites", label: "My favourites" },
+        { id: "toTry", label: "To try" },
+        { id: "owned", label: "I own" },
+        { id: "journal", label: "Test journal" },
       ],
-      language,
     };
   },
   computed: {
@@ -50,8 +48,7 @@ export default {
           (a, b) =>
             (b.observation.testedAt || b.observation.updatedAt).localeCompare(
               a.observation.testedAt || a.observation.updatedAt,
-            ) ||
-            a.perfume.name.localeCompare(b.perfume.name, this.language.locale),
+            ) || a.perfume.name.localeCompare(b.perfume.name, "en"),
         );
     },
   },
@@ -62,21 +59,17 @@ export default {
         : (this.collection[tab] || []).length;
     },
     formatDate(date) {
-      return new Date(date + "T12:00:00").toLocaleDateString(
-        this.language.locale === "en" ? "en-GB" : "fr-FR",
-      );
+      return new Date(date + "T12:00:00").toLocaleDateString("en-GB");
     },
     formatNumber(value) {
-      return Number(value).toLocaleString(
-        this.language.locale === "en" ? "en-GB" : "fr-FR",
-      );
+      return Number(value).toLocaleString("en-GB");
     },
     metricLabel(value, type) {
       const labels =
         type === "longevity"
-          ? ["Très courte", "Courte", "Moyenne", "Longue", "Très longue"]
-          : ["Intime", "Modérée", "Forte", "Très forte"];
-      return this.$t(labels[value - 1]);
+          ? ["Very short", "Short", "Moderate", "Long", "Very long"]
+          : ["Intimate", "Moderate", "Strong", "Very strong"];
+      return labels[value - 1];
     },
   },
 };
@@ -84,23 +77,14 @@ export default {
 
 <template>
   <section class="page-intro">
-    <p class="section-kicker">{{ $t("UN PEU PLUS VOUS") }}</p>
-    <h1 class="hero-title">
-      {{ $t("Votre carnet") }} <em>{{ $t("olfactif.") }}</em>
-    </h1>
+    <p class="section-kicker">A LITTLE MORE YOU</p>
+    <h1 class="hero-title">Your personal <em>scent journal.</em></h1>
     <p class="hero-description">
-      {{
-        $t(
-          "Les parfums que vous aimez, ceux qui vous intriguent, ceux qui vous accompagnent.",
-        )
-      }}
+      The fragrances you love, the ones that intrigue you and the ones by your
+      side.
     </p>
     <p class="collection-notice">
-      {{
-        $t(
-          "Votre sélection est conservée dans ce navigateur, sur cet appareil.",
-        )
-      }}
+      Your selection is saved in this browser, on this device.
     </p>
   </section>
   <CollectionBackupPanel
@@ -118,7 +102,7 @@ export default {
       :aria-pressed="activeTab === tab.id"
       @click="$emit('tab', tab.id)"
     >
-      {{ $t(tab.label) }}
+      {{ tab.label }}
       <span class="stat-pill">{{ tabCount(tab.id) }}</span>
     </button>
   </div>
@@ -129,16 +113,11 @@ export default {
   >
     <div class="section-heading">
       <div>
-        <p class="section-kicker">{{ $t("VOTRE RESSENTI") }}</p>
-        <h2 id="test-journal-title" class="section-title">
-          {{ $t("Journal de tests") }}
-        </h2>
+        <p class="section-kicker">YOUR IMPRESSIONS</p>
+        <h2 id="test-journal-title" class="section-title">Test journal</h2>
         <p class="section-subtitle">
-          {{
-            $t(
-              "Votre dernier essai pour chaque parfum : une note, une date et les mots qui restent.",
-            )
-          }}
+          Your latest test of each perfume: a rating, a date and the impressions
+          that remain.
         </p>
       </div>
     </div>
@@ -161,7 +140,7 @@ export default {
               </button>
             </h3>
             <p class="perfume-concentration">
-              {{ $t(entry.perfume.concentration) }}
+              {{ entry.perfume.concentration }}
             </p>
           </div>
           <span v-if="entry.observation.rating !== ''" class="journal-rating"
@@ -171,31 +150,28 @@ export default {
         </div>
         <p class="journal-date">
           <template v-if="entry.observation.testedAt">{{
-            $t("Essayé le {date}", {
+            $format("Tested on {date}", {
               date: formatDate(entry.observation.testedAt),
             })
-          }}</template
-          ><template v-else>{{ $t("Date d’essai non renseignée") }}</template>
+          }}</template><template v-else>No test date recorded</template>
         </p>
         <p v-if="entry.observation.comment" class="journal-comment">
           {{ entry.observation.comment }}
         </p>
-        <p v-else class="journal-comment-empty">
-          {{ $t("Aucun commentaire pour cet essai.") }}
-        </p>
+        <p v-else class="journal-comment-empty">No comment for this test.</p>
         <dl class="journal-metrics">
           <div v-if="entry.observation.longevity !== ''">
-            <dt>{{ $t("Tenue ressentie") }}</dt>
+            <dt>My experience of longevity</dt>
             <dd>{{ metricLabel(entry.observation.longevity, "longevity") }}</dd>
           </div>
           <div v-if="entry.observation.projection !== ''">
-            <dt>{{ $t("Projection ressentie") }}</dt>
+            <dt>My experience of projection</dt>
             <dd>
               {{ metricLabel(entry.observation.projection, "projection") }}
             </dd>
           </div>
           <div v-if="entry.observation.priceAmount !== ''">
-            <dt>{{ $t("Prix noté") }}</dt>
+            <dt>Recorded price</dt>
             <dd>
               {{ formatNumber(entry.observation.priceAmount) }} € ·
               {{ formatNumber(entry.observation.volumeMl) }} ml
@@ -207,26 +183,23 @@ export default {
           type="button"
           @click="$emit('open', entry.perfume)"
         >
-          {{ $t("Voir le parfum et modifier mon essai") }}
+          View perfume and edit my test
         </button>
       </article>
     </div>
     <div v-else class="empty-state">
       <AppIcon name="bottle" />
-      <h2>{{ $t("Gardez une trace de vos découvertes") }}</h2>
+      <h2>Keep a record of your discoveries</h2>
       <p>
-        {{
-          $t(
-            "Ouvrez un parfum, puis « Mon essai et mes observations » pour ajouter votre note, votre date et votre commentaire.",
-          )
-        }}
+        Open a perfume, then “My test and observations” to add your rating, date
+        and comment.
       </p>
       <button
         class="button primary"
         type="button"
         @click="$emit('navigate', 'catalog')"
       >
-        {{ $t("Découvrir les parfums") }}
+        Discover the fragrances
       </button>
     </div>
   </section>
@@ -246,30 +219,16 @@ export default {
   </div>
   <div v-else class="empty-state">
     <AppIcon :name="activeTab === 'favorites' ? 'heart' : 'bottle'" />
-    <h2>{{ $t("Votre histoire commence ici") }}</h2>
+    <h2>Your story starts here</h2>
     <p v-if="activeTab === 'favorites'">
-      {{
-        $t(
-          "Un coup de cœur ? Touchez le cœur sur une fiche pour le retrouver ici.",
-        )
-      }}
+      Found a favourite? Tap the heart on a fragrance to find it here.
     </p>
     <p v-else-if="activeTab === 'toTry'">
-      {{
-        $t(
-          "Ajoutez les parfums qui vous intriguent avec le bouton « À tester ».",
-        )
-      }}
+      Add the fragrances that intrigue you with the “To try” button.
     </p>
-    <p v-else>
-      {{
-        $t(
-          "Ouvrez une fiche et choisissez « Je possède » pour composer votre collection.",
-        )
-      }}
-    </p>
+    <p v-else>Open a fragrance and select “I own” to build your collection.</p>
     <button class="button primary" @click="$emit('navigate', 'catalog')">
-      {{ $t("Découvrir les parfums") }}
+      Discover the fragrances
     </button>
   </div>
 </template>

@@ -1,4 +1,4 @@
-// Les données restent dans ce navigateur ; le fichier JSON permet de les déplacer.
+// Data stays in this browser; JSON backups let users move it.
 const collectionKey = "mon-sillage-collection-v1";
 const observationsKey = "mon-sillage-observations-v1";
 const collectionLists = ["favorites", "toTry", "owned"];
@@ -32,11 +32,11 @@ function optionalNumber(value, min, max, integer = false) {
     : null;
 }
 
-// Le mode souple récupère les anciens champs valides, même si un autre champ est abîmé.
-// Le mode strict refuse toute observation invalide avant une restauration.
+// Lenient mode recovers valid legacy fields even if another field is damaged.
+// Strict mode rejects invalid observations before restoring a backup.
 function readObservation(value, strict) {
   if (!isRecord(value))
-    return { ok: false, error: "Une observation est invalide." };
+    return { ok: false, error: "An observation is invalid." };
   const result = {};
   const numbers = [
     ["priceAmount", 0.01, 1000000, false],
@@ -50,7 +50,7 @@ function readObservation(value, strict) {
     if (number === null && strict)
       return {
         ok: false,
-        error: "Une valeur numérique est hors des limites autorisées.",
+        error: "A number is outside the allowed range.",
       };
     result[key] = number === null ? "" : number;
   }
@@ -62,7 +62,7 @@ function readObservation(value, strict) {
       if (strict)
         return {
           ok: false,
-          error: "Une date est invalide. Utilisez le format AAAA-MM-JJ.",
+          error: "A date is invalid. Use the YYYY-MM-DD format.",
         };
       result[key] = "";
     } else result[key] = empty ? "" : date;
@@ -72,7 +72,7 @@ function readObservation(value, strict) {
     if (strict)
       return {
         ok: false,
-        error: "Un commentaire est invalide ou dépasse 500 caractères.",
+        error: "A comment is invalid or exceeds 500 characters.",
       };
     result.comment =
       typeof comment === "string" ? comment.slice(0, commentMaxLength) : "";
@@ -152,7 +152,7 @@ export function saveObservations(observations) {
   }
 }
 
-// Fonction pure : le fichier ne contient que les données personnelles du catalogue connu.
+// This pure function exports personal data for known catalogue entries only.
 export function createCollectionBackup(
   collection,
   observations,
@@ -176,13 +176,13 @@ export function createCollectionBackup(
   };
 }
 
-// Aucune écriture localStorage ici : un fichier refusé laisse la collection intacte.
+// Validate without writing to localStorage so rejected files leave data intact.
 export function parseCollectionBackup(text, perfumes) {
   let saved;
   try {
     saved = JSON.parse(text);
   } catch {
-    return { ok: false, error: "Le fichier n’est pas un JSON valide." };
+    return { ok: false, error: "The file is not valid JSON." };
   }
   if (
     !isRecord(saved) ||
@@ -191,19 +191,18 @@ export function parseCollectionBackup(text, perfumes) {
   )
     return {
       ok: false,
-      error:
-        "Ce fichier n’est pas une sauvegarde Mon Sillage compatible (version 1).",
+      error: "This file is not a compatible Mon Sillage backup (version 1).",
     };
   if (!isRecord(saved.collection) || !isRecord(saved.observations))
     return {
       ok: false,
-      error: "La collection ou les observations sont absentes du fichier.",
+      error: "The file is missing its collection or observations.",
     };
   if (
     typeof saved.exportedAt !== "string" ||
     !Number.isFinite(Date.parse(saved.exportedAt))
   )
-    return { ok: false, error: "La date de sauvegarde est invalide." };
+    return { ok: false, error: "The backup date is invalid." };
   const knownIds = new Set(perfumes.map((perfume) => perfume.id));
   const unknownIds = new Set();
   const collection = {};
@@ -215,8 +214,7 @@ export function parseCollectionBackup(text, perfumes) {
     )
       return {
         ok: false,
-        error:
-          "Les listes de la collection doivent contenir des identifiants de parfums.",
+        error: "Collection lists must contain perfume identifiers.",
       };
     collection[key] = [...new Set(ids)].filter((id) => {
       if (knownIds.has(id)) return true;

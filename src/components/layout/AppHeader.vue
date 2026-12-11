@@ -5,17 +5,16 @@ export default {
   props: {
     activePage: String,
     favoriteCount: Number,
-    locale: { type: String, default: "fr" },
   },
-  emits: ["navigate", "language"],
+  emits: ["navigate"],
   data() {
     return {
       links: [
-        { id: "catalog", label: "Explorer" },
-        { id: "quiz", label: "Trouve ton parfum" },
-        { id: "collection", label: "Ma collection" },
-        { id: "compare", label: "Comparer" },
-        { id: "notes", label: "Les notes" },
+        { id: "catalog", label: "Explore" },
+        { id: "quiz", label: "Find your fragrance" },
+        { id: "collection", label: "My collection" },
+        { id: "compare", label: "Compare" },
+        { id: "notes", label: "Fragrance notes" },
       ],
     };
   },
@@ -27,19 +26,17 @@ export default {
     <a
       class="brand"
       href="#catalog"
-      :aria-label="$t('Mon Sillage, accueil')"
+      aria-label="Mon Sillage, home"
       @click.prevent="$emit('navigate', 'catalog')"
     >
       <span class="brand-mark"><AppIcon name="bottle" /></span>
       <span
         ><span class="brand-name"
           >mon sillage<span class="brand-dot">.</span></span
-        ><span class="brand-tagline">{{
-          $t("VOTRE CURIOSITÉ A DU NEZ")
-        }}</span></span
+        ><span class="brand-tagline">FOLLOW YOUR CURIOSITY</span></span
       >
     </a>
-    <nav class="main-nav" :aria-label="$t('Navigation principale')">
+    <nav class="main-nav" aria-label="Main navigation">
       <button
         v-for="link in links"
         :key="link.id"
@@ -48,37 +45,13 @@ export default {
         :aria-current="activePage === link.id ? 'page' : undefined"
         @click="$emit('navigate', link.id)"
       >
-        {{ $t(link.label) }}
+        {{ link.label }}
       </button>
     </nav>
     <div class="header-tools">
-      <div
-        class="language-switch"
-        role="group"
-        :aria-label="$t('Langue du site')"
-      >
-        <button
-          class="language-button"
-          :class="{ active: locale === 'fr' }"
-          :aria-pressed="locale === 'fr'"
-          :aria-label="$t('Passer en français')"
-          @click="$emit('language', 'fr')"
-        >
-          FR
-        </button>
-        <button
-          class="language-button"
-          :class="{ active: locale === 'en' }"
-          :aria-pressed="locale === 'en'"
-          :aria-label="$t('Passer en anglais')"
-          @click="$emit('language', 'en')"
-        >
-          EN
-        </button>
-      </div>
       <button
         class="icon-button"
-        :aria-label="$t('Voir mes favoris')"
+        aria-label="View my favourites"
         @click="$emit('navigate', 'favorites')"
       >
         <AppIcon name="heart" /><span
@@ -89,7 +62,7 @@ export default {
       </button>
     </div>
   </header>
-  <nav class="mobile-nav" :aria-label="$t('Navigation mobile')">
+  <nav class="mobile-nav" aria-label="Mobile navigation">
     <button
       v-for="link in links"
       :key="link.id"
@@ -98,7 +71,7 @@ export default {
       :aria-current="activePage === link.id ? 'page' : undefined"
       @click="$emit('navigate', link.id)"
     >
-      {{ $t(link.label) }}
+      {{ link.label }}
     </button>
   </nav>
 </template>

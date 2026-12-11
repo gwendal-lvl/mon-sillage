@@ -14,7 +14,7 @@ export default {
 </script>
 <template>
   <section v-if="entries.length" class="accord-profile">
-    <h3>{{ $t("Accords et facettes") }}</h3>
+    <h3>Accords and facets</h3>
     <div class="accord-profile-grid">
       <button
         v-for="accord in entries"
@@ -22,15 +22,12 @@ export default {
         :style="{ borderLeftColor: accord.color }"
         @click="$emit('select', accord.id)"
       >
-        {{ $accordLabel(accord) }}
+        {{ accord.label }}
       </button>
     </div>
     <p>
-      {{
-        $t(
-          "Facettes repérées dans les accords et les notes renseignés. Sans pourcentage ni mesure d’intensité.",
-        )
-      }}
+      Facets identified from the listed accords and notes. No percentages or
+      intensity measurements.
     </p>
   </section>
 </template>
